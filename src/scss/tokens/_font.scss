@@ -1,0 +1,22 @@
+:root {
+	@font-face {
+		font-family: --font-bebas-regular;
+		src: url("../assets/fonts/bebas-regular.ttf") format("ttf");
+	}
+    @font-face {
+		font-family: --font-archivo-regular;
+		src: url("../assets/fonts/archivo-regular.ttf") format("ttf");
+	}
+    @font-face {
+		font-family: --font-archivo-italic;
+		src: url("../assets/fonts/archivo-italic.ttf") format("ttf");
+	}
+    @font-face {
+		font-family: --font-newsreader-regular;
+		src: url("../assets/fonts/newsreader-regular.ttf") format("ttf");
+	}
+    @font-face {
+		font-family: --font-newsreader-italic;
+		src: url("../assets/fonts/newsreader-italic.ttf") format("ttf");
+	}
+}
