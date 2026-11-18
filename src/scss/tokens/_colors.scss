@@ -1,10 +1,4 @@
-$primary-A: #FFA552;
-$primary-B: #B8A9FA;
-
-h1 {
-	color: $primary-A;
-}
-
-body {
-    background-color: $primary-B;
+:root {
+  --orange-500: #FFA552;
+  --violet-500: #B8A9FA;
 }
