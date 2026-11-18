@@ -1,0 +1,96 @@
+@font-face {                                                                //FONT-FAMILIES
+	font-family: "Bebas";
+	src: url("../assets/fonts/bebas-regular.ttf") format("truetype");
+}
+@font-face {
+	font-family: "Archivo Regular";
+	src: url("../assets/fonts/archivo-regular.ttf") format("truetype");
+}
+@font-face {
+	font-family: "Archivo Italic";
+	src: url("../assets/fonts/archivo-italic.ttf") format("truetype");
+}
+@font-face {
+	font-family: "Newsreader Regular";
+	src: url("../assets/fonts/newsreader-regular.ttf") format("truetype");
+}
+@font-face {
+	font-family: "Newsreader Italic";
+	src: url("../assets/fonts/newsreader-italic.ttf") format("truetype");
+}
+
+:root {
+	--font-bebas: "Bebas", sans-serif;
+	--font-archivo-regular: "Archivo Regular", sans-serif;
+	--font-archivo-italic: "Archivo Italic", sans-serif;
+	--font-newsreader-regular: "Newsreader Regular", serif;
+	--font-newsreader-italic: "Newsreader Italic", serif;
+}
+
+.desktop-h1 {
+    font-family: var(--font-bebas);
+    font-size: 4.75rem;
+	line-height: 1.75;
+	letter-spacing: 2%;
+}
+
+.desktop-h2 {
+    font-family: var(--font-bebas);
+    font-size: 3.5625rem;
+	line-height: 1.75;
+	letter-spacing: 2%;
+}
+
+.desktop-h3 {
+    font-family: var(--font-archivo-regular);
+    font-size: 2.625rem;
+	line-height: 1.75;
+	letter-spacing: 3%;
+	font-weight: 800;
+}
+
+.desktop-h4 {
+    font-family: var(--font-archivo-regular);
+    font-size: 2rem;
+	line-height: 1.75;
+	letter-spacing: 3%;
+	font-weight: 800;
+}
+
+.desktop-h5 {
+    font-family: var(--font-archivo-regular);
+    font-size: 1.5rem;
+	line-height: 1.75;
+	letter-spacing: 3%;
+	font-weight: 800;
+}
+
+.desktop-p {
+    font-family: var(--font-newsreader-regular);
+    font-size: 1rem;
+	line-height: 1.75;
+	letter-spacing: 3%;
+	font-weight: 500;
+}
+
+.desktop-chapo {
+    font-family: var(--font-archivo-regular);
+    font-size: 1.25rem;
+	line-height: 1.75;
+	letter-spacing: 3%;
+	font-weight: 700;
+}
+
+.desktop-date-tag {
+    font-family: var(--font-bebas);
+    font-size: 1rem;
+	line-height: 1.75;
+	letter-spacing: 2%;
+}
+
+.desktop-rubrique-h {
+    font-family: var(--font-bebas);
+    font-size: 2.625rem;
+	line-height: 56px;
+	letter-spacing: 2%;
+}
