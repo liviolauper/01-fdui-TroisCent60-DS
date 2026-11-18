@@ -1,4 +1,21 @@
-:root {
-  --orange-500: #FFA552;
-  --violet-500: #B8A9FA;
+:root {                                         //BRAND COLORS
+  --orange-500: #FFA552;                      //brand primary color-A -> tint
+  --violet-500: #B8A9FA;                      //brand primary color-B -> tint
+  --c-brand-prim-A: var(--orange-500);          //brand primary color-A
+  --c-brand-prim-B: var(--violet-500);          //brand primary color-B
+  --black-500: #000000;                       //brand secondary color-B -> tint
+  --white-500: #FFFFFF;                       //brand secondary color-A -> tint
+  --c-brand-sec-A: var(--white-500);            //brand secondary color-A
+  --c-brand-sec-B: var(--black-500);            //brand secondary color-B
+
+                                                //ACCENT COLORS/RUBRIQUES
+  --red-500: #FF6B6B;                         //red-culture -> tint
+  --c-acc-culture: var(--red-500);              //red-culture
+  --blue-500: #74B9FF;                        //blue-sciences -> tint
+  --c-acc-sciences: var(--blue-500);            //blue-sciences
+  --green-500: #88D498;                       //green-health -> tint
+  --c-acc-health: var(--green-500);             //green-health
+  --yellow-500: #FFD23F;                      //yellow-technologies -> tint
+  --c-acc-technologies: var(--yellow-500);      //yellow-technologies
+  --c-acc-economy: var(--black-500);            //black-economy
 }
