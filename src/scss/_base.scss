@@ -13,10 +13,14 @@ video {
   display: block;
 }
 
-h1 {
-	color: var(--col-pr-A);
+.variables-tst {
+	color: var(--c-brand-sec-A);
 }
 
 body {
-    background-color: var(--col-pr-B);
+    background-color: var(--c-brand-prim-B);
+}
+
+h1 {
+  font-size: 1.5em;
 }
