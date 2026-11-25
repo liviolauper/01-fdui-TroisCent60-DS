@@ -27,6 +27,10 @@
 	--font-newsreader-italic: "Newsreader Italic", serif;
 }
 
+
+
+// [!!!] STILL HAVE TO INCLUDE STYLES OF: [faq-question], [button-main], [button-secondary]
+
 .desktop-h1 {
     font-family: var(--font-bebas);
     font-size: 4.75rem;
@@ -62,16 +66,16 @@
 	font-weight: 700;
 }
 
-.desktop-date-tag {						//[!!!] STYLE(S) N'EXISTE PLUS DANS FIGMA/\ A ÉTÉ MODIFIÉ [!!!]
+.desktop-date {
     font-family: var(--font-bebas);
 }
 
-.desktop-rubrique-h {					//[!!!] STYLE(S) N'EXISTE PLUS DANS FIGMA/\ A ÉTÉ MODIFIÉ [!!!]
+.desktop-rubrique-h {												//[!!!] STYLE(S) N'EXISTE PLUS DANS FIGMA/\ A ÉTÉ MODIFIÉ [!!!]
     font-family: var(--font-bebas);
 	line-height: 56px;
 }
 
-.desktop-h1, .desktop-h2,.desktop-date-tag, .desktop-rubrique-h {
+.desktop-h1, .desktop-h2,.desktop-date, .desktop-rubrique-h {		//[!!!] STYLE(S) N'EXISTE PLUS DANS FIGMA/\ A ÉTÉ MODIFIÉ [!!!]
 	letter-spacing: 2%;
 }
 
@@ -79,7 +83,7 @@
 	letter-spacing: 3%;
 }
 
-.desktop-h1, .desktop-h2,.desktop-h3, .desktop-h4, .desktop-h5, .desktop-p, .desktop-chapo, .desktop-date-tag {
+.desktop-h1, .desktop-h2,.desktop-h3, .desktop-h4, .desktop-h5, .desktop-p, .desktop-chapo, .desktop-date {
 	line-height: 1.75;
 }
 
@@ -91,6 +95,6 @@
 	font-weight: 800;
 }
 
-.desktop-p, .desktop-date-tag {
+.desktop-p, .desktop-date {
 	font-size: 1rem;
 }

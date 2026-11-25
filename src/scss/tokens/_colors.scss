@@ -3,10 +3,12 @@
   --violet-500: #B8A9FA;                      //brand primary color-B -> tint
   --c-brand-prim-A: var(--orange-500);          //brand primary color-A
   --c-brand-prim-B: var(--violet-500);          //brand primary color-B
-  --white-500: #FFFFFF;                       //brand secondary color-A -> tint
-  --black-500: #000000;                       //brand secondary color-B -> tint
-  --c-brand-sec-A: var(--white-500);            //brand secondary color-A
-  --c-brand-sec-B: var(--black-500);            //brand secondary color-B
+  --white-1000: #FFFDF5;                      //brand secondary color-A -> tint
+  --white-800: #D4D1C4;                       //brand secondary color-A-darker -> tint
+  --black-000: #000000;                       //brand secondary color-B -> tint
+  --c-brand-sec-A: var(--white-1000);           //brand secondary color-A
+  --c-brand-sec-A-darker: var(--white-800);     //brand secondary color-A-darker
+  --c-brand-sec-B: var(--black-000);            //brand secondary color-B
 
                                                 //ACCENT COLORS/RUBRIQUES
   --red-500: #FF6B6B;                         //red-culture -> tint
@@ -17,5 +19,6 @@
   --c-acc-health: var(--green-500);             //green-health
   --yellow-500: #FFD23F;                      //yellow-technologies -> tint
   --c-acc-technologies: var(--yellow-500);      //yellow-technologies
-  --c-acc-economy: var(--black-500);            //black-economy
+  --grey-500: #A39F8F;                        //grey-economy -> tint
+  --c-acc-economy: var(--grey-500);             //grey-economy
 }
