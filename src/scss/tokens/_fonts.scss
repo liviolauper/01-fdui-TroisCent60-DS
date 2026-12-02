@@ -7,17 +7,7 @@
 	src: url("../assets/fonts/archivo-regular.ttf") format("truetype");
 	font-weight: 600;
 }
-@font-face {
-	font-family: "Archivo SemiBold Italic";
-	src: url("../assets/fonts/archivo-italic.ttf") format("truetype");
-	font-weight: 600;
-	font-style: italic;
-}
-@font-face {
-	font-family: "Archivo Black";
-	src: url("../assets/fonts/archivo-regular.ttf") format("truetype");
-	font-weight: 900;
-}
+
 @font-face {
 	font-family: "Newsreader Medium";
 	src: url("../assets/fonts/newsreader-regular.ttf") format("truetype");
@@ -27,7 +17,6 @@
 :root {
 	--font-bebas: "Bebas", sans-serif;
 	--font-archivo-semi: "Archivo SemiBold", sans-serif;
-	--font-archivo-semi-italic: "Archivo SemiBold Italic", sans-serif;
 	--font-archivo-black: "Archivo Black", sans-serif;
 	--font-newsreader-medium: "Newsreader Medium", serif;
 }
@@ -41,10 +30,9 @@
 	font-size: 0.875rem;
 }
 
-.header-4xs-it-light {												//titre « rubriques » du menu burger actif (header:active)
-	font-family: var(--font-archivo-semi-italic);
+.header-4xs-semi {												//titre « rubriques » du menu burger actif (header:active)
+	font-family: var(--font-archivo-semi);
 	font-size: 0.875rem;
-	font-style: italic;
 }
 
 .header-3xs-alt, .header-3xs-alt-under {
@@ -87,12 +75,12 @@
 	font-size: 2rem;
 }
 
-.header-2xs-light {
+.header-2xs-semi {
 	font-family: var(--font-archivo-semi);
 	font-size: 1.25rem;
 }
 
-.paragraph-xs-heavy {
+.paragraph-xs-med {
 	font-family: var(--font-newsreader-medium);
 	font-size: 1rem;
 }
@@ -105,7 +93,7 @@
 	text-decoration: underline;
 }
 
-.header-4xs-it-light, .header-xs-alt, .header-m-alt, .header-3xs, .header-2xs, .header-xs, .header-s, .header-2xs-light {
+.header-4xs-semi, .header-xs-alt, .header-m-alt, .header-3xs, .header-2xs, .header-xs, .header-s, .header-2xs-semi {
 	line-height: 1.5;
 }
 
@@ -113,12 +101,12 @@
 	line-height: 0.8;
 }
 
-.paragraph-xs-heavy {
+.paragraph-xs-med {
 	line-height: 1.75;
 }
 
-.header-4xs-alt, .header-4xs-it-light, .header-3xs-alt, .header-3xs-alt-under, .header-3xs-plus-alt, .header-3xs-plus-alt-under,
+.header-4xs-alt, .header-4xs-semi, .header-3xs-alt, .header-3xs-alt-under, .header-3xs-plus-alt, .header-3xs-plus-alt-under,
 .header-xs-alt, .header-m-alt, .header-m-alt-thin, .header-3xs, .header-2xs, .header-xs, .header-s,
-.header-2xs-light, .paragraph-xs-heavy {
+.header-2xs-semi, .paragraph-xs-med {
 	letter-spacing: 3%;
 }
