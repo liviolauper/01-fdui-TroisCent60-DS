@@ -328,7 +328,140 @@ Ces trois variables viennent d'une bibliothèque externe, pas des collections `n
 
 ---
 
-## 5. Points d'attention
+## 5. Bordures (strokes) et ombres (drop-shadows) des composants
+
+**Composants analysés** (page `DESIGN/ALL:smaller-components (general)`) : `logo-primary` (desktop, mobile), `button-main` (desktop, mobile), `card-article-base`, `card-article-mini`, `card-article-media` (6 variantes), section `cards`.
+
+**Constat** : dans Figma, les épaisseurs de contour et les décalages d'ombre sont des **valeurs en dur** (aucune variable, aucun style d'effet). Seuls les **padding et gap** de ces composants sont liés à des variables (`space/…`). Les noms `--stroke-*` et `--shadow-*` ci-dessous sont donc **proposés** [NEW].
+
+Partout : contour `#000000` (style `neu360/brand/secondary-B-000`, alignement **intérieur**), ombre `#000000` à 100 %, **flou 0, étalement 0**. Seuls changent l'épaisseur du contour et le décalage de l'ombre. Dans toutes les ombres, `y` = 0,75 × `x`.
+
+### 5.1 Valeurs distinctes
+
+| Jeton proposé | Valeur | Origine Figma |
+|---|---|---|
+| `--stroke-2` | 2 px | boutons, logo mobile, petits éléments des cartes |
+| `--stroke-3` | 3 px | logo desktop, `card-article-mini` |
+| `--stroke-4` | 4 px | `card-article-base`, `card-article-media` |
+| `--shadow-S` | x 2 / y 1,5 | `button-main/mobile` |
+| `--shadow-M` | x 4 / y 3 | `button-main/desktop`, `logo-primary/mobile` |
+| `--shadow-L` | x 8 / y 6 | `logo-primary/desktop`, toutes les `card-article-…` |
+
+(Les noms S, M et L reprennent ceux des styles d'ombre `neu360/shadow/…` créés dans le fichier `DS-MAIN → style tiles`.)
+
+### 5.2 Desktop et mobile : composants avec deux variantes
+
+| Composant | Variante | Taille | Contour | Ombre (x / y) | Padding (haut·droite·bas·gauche) | Gap | Variables liées |
+|---|---|---|---|---|---|---|---|
+| `logo-primary` | **desktop** | 160 × 80 | **3 px** | **8 / 6** | 8·16·8·16 | 0 | `space/8` (haut, bas), `space/16` (côtés) |
+| `logo-primary` | **mobile** | 106,67 × 53,33 (⅔ du desktop) | **2 px** | **4 / 3** | 6·12·6·12 | 0 | **aucune** (6 et 12 hors échelle, en dur) |
+| `button-main` | **desktop** | 91 × 48 (largeur selon texte) | 2 px | **4 / 3** | 8·16·8·16 | 8 | `space/8` (haut, bas, gap), `space/16` (côtés) |
+| `button-main` | **mobile** | 48 × 48 (icône seule) | 2 px | **2 / 1,5** | 8·8·8·8 | 8 | `space/8` (padding et gap) |
+
+À retenir : le contour du bouton ne change pas entre desktop et mobile (2 px), seule l'ombre est divisée par 2. Pour le logo, le contour et l'ombre diminuent tous deux et le padding sort de l'échelle.
+
+### 5.3 Cartes `card-article-…` : pas de variante desktop / mobile
+
+Les cartes n'ont **pas** de variante desktop ou mobile. Contour et ombre sont les **mêmes** sur toutes les interfaces ; seules changent la largeur de l'instance et, pour `card-article-media`, la variante (`>278px` ou `<278px`).
+
+| Composant | Variante | Taille du composant | Contour | Ombre (x / y) | Padding | Gap | Variables liées | Image (`img-color-filter+stroke`) |
+|---|---|---|---|---|---|---|---|---|
+| `card-article-base` | — | 1000 × 367 | **4 px** | 8 / 6 | 16 | 16 | `space/16` (padding, gap) | contour 4 px |
+| `card-article-mini` | — | 288 × 557,67 | **3 px** | 8 / 6 | 16 | **24** | `space/16` (padding), `space/24` (gap) | contour 2 px |
+| `card-article-media` | `>278px:pod / vid / img` | 278 × 549 | **4 px** | 8 / 6 | 16 | **24** | `space/16` (padding), `space/24` (gap) | 246 × 246, contour 2 px |
+| `card-article-media` | `<278px:pod / vid / img` | 245 × 496 | **4 px** | 8 / 6 | 16 | **24** | `space/16` (padding), `space/24` (gap) | 213 × 213, contour 2 px |
+
+Les trois formats `pod`, `vid` et `img` ont exactement les mêmes valeurs.
+
+**Éléments intégrés aux cartes** (instances de `button-date`, `button-tag`, `btn-article-cta`, `btn-sec-article-icon-only`) :
+- contour 2 px, ombre 4 / 3 **masquée** dans toutes les cartes (l'ombre existe sur le composant mais n'est pas affichée) ;
+- padding 8 sur les boutons (`space/8`), padding 0 haut et bas et 8 sur les côtés pour `button-tag` et `button-date` (`space/8`), gap 8 (`space/8`) ;
+- `media-indicator` (variantes media) : 48 × 48, contour 2 px, aucune ombre ;
+- hauteur des boutons `btn-article-cta` et `btn-sec-article-icon-only` : 40 px pour `>278px`, 36 px pour `<278px`.
+
+### 5.4 Usage par interface (instances réelles)
+
+| Interface | `logo-primary` | `button-main` | Cartes |
+|---|---|---|---|
+| `homepage:1200px` | desktop (3 px, 8 / 6) | 6 × desktop (2 px, 4 / 3) | base (largeur 944), mini × 4 (288), media `<278` × 2 (245), media `>278:pod` × 1 (largeur 352) ; tous 8 / 6 |
+| `homepage:mobile-360px` | mobile (2 px, 4 / 3) | 5 × mobile (2 px, **2 / 1,5**) **+ 1 × desktop** (largeur 108) | base (largeur 328), mini × 2 (288), media `<278` × 3 (245), media `>278:vid` × 1 (278) ; tous 8 / 6 |
+| `page-article:desktop:1200px` | desktop (3 px, 8 / 6) | 5 × desktop (2 px, 4 / 3) | media `>278:pod` × 1 (largeur 265) ; 8 / 6 |
+| `page-article:mobile:360px` | mobile (2 px, 4 / 3) | 5 × mobile (2 px, **2 / 1,5**) **+ 1 × desktop** (largeur 108) | aucune |
+
+À vérifier dans Figma : un `button-main` en variante **desktop** (largeur 108) apparaît sur les deux interfaces mobiles ; il garde l'ombre 4 / 3 alors que les autres boutons mobiles ont 2 / 1,5.
+
+### 5.5 Valeurs d'espacement non liées à une variable (dans ces composants)
+
+- `logo-primary/mobile` : padding 6 (haut, bas) et 12 (côtés) en dur.
+- `card-article-mini` : une instance `btn-sec-article-icon-only` (40 × 38) a un padding de 8 sans variable.
+
+### 5.6 SCSS (même écriture que `_padding.scss` ; mobile par défaut, bascule desktop à 1200 px)
+
+Contour : `border` avec `box-sizing: border-box` (équivalent du contour « intérieur » de Figma). Ombre : `box-shadow` sans flou.
+
+```scss
+:root {
+    --stroke-2: 2px;                                                    //STROKES                      [NEW]
+    --stroke-3: 3px;
+    --stroke-4: 4px;
+
+    --shadow-S: 2px 1.5px 0 0 var(--c-brand-sec-B-000);                 //DROP-SHADOWS (x y flou étalement couleur)   [NEW]
+    --shadow-M: 4px 3px 0 0 var(--c-brand-sec-B-000);
+    --shadow-L: 8px 6px 0 0 var(--c-brand-sec-B-000);
+
+                                                                        //LOGO-PRIMARY -> mobile (défaut)
+    --logo-stroke: var(--stroke-2);
+    --logo-shadow: var(--shadow-M);
+    --logo-pad-block: 0.375rem;                                         //6 px  [!!!] hors échelle, non lié dans Figma
+    --logo-pad-inline: 0.75rem;                                         //12 px [!!!] hors échelle, non lié dans Figma
+
+                                                                        //BUTTON-MAIN -> mobile (défaut, icône seule 48x48)
+    --btn-main-stroke: var(--stroke-2);
+    --btn-main-shadow: var(--shadow-S);
+    --btn-main-pad-block: var(--space-8);
+    --btn-main-pad-inline: var(--space-8);
+    --btn-main-gap: var(--space-8);
+
+                                                                        //CARDS -> identiques desktop et mobile
+    --card-base-stroke: var(--stroke-4);
+    --card-base-shadow: var(--shadow-L);
+    --card-base-pad: var(--space-16);
+    --card-base-gap: var(--space-16);
+
+    --card-mini-stroke: var(--stroke-3);
+    --card-mini-shadow: var(--shadow-L);
+    --card-mini-pad: var(--space-16);
+    --card-mini-gap: var(--space-24);
+
+    --card-media-stroke: var(--stroke-4);                               //>278px et <278px
+    --card-media-shadow: var(--shadow-L);
+    --card-media-pad: var(--space-16);
+    --card-media-gap: var(--space-24);
+
+    --card-img-stroke: var(--stroke-2);                                 //img-color-filter+stroke (media et mini)
+    --card-base-img-stroke: var(--stroke-4);                            //img-color-filter+stroke (base)
+
+    --card-btn-stroke: var(--stroke-2);                                 //boutons intégrés (ombre masquée dans les cartes)
+}
+
+@media (min-width: 1200px) {                                            //LOGO-PRIMARY et BUTTON-MAIN -> desktop
+    :root {
+        --logo-stroke: var(--stroke-3);
+        --logo-shadow: var(--shadow-L);
+        --logo-pad-block: var(--space-8);
+        --logo-pad-inline: var(--space-16);
+
+        --btn-main-shadow: var(--shadow-M);
+        --btn-main-pad-inline: var(--space-16);
+    }
+}
+```
+
+> Les variables `--pad-card` et `--pad-button-tag-date` de `_padding.scss` (0,5 rem et 0,25 rem) ne correspondent pas aux valeurs relevées dans Figma (padding des cartes 16 px, de `button-tag` et `button-date` 8 px sur les côtés).
+
+---
+
+## 6. Points d'attention
 
 - **Archivo Black, Archivo SemiBold, Newsreader Medium** ne sont pas dans `src/assets/fonts/` (seuls `archivo-regular`, `archivo-italic`, `bebas-regular`, `newsreader-regular`, `newsreader-italic` y sont).
 - Les anciens styles `desktop-h1` à `desktop-chapo` de `_fonts.scss` ne sont **pas** utilisés dans ces 4 interfaces : le fichier Figma emploie désormais la nomenclature `desktop+mobile/header-…`.

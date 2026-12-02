@@ -1,0 +1,27 @@
+:root {
+    --sp-4: 0.25rem;                                 //SPACING primitives                    [H][A]
+    --sp-8: 0.5rem;
+    --sp-16: 1rem;
+    --sp-24: 1.5rem;
+    --sp-32: 2rem;
+    --sp-48: 3rem;
+    --sp-64: 4rem;
+    --sp-128: 8rem;
+
+    --border-width: 1px;                                //BORDER (Figma : Responsive/border-width, 1 px sur tous les formats)
+
+                                                        //SPACING semantic -> mode mobile-578 (défaut)
+    --section-margin-inline: var(--sp-16);
+    --section-padding-top: var(--sp-32);
+    --section-padding-bottom: var(--sp-64);
+    --section-gap: var(--sp-32);
+    --gap-tags: var(--sp-4);
+}
+
+@media (min-width: 1200px) {                            //SPACING semantic -> mode desktop-1200
+    :root {
+        --section-margin-inline: var(--sp-64);
+        --section-padding-top: var(--sp-64);
+        --section-padding-bottom: var(--sp-128);
+    }
+}

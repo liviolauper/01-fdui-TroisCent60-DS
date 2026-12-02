@@ -3,98 +3,109 @@
 	src: url("../assets/fonts/bebas-regular.ttf") format("truetype");
 }
 @font-face {
-	font-family: "Archivo Regular";
+	font-family: "Archivo SemiBold";
 	src: url("../assets/fonts/archivo-regular.ttf") format("truetype");
+	font-weight: 600;
 }
 @font-face {
-	font-family: "Archivo Italic";
-	src: url("../assets/fonts/archivo-italic.ttf") format("truetype");
+	font-family: "Archivo Black";
+	src: url("../assets/fonts/archivo-regular.ttf") format("truetype");
+	font-weight: 900;
 }
 @font-face {
-	font-family: "Newsreader Regular";
+	font-family: "Newsreader Medium";
 	src: url("../assets/fonts/newsreader-regular.ttf") format("truetype");
-}
-@font-face {
-	font-family: "Newsreader Italic";
-	src: url("../assets/fonts/newsreader-italic.ttf") format("truetype");
+	font-weight: 500;
 }
 
 :root {
 	--font-bebas: "Bebas", sans-serif;
-	--font-archivo-regular: "Archivo Regular", sans-serif;
-	--font-archivo-italic: "Archivo Italic", sans-serif;
-	--font-newsreader-regular: "Newsreader Regular", serif;
-	--font-newsreader-italic: "Newsreader Italic", serif;
+	--font-archivo-semi: "Archivo SemiBold", sans-serif;
+	--font-archivo-black: "Archivo Black", sans-serif;
+	--font-newsreader-medium: "Newsreader Medium", serif;
 }
 
 
 
 // [!!!] STILL HAVE TO INCLUDE STYLES OF: [faq-question], [button-main], [button-secondary]
 
-.desktop-h1 {
-    font-family: var(--font-bebas);
-    font-size: 4.75rem;
+.header-4xs-alt {
+	font-family: var(--font-bebas);
+	font-size: 0.875rem;
 }
 
-.desktop-h2 {
-    font-family: var(--font-bebas);
-    font-size: 3.5625rem;
+.header-3xs-alt, .header-3xs-alt-under {
+	font-family: var(--font-bebas);
+	font-size: 1rem;
 }
 
-.desktop-h3 {
-    font-family: var(--font-archivo-regular);
+.header-3xs-plus-alt, .header-3xs-plus-alt-under {
+	font-family: var(--font-bebas);
+	font-size: 1.125rem;
 }
 
-.desktop-h4 {
-    font-family: var(--font-archivo-regular);
-    font-size: 2rem;
+.header-xs-alt {
+	font-family: var(--font-bebas);
+	font-size: 1.5rem;
 }
 
-.desktop-h5 {
-    font-family: var(--font-archivo-regular);
-    font-size: 1.5rem;
-}
-
-.desktop-p {
-    font-family: var(--font-newsreader-regular);
-	font-weight: 500;
-}
-
-.desktop-chapo {
-    font-family: var(--font-archivo-regular);
-    font-size: 1.25rem;
-	font-weight: 700;
-}
-
-.desktop-date {
-    font-family: var(--font-bebas);
-}
-
-.desktop-rubrique-h {												//[!!!] STYLE(S) N'EXISTE PLUS DANS FIGMA/\ A ÉTÉ MODIFIÉ [!!!]
-    font-family: var(--font-bebas);
-	line-height: 56px;
-}
-
-.desktop-h1, .desktop-h2,.desktop-date, .desktop-rubrique-h {		//[!!!] STYLE(S) N'EXISTE PLUS DANS FIGMA/\ A ÉTÉ MODIFIÉ [!!!]
-	letter-spacing: 2%;
-}
-
-.desktop-h3, .desktop-h4, .desktop-h5, .desktop-p, .desktop-chapo {
-	letter-spacing: 3%;
-}
-
-.desktop-h1, .desktop-h2,.desktop-h3, .desktop-h4, .desktop-h5, .desktop-p, .desktop-chapo, .desktop-date {
-	line-height: 1.75;
-}
-
-.desktop-h3, .desktop-rubrique-h {
+.header-m-alt, .header-m-alt-thin {
+	font-family: var(--font-bebas);
 	font-size: 2.625rem;
 }
 
-.desktop-h3, .desktop-h4, .desktop-h5 {
-	font-weight: 800;
+.header-3xs {
+	font-family: var(--font-archivo-black);
+	font-size: 1rem;
 }
 
-.desktop-p, .desktop-date {
+.header-2xs {
+	font-family: var(--font-archivo-black);
+	font-size: 1.25rem;
+}
+
+.header-xs {
+	font-family: var(--font-archivo-black);
+	font-size: 1.5rem;
+}
+
+.header-s {
+	font-family: var(--font-archivo-black);
+	font-size: 2rem;
+}
+
+.header-2xs-light {
+	font-family: var(--font-archivo-semibold);
+	font-size: 1.25rem;
+}
+
+.paragraph-xs-heavy {
+	font-family: var(--font-newsreader-medium);
 	font-size: 1rem;
+}
+
+.header-4xs-alt, .header-3xs-alt, .header-3xs-alt-under, .header-3xs-plus-alt, .header-3xs-plus-alt-under {
+	line-height: normal;
+}
+
+.header-3xs-alt-under, .header-3xs-plus-alt-under {
+	text-decoration: underline;
+}
+
+.header-xs-alt, .header-m-alt, .header-3xs, .header-2xs, .header-xs, .header-s, .header-2xs-light {
+	line-height: 1.5;
+}
+
+.header-m-alt-thin {
+	line-height: 0.8;
+}
+
+.paragraph-xs-heavy {
+	line-height: 1.75;
+}
+
+.header-4xs-alt, .header-3xs-alt, .header-3xs-alt-under, .header-3xs-plus-alt, .header-3xs-plus-alt-under,
+.header-xs-alt, .header-m-alt, .header-m-alt-thin, .header-3xs, .header-2xs, .header-xs, .header-s,
+.header-2xs-light, .paragraph-xs-heavy {
+	letter-spacing: 3%;
 }
