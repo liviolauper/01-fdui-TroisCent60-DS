@@ -95,6 +95,7 @@ Les 5 rubriques des styles `accents-rubriques` et `img-col-filter` sont reprises
 | Bebas Neue | Regular (400) | `header-4XS-alt` … `header-M-alt-thin` |   (`--font-bebas`) |
 | Archivo | Black (900) | `header-3XS`, `header-2XS`, `header-XS`, `header-S` | [NEW] fichier à ajouter |
 | Archivo | SemiBold (600) | `header-2XS-light` | [NEW] fichier à ajouter |
+| Archivo | SemiBold Italic (600) | `header-4XS-it-light` | [NEW] fichier à ajouter (ou `archivo-italic.ttf` existant) |
 | Newsreader | Medium (500) | `paragraph-XS-heavy` | [NEW] fichier à ajouter |
 
 ### SCSS (même écriture que `_fonts.scss`)
@@ -109,6 +110,11 @@ Les 5 rubriques des styles `accents-rubriques` et `img-col-filter` sont reprises
 	src: url("../assets/fonts/archivo-black.ttf") format("truetype");
 }
 @font-face {
+	font-family: "Archivo SemiBold Italic";                                   //[NEW] titre « rubriques » (header:active) [!!!] fichier archivo-semibold-italic.ttf absent de assets/fonts
+	src: url("../assets/fonts/archivo-semibold-italic.ttf") format("truetype");
+	font-style: italic;
+}
+@font-face {
 	font-family: "Archivo SemiBold";                                          //[NEW] [!!!] fichier archivo-semibold.ttf absent de assets/fonts
 	src: url("../assets/fonts/archivo-semibold.ttf") format("truetype");
 }
@@ -121,19 +127,21 @@ Les 5 rubriques des styles `accents-rubriques` et `img-col-filter` sont reprises
 	--font-bebas: "Bebas", sans-serif;                                        // 
 	--font-archivo-black: "Archivo Black", sans-serif;                        //[NEW]
 	--font-archivo-semibold: "Archivo SemiBold", sans-serif;                  //[NEW]
+	--font-archivo-semibold-italic: "Archivo SemiBold Italic", sans-serif;    //[NEW]
 	--font-newsreader-medium: "Newsreader Medium", serif;                     //[NEW]
 }
 ```
 
 ---
 
-## 3. Styles de texte (14 utilisés)
+## 3. Styles de texte (14 utilisés + 1 du header actif)
 
 Tous portent le préfixe Figma `desktop+mobile/` : un seul style pour les deux formats. Tous ont `letter-spacing` 3 %, aucune casse imposée, aucun espacement de paragraphe. Interligne « Auto » Figma = `normal` en CSS.
 
 | Style Figma | Police | Taille | Interligne | Décoration | Usage |
 |---|---|---|---|---|---|
 | `header-4XS-alt` | Bebas Neue Regular | 14 px | auto | — | [H][A] |
+| `header-4XS-it-light` | Archivo SemiBold Italic | 14 px | 150 % | — | titre « rubriques » du menu burger actif (`header:active`), pas encore dans les 4 interfaces |
 | `header-3XS-alt` | Bebas Neue Regular | 16 px | auto | — | [H][A] |
 | `header-3XS-alt-under` | Bebas Neue Regular | 16 px | auto | souligné | [H][A] |
 | `header-3XS+-alt` | Bebas Neue Regular | 18 px | auto | — | [H][A] |
@@ -198,6 +206,12 @@ Tous portent le préfixe Figma `desktop+mobile/` : un seul style pour les deux f
 	font-size: 2rem;
 }
 
+.header-4xs-it-light {
+	font-family: var(--font-archivo-semibold-italic);
+	font-size: 0.875rem;
+	font-style: italic;
+}
+
 .header-2xs-light {
 	font-family: var(--font-archivo-semibold);
 	font-size: 1.25rem;
@@ -216,7 +230,7 @@ Tous portent le préfixe Figma `desktop+mobile/` : un seul style pour les deux f
 	text-decoration: underline;
 }
 
-.header-xs-alt, .header-m-alt, .header-3xs, .header-2xs, .header-xs, .header-s, .header-2xs-light {
+.header-4xs-it-light, .header-xs-alt, .header-m-alt, .header-3xs, .header-2xs, .header-xs, .header-s, .header-2xs-light {
 	line-height: 1.5;
 }
 
@@ -230,7 +244,7 @@ Tous portent le préfixe Figma `desktop+mobile/` : un seul style pour les deux f
 
 .header-4xs-alt, .header-3xs-alt, .header-3xs-alt-under, .header-3xs-plus-alt, .header-3xs-plus-alt-under,
 .header-xs-alt, .header-m-alt, .header-m-alt-thin, .header-3xs, .header-2xs, .header-xs, .header-s,
-.header-2xs-light, .paragraph-xs-heavy {
+.header-2xs-light, .header-4xs-it-light, .paragraph-xs-heavy {
 	letter-spacing: 3%;
 }
 ```
