@@ -1,0 +1,33 @@
+<!-- footer:mobile (Figma : footer, Property 1=mobile) : affiché sous 1200px. Pas de paramètres. -->
+<!-- [!!!] icônes des réseaux = PLACEHOLDERS, à remplacer par les svgs (le 1er, nommé « Icon » dans Figma, est à identifier) -->
+<div class="footer-mobile">
+  <div class="footer-mobile-top">
+    <section class="footer-mobile-faq">
+      <include src="components/footer/faq-title:mobile.html">{ "text": "FAQ – Abonnement au journal", "controls": "faq-list-mobile" }</include>
+      <include src="components/footer/faq-questions.html">{ "id": "faq-list-mobile" }</include>
+    </section>
+  </div>
+
+  <div class="footer-mobile-mid">
+    <include src="components/footer/newsletter-sub.html"></include>
+  </div>
+
+  <div class="footer-mobile-bot">
+    <div class="footer-mobile-left">
+      <ul class="footer-socials">
+        <li><a href="#" aria-label="Réseau social">∗</a></li>
+        <li><a href="#" aria-label="Instagram">ig</a></li>
+        <li><a href="#" aria-label="Facebook">fb</a></li>
+        <li><a href="#" aria-label="LinkedIn">in</a></li>
+      </ul>
+      <include src="components/logo/sec.html"></include>
+    </div>
+    <div class="footer-mobile-right">
+      <div class="footer-mobile-links">
+        <include src="components/btns/btn-link.html">{ "href": "#", "text": "vie privée" }</include>
+        <include src="components/btns/btn-link.html">{ "href": "#", "text": "mentions légales" }</include>
+      </div>
+      <p class="footer-rights header-3xs-alt">© 2026 trois cent 60</p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,27 @@
+<!-- footer:desktop (Figma : footer, Property 1=desktop) : affiché dès 1200px. Pas de paramètres. -->
+<!-- [!!!] icônes des réseaux = PLACEHOLDERS, à remplacer par les svgs (le 1er, nommé « Icon » dans Figma, est à identifier) -->
+<div class="footer-desktop">
+  <div class="footer-desktop-top">
+    <section class="footer-desktop-faq">
+      <include src="components/footer/faq-title:desktop.html">{ "text": "FAQ – Abonnement au journal" }</include>
+      <include src="components/footer/faq-questions.html">{ "id": "faq-list-desktop" }</include>
+    </section>
+  </div>
+
+  <div class="footer-desktop-mid">
+    <include src="components/footer/newsletter-sub.html"></include>
+  </div>
+
+  <div class="footer-desktop-bot">
+    <include src="components/logo/sec.html"></include>
+    <ul class="footer-socials">
+      <li><a href="#" aria-label="Réseau social">∗</a></li>
+      <li><a href="#" aria-label="Instagram">ig</a></li>
+      <li><a href="#" aria-label="Facebook">fb</a></li>
+      <li><a href="#" aria-label="LinkedIn">in</a></li>
+    </ul>
+    <include src="components/btns/btn-link.html">{ "href": "#", "text": "vie privée" }</include>
+    <include src="components/btns/btn-link.html">{ "href": "#", "text": "mentions légales" }</include>
+    <p class="footer-rights header-3xs-alt">© 2026 trois cent 60</p>
+  </div>
+</div>

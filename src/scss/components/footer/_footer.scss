@@ -1,0 +1,251 @@
+// FOOTER (Figma : footer) -> footer:mobile par défaut, footer:desktop dès 1200px
+// Réutilise : faq-title (desktop / mobile), faq-question, logo-secondary (logo/sec), btn-link, btn-prim
+
+.footer-desktop {
+	display: none;
+}
+
+.footer-mobile {
+	display: block;
+}
+
+// ---------- parties communes ----------
+
+.footer-socials {
+	display: flex;
+	list-style: none;
+}
+
+.footer-socials a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 2rem;															//32px (mobile)
+	height: 2rem;
+	color: var(--c-brand-sec-B-250);
+	font-size: 0.875rem;													//[!!!] placeholders texte, à remplacer par les svgs
+	text-decoration: none;
+}
+
+.footer-rights {
+	color: var(--c-brand-sec-B-000);
+}
+
+.faq-questions {
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-8);
+}
+
+// ---------- newsletter (section-newsletter-sub) : mobile par défaut ----------
+
+.newsletter-sub {
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-32);
+	width: 100%;
+	padding: var(--sp-16);
+	background-color: var(--c-brand-prim-B);
+	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
+	color: var(--c-brand-sec-B-000);
+}
+
+.newsletter-sub-title {														//desktop+mobile/header-3XS (mobile)
+	font-family: var(--font-archivo-black);
+	font-size: 1rem;
+	line-height: 1.5;
+	letter-spacing: 3%;
+}
+
+.newsletter-sub-form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--sp-16);
+}
+
+.newsletter-sub-field {
+	display: flex;
+	align-items: center;
+	flex: 1;
+	gap: var(--sp-8);
+	width: 100%;
+	padding-block: var(--sp-4);
+	border-bottom: var(--border-width) solid var(--c-brand-sec-B-250);		//séparateur gris en mobile
+	color: var(--c-brand-sec-B-250);
+}
+
+.newsletter-sub-field:focus-within {
+	outline: var(--stroke-2) solid var(--c-brand-sec-B-000);
+}
+
+.newsletter-sub-icon {
+	font-size: 1.5rem;
+	line-height: 1;
+}
+
+.newsletter-sub-input {
+	flex: 1;
+	min-width: 0;
+	background: none;
+	border: 0;
+	outline: 0;
+	color: var(--c-brand-sec-B-250);
+	font-family: system-ui, sans-serif;										//Figma : SF Pro Medium 17 (sans style de texte)
+	font-size: 1.0625rem;
+}
+
+.newsletter-sub .btn-prim {
+	padding-inline: var(--sp-16);											//le texte « je m'inscris » reste visible en mobile
+}
+
+.newsletter-sub .btn-prim-txt {
+	display: inline;
+}
+
+// ---------- footer:mobile ----------
+
+.footer-mobile-top {
+	padding-inline: var(--sp-16);
+	background-color: var(--c-brand-prim-A);
+	border-bottom: var(--stroke-4) solid var(--c-brand-sec-B-000);
+}
+
+.footer-mobile-faq {
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-32);
+	padding: var(--sp-32) 0 var(--sp-64);
+}
+
+.footer-mobile-mid {
+	padding: var(--sp-32) var(--sp-16);
+}
+
+.footer-mobile-bot {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	gap: 5rem;																//80px : hors échelle d'espacement
+	padding: var(--sp-16);
+	background-color: var(--c-brand-prim-A);
+	border-top: var(--stroke-2) solid var(--c-brand-sec-B-000);
+}
+
+.footer-mobile-left, .footer-mobile-right {
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-16);
+}
+
+.footer-mobile-left .footer-socials {
+	justify-content: space-between;
+	gap: var(--sp-8);
+	width: 10.125rem;														//162px
+}
+
+.footer-mobile .logo-sec {													//Figma : le footer mobile utilise le logo-secondary desktop (162x80)
+	width: 10.125rem;
+	height: 5rem;
+	padding: var(--sp-8) var(--sp-16);
+}
+
+.footer-mobile .logo-sec-letters {
+	width: 7.75rem;
+}
+
+.footer-mobile-links {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--sp-8);
+}
+
+.footer-mobile .footer-rights {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 5rem;
+}
+
+// ---------- footer:desktop (dès 1200px) ----------
+
+@media (min-width: 1200px) {
+	.footer-mobile {
+		display: none;
+	}
+
+	.footer-desktop {
+		display: block;
+	}
+
+	.footer-socials a {
+		width: 1.5rem;														//24px (desktop)
+		height: 1.5rem;
+	}
+
+	.newsletter-sub {
+		gap: var(--sp-8);
+		max-width: 41.75rem;												//668px
+		border-width: var(--stroke-4);
+	}
+
+	.newsletter-sub-title {													//desktop+mobile/header-S
+		font-size: 2rem;
+	}
+
+	.newsletter-sub-form {
+		flex-direction: row;
+		align-items: flex-end;
+		gap: var(--sp-8);
+	}
+
+	.newsletter-sub-field {
+		border-bottom-color: var(--c-brand-sec-B-000);
+	}
+
+	.footer-desktop-top {
+		padding: var(--sp-64) var(--sp-64) var(--sp-128);
+		background-color: var(--c-brand-prim-A);
+		border-bottom: 0.5rem solid var(--c-brand-sec-B-000);				//8px
+	}
+
+	.footer-desktop-faq {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.footer-desktop .faq-questions {
+		align-items: center;
+		gap: var(--sp-32);
+		padding: var(--sp-32);
+	}
+
+	.footer-desktop .faq-question {
+		width: min(100%, 40.25rem);											//644px (fermée)
+	}
+
+	.footer-desktop .faq-question[open] {
+		width: min(100%, 65.875rem);										//1054px (ouverte)
+	}
+
+	.footer-desktop-mid {
+		display: flex;
+		justify-content: center;
+		padding: var(--sp-64) var(--sp-32);
+	}
+
+	.footer-desktop-bot {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 5rem;															//80px : hors échelle d'espacement
+		padding: var(--sp-16) var(--sp-64);
+		background-color: var(--c-brand-prim-A);
+		border-top: var(--stroke-4) solid var(--c-brand-sec-B-000);
+	}
+
+	.footer-desktop-bot .footer-socials {
+		gap: var(--sp-16);
+	}
+}
