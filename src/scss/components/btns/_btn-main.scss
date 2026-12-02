@@ -9,7 +9,7 @@
 	min-width: 3rem;
 	height: 3rem;
 	padding: var(--sp-8);
-	background-color: var(--c-brand-sec-A-1000);
+	background-color: var(--c-brand-prim-B);
 	border: var(--btn-main-stroke) solid var(--c-brand-sec-B-000);
 	box-shadow: var(--btn-main-shadow);
 	color: var(--c-brand-sec-B-000);
@@ -17,8 +17,8 @@
 	cursor: pointer;
 }
 
-.btn-main--violet {
-	background-color: var(--c-brand-prim-B);
+.btn-main--c-brand-sec-A-1000 {												//fond blanc cassé (par défaut : violet --c-brand-prim-B)
+	background-color: var(--c-brand-sec-A-1000);
 }
 
 .btn-main-icon {
