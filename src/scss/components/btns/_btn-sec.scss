@@ -1,0 +1,19 @@
+// BUTTON-SECONDARY (Figma : button-secondary) -> 145x32, identique desktop et mobile
+
+.btn-sec {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--sp-8);
+	padding: var(--sp-4) var(--sp-8);
+	background-color: var(--c-brand-sec-A-1000);
+	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
+	//box-shadow: var(--shadow-M);											//ombre 4/3 présente dans Figma mais masquée
+	color: var(--c-brand-sec-B-000);
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.btn-sec-icon {
+	font-size: 1.5rem;														//24px
+	line-height: 1;
+}

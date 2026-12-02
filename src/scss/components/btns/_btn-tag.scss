@@ -1,0 +1,23 @@
+// BUTTON-TAG (Figma : button-tag) -> 67x24, une couleur par rubrique
+
+.btn-tag {
+	display: inline-flex;
+	align-items: center;
+	padding-inline: var(--sp-8);
+	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
+	//box-shadow: var(--shadow-M);											//ombre 4/3 présente dans Figma mais masquée
+	color: var(--c-brand-sec-B-000);
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.btn-tag-hashtag {
+	font-family: var(--font-archivo-semi);									//[!!!] Figma : Archivo Light 14, sans style de texte
+	font-size: 0.875rem;
+}
+
+.btn-tag--culture { background-color: var(--c-acc-culture); }
+.btn-tag--sciences { background-color: var(--c-acc-sciences); }
+.btn-tag--sante { background-color: var(--c-acc-health); }
+.btn-tag--technologies { background-color: var(--c-acc-technologies); }
+.btn-tag--economie { background-color: var(--c-acc-economy); }

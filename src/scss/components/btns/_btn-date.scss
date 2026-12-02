@@ -1,0 +1,12 @@
+// BUTTON-DATE (Figma : button-date) -> small 70x24 (texte header-4xs-alt), big 78x24 (texte header-3xs-alt)
+
+.btn-date {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--sp-8);
+	padding-inline: var(--sp-8);
+	background-color: var(--c-brand-sec-A-1000);
+	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
+	//box-shadow: var(--shadow-M);											//ombre 4/3 présente dans Figma mais masquée
+	color: var(--c-brand-sec-B-000);
+}

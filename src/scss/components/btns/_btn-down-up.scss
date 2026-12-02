@@ -1,0 +1,24 @@
+// BUTTON:DOWN-UP (Figma : button:down-up) -> 50x48, identique desktop et mobile
+
+.btn-down-up {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 3.125rem;														//50px
+	height: 3rem;															//48px
+	background-color: var(--c-brand-prim-A);
+	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
+	box-shadow: var(--shadow-M);
+	color: var(--c-brand-sec-B-000);
+	cursor: pointer;
+}
+
+.btn-down-up-arrow {
+	width: 1.125rem;														//18px
+	height: 1.5rem;															//24px
+	fill: currentColor;
+}
+
+.btn-down-up--bot .btn-down-up-arrow {
+	transform: scaleY(-1);													//flèche vers le bas (section:bot)
+}

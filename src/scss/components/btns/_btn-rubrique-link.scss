@@ -1,0 +1,11 @@
+// BUTTON-RUBRIQUE/BUTTON-LINK (Figma : button-rubrique/button-link) -> lien souligné, sans fond ni contour
+// (le soulignement vient de la classe de texte header-3xs-plus-alt-under)
+
+.btn-rubrique-link {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--sp-8);
+	padding-inline: var(--sp-8);
+	color: var(--c-brand-sec-B-000);
+	cursor: pointer;
+}

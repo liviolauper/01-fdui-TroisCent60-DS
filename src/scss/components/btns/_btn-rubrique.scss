@@ -1,0 +1,26 @@
+// BUTTON-RUBRIQUE (Figma : button-rubrique) -> 116x38, une couleur par rubrique
+
+.btn-rubrique {
+	display: inline-flex;
+	align-items: center;
+	min-width: 7.25rem;														//116px
+	gap: var(--sp-8);
+	padding: var(--sp-8);
+	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
+	//box-shadow: var(--shadow-M);											//ombre 4/3 présente dans Figma mais masquée
+	color: var(--c-brand-sec-B-000);
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.btn-rubrique--culture { background-color: var(--c-acc-culture); }
+.btn-rubrique--sciences { background-color: var(--c-acc-sciences); }
+.btn-rubrique--sante { background-color: var(--c-acc-health); }
+.btn-rubrique--technologies { background-color: var(--c-acc-technologies); }
+.btn-rubrique--economie { background-color: var(--c-acc-economy); }
+
+.btn-rubrique--partly-hidden {												//61x27, texte header-3xs-alt
+	min-width: 0;
+	padding: var(--sp-4) var(--sp-8);
+	background-color: var(--c-brand-sec-A-800, #D4D1C4);					//[!!!] --c-brand-sec-A-800 absente de _colors.scss
+}

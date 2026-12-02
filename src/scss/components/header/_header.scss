@@ -25,26 +25,6 @@
 	position: relative;														//point d'ancrage du menu burger ouvert
 }
 
-.btn-main {																	//button-main
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	gap: var(--sp-8);
-	min-width: 3rem;
-	height: 3rem;
-	padding: var(--sp-8);
-	background-color: var(--c-brand-sec-A-1000);
-	border: var(--btn-main-stroke) solid var(--c-brand-sec-B-000);
-	box-shadow: var(--btn-main-shadow);
-	color: var(--c-brand-sec-B-000);
-	text-decoration: none;
-	cursor: pointer;
-}
-
-.btn-main--violet {
-	background-color: var(--c-brand-prim-B);
-}
-
 .header-icon {
 	font-size: 1.25rem;
 	line-height: 1;
@@ -68,10 +48,6 @@
 
 	.header-left, .header-right {
 		gap: var(--sp-16);
-	}
-
-	.btn-main {
-		padding-inline: var(--sp-16);
 	}
 
 	.header-icon {
