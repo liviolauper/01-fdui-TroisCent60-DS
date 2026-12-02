@@ -39,6 +39,10 @@
 		font-size: 1.5rem;													//24px
 	}
 
+	.btn-prim-icon--mobile {
+		display: none;														//icône visible en mobile seulement (ex. « s'abonner » : icône mobile, texte desktop)
+	}
+
 	.btn-prim-txt {
 		display: inline;
 	}

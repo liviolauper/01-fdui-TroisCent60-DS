@@ -25,15 +25,6 @@
 	position: relative;														//point d'ancrage du menu burger ouvert
 }
 
-.header-icon {
-	font-size: 1.25rem;
-	line-height: 1;
-}
-
-.header-txt {
-	display: none;															//texte visible seulement en desktop
-}
-
 @media (max-width: 1199.98px) {
 	.header.is-open .header-center {
 		visibility: hidden;													//mobile actif : logo masqué
@@ -48,18 +39,6 @@
 
 	.header-left, .header-right {
 		gap: var(--sp-16);
-	}
-
-	.header-icon {
-		font-size: 1.5rem;
-	}
-
-	.header-icon--mobile {
-		display: none;														//« s'abonner » : icône mobile, texte desktop
-	}
-
-	.header-txt {
-		display: inline;
 	}
 
 	.header.is-open .header-search {

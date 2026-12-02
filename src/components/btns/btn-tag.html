@@ -1,6 +1,5 @@
-<!-- button-tag : se combine avec la base btn-sec. Une couleur par rubrique, modificateurs :
-     btn-tag--culture | --sciences | --sante | --technologies | --economie -->
-<a class="btn-sec btn-tag btn-tag--culture" href="#">
+<!-- button-tag (Figma), se combine avec la base btn-sec. Paramètres (locals) : rubrique (culture | sciences | sante | technologies | economie), href, text. -->
+<a class="btn-sec btn-tag btn-tag--{{ rubrique }}" href="{{ href }}">
   <span class="btn-tag-hashtag" aria-hidden="true">#</span>
-  <span class="btn-tag-txt header-4xs-alt">example</span>
+  <span class="btn-tag-txt header-4xs-alt">{{ text }}</span>
 </a>

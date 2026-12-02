@@ -1,4 +1,2 @@
-<!-- button-rubrique : se combine avec la base btn-sec. Une couleur par rubrique, modificateurs :
-     btn-rubrique--culture | --sciences | --sante | --technologies | --economie
-     btn-rubrique--partly-hidden (version réduite, fond « secondary-A-800 », texte header-3xs-alt) -->
-<a class="btn-sec btn-rubrique btn-rubrique--culture header-3xs-plus-alt" href="#">culture</a>
+<!-- button-rubrique (Figma), se combine avec la base btn-sec. Paramètres (locals) : rubrique (culture | sciences | sante | technologies | economie | partly-hidden), href, text. -->
+<a class="btn-sec btn-rubrique btn-rubrique--{{ rubrique }} header-{{ rubrique === 'partly-hidden' ? '3xs' : '3xs-plus' }}-alt" href="{{ href }}">{{ text }}</a>

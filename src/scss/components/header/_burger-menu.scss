@@ -42,21 +42,9 @@
 	list-style: none;
 }
 
-.burger-menu-link {
-	display: flex;
-	align-items: center;
-	min-width: 7.25rem;
-	padding: var(--sp-8);
-	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
-	color: var(--c-brand-sec-B-000);
-	text-decoration: none;
+.burger-menu-list li {
+	display: flex;															//le bouton btn-rubrique (inline-flex) remplit la ligne, sans espace parasite
 }
-
-.burger-menu-link--culture { background-color: var(--c-acc-culture); }
-.burger-menu-link--sciences { background-color: var(--c-acc-sciences); }
-.burger-menu-link--sante { background-color: var(--c-acc-health); }
-.burger-menu-link--technologies { background-color: var(--c-acc-technologies); }
-.burger-menu-link--economie { background-color: var(--c-acc-economy); }
 
 @media (min-width: 1200px) {
 	.burger-menu-close {

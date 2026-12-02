@@ -1,6 +1,5 @@
-<!-- button:down-up : se combine avec la base btn-prim. variante « section:top » par défaut (flèche vers le haut, retour en haut de page).
-     Variante « section:bot » (flèche vers le bas) : ajouter btn-down-up--bot et adapter href et aria-label. -->
-<a class="btn-prim btn-down-up" href="#top" aria-label="Retour en haut de la page">
+<!-- button:down-up (Figma), se combine avec la base btn-prim. Paramètres (locals) : bot (false : section:top, flèche vers le haut ; true : section:bot, flèche vers le bas), href, label (aria-label). -->
+<a class="btn-prim btn-down-up{{ bot ? ' btn-down-up--bot' : '' }}" href="{{ href }}" aria-label="{{ label }}">
   <svg class="btn-down-up-arrow" viewBox="0 0 18 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <path d="M0 0H18V2.9912H0V0ZM7.48828 14.9912V24H10.5117V14.9912H18L9 5.9824L0 14.9912H7.48828Z"/>
   </svg>
