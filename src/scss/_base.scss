@@ -13,6 +13,10 @@ video {
   display: block;
 }
 
+[hidden] {
+  display: none !important;		/* un composant en display:flex/grid ne doit pas rester visible avec l'attribut hidden */
+}
+
 .variables-tst {
 	color: var(--c-brand-sec-A);
 }

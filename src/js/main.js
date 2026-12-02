@@ -21,3 +21,21 @@ if (header && burgerMenu) {
 
   window.addEventListener("resize", updateBurgerOverflow);	// changement desktop <-> mobile pendant que le menu est ouvert
 }
+
+// Titre mobile de la FAQ (.faq-title-mobile) : ouvre / ferme la liste de questions qu'il contrôle ([aria-controls="id-de-la-liste"])
+// La liste est masquée avec l'attribut hidden tant que le titre est fermé (aria-expanded="false")
+function setFaqOpen(button, isOpen) {
+  button.setAttribute("aria-expanded", isOpen);
+  const list = document.getElementById(button.getAttribute("aria-controls"));
+  if (list) list.hidden = !isOpen;
+}
+
+document.querySelectorAll(".faq-title-mobile").forEach((button) => {
+  setFaqOpen(button, button.getAttribute("aria-expanded") === "true");	// état initial : la liste suit le bouton
+});
+
+document.addEventListener("click", (event) => {
+  const button = event.target.closest(".faq-title-mobile");
+  if (!button) return;
+  setFaqOpen(button, button.getAttribute("aria-expanded") !== "true");
+});
