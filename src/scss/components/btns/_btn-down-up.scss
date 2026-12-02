@@ -1,16 +1,11 @@
 // BUTTON:DOWN-UP (Figma : button:down-up) -> 50x48, identique desktop et mobile
+// S'utilise avec la base .btn-prim (hauteur, contour, centrage) : ne redéfinit que la largeur, le fond et l'ombre fixe
 
 .btn-down-up {
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
 	width: 3.125rem;														//50px
-	height: 3rem;															//48px
+	padding: 0;
 	background-color: var(--c-brand-prim-A);
-	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
-	box-shadow: var(--shadow-M);
-	color: var(--c-brand-sec-B-000);
-	cursor: pointer;
+	box-shadow: var(--shadow-M);											//4/3 en desktop ET mobile (btn-prim : 2/1.5 en mobile)
 }
 
 .btn-down-up-arrow {

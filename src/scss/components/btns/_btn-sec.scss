@@ -1,4 +1,5 @@
 // BUTTON-SECONDARY (Figma : button-secondary) -> 145x32, identique desktop et mobile
+// BASE des petits boutons : btn-rubrique, btn-tag et btn-date s'utilisent avec elle (class="btn-sec btn-tag ...") et ne redéfinissent que ce qui diffère
 
 .btn-sec {
 	display: inline-flex;

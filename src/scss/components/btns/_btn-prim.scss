@@ -1,7 +1,7 @@
 // BUTTON-MAIN (Figma : button-main) -> mobile par défaut (48x48, icône seule), desktop dès 1200px (texte visible)
 // [!!!] padding en --sp-* : les variables --btn-main-pad-* de _spacing.scss peuvent pointer vers --space-* (inexistantes)
 
-.btn-main {
+.btn-prim {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
@@ -17,29 +17,29 @@
 	cursor: pointer;
 }
 
-.btn-main--c-brand-sec-A-1000 {												//fond blanc cassé (par défaut : violet --c-brand-prim-B)
+.btn-prim--c-brand-sec-A-1000 {												//fond blanc cassé (par défaut : violet --c-brand-prim-B)
 	background-color: var(--c-brand-sec-A-1000);
 }
 
-.btn-main-icon {
+.btn-prim-icon {
 	font-size: 1.25rem;														//20px
 	line-height: 1;
 }
 
-.btn-main-txt {
+.btn-prim-txt {
 	display: none;															//texte visible seulement en desktop
 }
 
 @media (min-width: 1200px) {
-	.btn-main {
+	.btn-prim {
 		padding-inline: var(--sp-16);
 	}
 
-	.btn-main-icon {
+	.btn-prim-icon {
 		font-size: 1.5rem;													//24px
 	}
 
-	.btn-main-txt {
+	.btn-prim-txt {
 		display: inline;
 	}
 }
