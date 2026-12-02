@@ -21,11 +21,6 @@
 	background-color: var(--c-brand-sec-A-1000);
 }
 
-.btn-prim-icon {
-	font-size: 1.25rem;														//20px
-	line-height: 1;
-}
-
 .btn-prim-txt {
 	display: none;															//texte visible seulement en desktop
 }
@@ -33,10 +28,6 @@
 @media (min-width: 1200px) {
 	.btn-prim {
 		padding-inline: var(--sp-16);
-	}
-
-	.btn-prim-icon {
-		font-size: 1.5rem;													//24px
 	}
 
 	.btn-prim-icon--mobile {

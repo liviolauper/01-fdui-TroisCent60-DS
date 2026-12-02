@@ -17,8 +17,6 @@
 	height: 3.9375rem;
 	background-color: var(--c-brand-sec-B-250);
 	color: var(--c-brand-prim-A);											//pictogramme orange sur fond gris foncé
-	font-size: 2rem;
-	line-height: 1;
 }
 
 // --- mobile : bouton déroulant (closed / open) ---
@@ -34,11 +32,6 @@
 	color: var(--c-brand-sec-B-250);
 	text-align: left;
 	cursor: pointer;
-}
-
-.faq-title-mobile-chevron {
-	font-size: 1.5rem;
-	line-height: 1;
 }
 
 .faq-title-mobile[aria-expanded="true"] {

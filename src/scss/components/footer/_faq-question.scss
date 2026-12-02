@@ -1,5 +1,6 @@
 // FAQ-QUESTION (Figma : footer > faq-question) -> mobile par défaut (mobile:answer-hidden / mobile:answer-shown), desktop dès 1200px
 // Fermée = answer-hidden (<details> fermé), ouverte = answer-shown (<details open>)
+// Les styles de texte viennent uniquement des classes de _fonts.scss, posées dans faq-question.html
 
 .faq-question {
 	padding: var(--sp-8);
@@ -31,25 +32,13 @@
 	display: none;
 }
 
-.faq-question-chevron {
-	font-size: 1.25rem;														//20px
-	line-height: 1.5;
-}
-
 .faq-question[open] .faq-question-chevron {
 	transform: rotate(90deg);												//chevron-open (›) -> chevron-close (⌄)
 }
 
-.faq-question-txt {															//style desktop+mobile/header-3XS (mobile)
-	font-family: var(--font-archivo-black);
-	font-size: 1rem;
-	line-height: 1.5;
-	letter-spacing: 3%;
-}
-
 .faq-question-answer {
 	margin-top: var(--sp-8);
-	color: var(--c-brand-sec-B-000);										//[!!!] mobile : Figma utilise paragraph-2XS-heavy (non défini dans _fonts.scss)
+	color: var(--c-brand-sec-B-000);
 }
 
 @media (min-width: 1200px) {
@@ -65,17 +54,5 @@
 
 	.faq-question-line {
 		gap: var(--sp-8);
-	}
-
-	.faq-question-chevron {
-		font-size: 1.5rem;													//24px
-	}
-
-	.faq-question-txt {														//desktop+mobile/header-2XS (fermée)
-		font-size: 1.25rem;
-	}
-
-	.faq-question[open] .faq-question-txt {									//desktop+mobile/header-XS (ouverte)
-		font-size: 1.5rem;
 	}
 }

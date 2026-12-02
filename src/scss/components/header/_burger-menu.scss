@@ -19,8 +19,6 @@
 	padding: var(--sp-16);
 	background: none;
 	border: 0;
-	font-size: 1.25rem;
-	line-height: 1;
 	cursor: pointer;
 }
 
@@ -44,10 +42,4 @@
 
 .burger-menu-list li {
 	display: flex;															//le bouton btn-rubrique (inline-flex) remplit la ligne, sans espace parasite
-}
-
-@media (min-width: 1200px) {
-	.burger-menu-close {
-		font-size: 1.5rem;
-	}
 }

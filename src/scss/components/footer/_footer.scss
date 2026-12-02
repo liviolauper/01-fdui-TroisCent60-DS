@@ -23,7 +23,6 @@
 	width: 2rem;															//32px (mobile)
 	height: 2rem;
 	color: var(--c-brand-sec-B-250);
-	font-size: 0.875rem;													//[!!!] placeholders texte, à remplacer par les svgs
 	text-decoration: none;
 }
 
@@ -50,13 +49,6 @@
 	color: var(--c-brand-sec-B-000);
 }
 
-.newsletter-sub-title {														//desktop+mobile/header-3XS (mobile)
-	font-family: var(--font-archivo-black);
-	font-size: 1rem;
-	line-height: 1.5;
-	letter-spacing: 3%;
-}
-
 .newsletter-sub-form {
 	display: flex;
 	flex-direction: column;
@@ -79,11 +71,6 @@
 	outline: var(--stroke-2) solid var(--c-brand-sec-B-000);
 }
 
-.newsletter-sub-icon {
-	font-size: 1.5rem;
-	line-height: 1;
-}
-
 .newsletter-sub-input {
 	flex: 1;
 	min-width: 0;
@@ -91,8 +78,6 @@
 	border: 0;
 	outline: 0;
 	color: var(--c-brand-sec-B-250);
-	font-family: system-ui, sans-serif;										//Figma : SF Pro Medium 17 (sans style de texte)
-	font-size: 1.0625rem;
 }
 
 .newsletter-sub .btn-prim {
@@ -188,10 +173,6 @@
 		gap: var(--sp-8);
 		max-width: 41.75rem;												//668px
 		border-width: var(--stroke-4);
-	}
-
-	.newsletter-sub-title {													//desktop+mobile/header-S
-		font-size: 2rem;
 	}
 
 	.newsletter-sub-form {
