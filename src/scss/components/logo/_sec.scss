@@ -1,0 +1,30 @@
+// LOGO-SECONDARY (Figma : logo-secondary) -> sans fond ni ombre, contour 2px ; mobile par défaut, desktop dès 1200px
+
+.logo-sec {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 6.6667rem;
+	height: 3.3333rem;
+	padding: 0.375rem 0.75rem;												//6px / 12px : hors échelle dans Figma
+	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
+	color: var(--c-brand-sec-B-000);
+}
+
+.logo-sec-letters {
+	width: 4.9169rem;														//78.67px
+	height: auto;
+	fill: currentColor;
+}
+
+@media (min-width: 1200px) {
+	.logo-sec {
+		width: 10rem;
+		height: 5rem;
+		padding: var(--sp-8) var(--sp-16);
+	}
+
+	.logo-sec-letters {
+		width: 7.75rem;														//124px
+	}
+}

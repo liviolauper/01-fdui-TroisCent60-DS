@@ -1,0 +1,92 @@
+// HEADER (Figma : header) -> mobile par défaut, desktop dès 1200px
+// [!!!] padding en --sp-* : les variables --btn-main-pad-* / --logo-pad-* de _SPACING.scss pointent encore vers --space-* (inexistantes)
+
+.header {
+	position: relative;
+	z-index: 10;															//le menu burger ouvert recouvre la page
+}
+
+.header-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0.75rem var(--sp-8);											//12px haut/bas : hors échelle dans Figma
+	background-color: var(--c-brand-prim-A);
+	border-bottom: var(--stroke-2) solid var(--c-brand-sec-B-000);
+}
+
+.header-left, .header-right {
+	display: flex;
+	align-items: center;
+	gap: var(--sp-8);
+}
+
+.header-left {
+	position: relative;														//point d'ancrage du menu burger ouvert
+}
+
+.btn-main {																	//button-main
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--sp-8);
+	min-width: 3rem;
+	height: 3rem;
+	padding: var(--sp-8);
+	background-color: var(--c-brand-sec-A-1000);
+	border: var(--btn-main-stroke) solid var(--c-brand-sec-B-000);
+	box-shadow: var(--btn-main-shadow);
+	color: var(--c-brand-sec-B-000);
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.btn-main--violet {
+	background-color: var(--c-brand-prim-B);
+}
+
+.header-icon {
+	font-size: 1.25rem;
+	line-height: 1;
+}
+
+.header-txt {
+	display: none;															//texte visible seulement en desktop
+}
+
+@media (max-width: 1199.98px) {
+	.header.is-open .header-center {
+		visibility: hidden;													//mobile actif : logo masqué
+	}
+}
+
+@media (min-width: 1200px) {
+	.header-top {
+		padding: var(--sp-32) var(--sp-64);
+		border-bottom-width: var(--stroke-4);
+	}
+
+	.header-left, .header-right {
+		gap: var(--sp-16);
+	}
+
+	.btn-main {
+		padding-inline: var(--sp-16);
+	}
+
+	.header-icon {
+		font-size: 1.5rem;
+	}
+
+	.header-icon--mobile {
+		display: none;														//« s'abonner » : icône mobile, texte desktop
+	}
+
+	.header-txt {
+		display: inline;
+	}
+
+	.header.is-open .header-search {
+		visibility: hidden;													//desktop actif : « rechercher » masqué
+	}
+}

@@ -44,25 +44,25 @@
                                                                         //BUTTON-MAIN -> mobile (défaut, icône seule 48x48)
     --btn-main-stroke: var(--stroke-2);
     --btn-main-shadow: var(--shadow-S);
-    --btn-main-pad-block: var(--space-8);
-    --btn-main-pad-inline: var(--space-8);
-    --btn-main-gap: var(--space-8);
+    --btn-main-pad-block: var(--sp-8);
+    --btn-main-pad-inline: var(--sp-8);
+    --btn-main-gap: var(--sp-8);
 
                                                                         //CARDS -> identiques desktop et mobile
     --card-base-stroke: var(--stroke-4);
     --card-base-shadow: var(--shadow-L);
-    --card-base-pad: var(--space-16);
-    --card-base-gap: var(--space-16);
+    --card-base-pad: var(--sp-16);
+    --card-base-gap: var(--sp-16);
 
     --card-mini-stroke: var(--stroke-3);
     --card-mini-shadow: var(--shadow-L);
-    --card-mini-pad: var(--space-16);
-    --card-mini-gap: var(--space-24);
+    --card-mini-pad: var(--sp-16);
+    --card-mini-gap: var(--sp-24);
 
     --card-media-stroke: var(--stroke-4);                               //>278px et <278px
     --card-media-shadow: var(--shadow-L);
-    --card-media-pad: var(--space-16);
-    --card-media-gap: var(--space-24);
+    --card-media-pad: var(--sp-16);
+    --card-media-gap: var(--sp-24);
 
     --card-img-stroke: var(--stroke-2);                                 //img-color-filter+stroke (media et mini)
     --card-base-img-stroke: var(--stroke-4);                            //img-color-filter+stroke (base)
@@ -74,10 +74,10 @@
     :root {
         --logo-stroke: var(--stroke-3);
         --logo-shadow: var(--shadow-L);
-        --logo-pad-block: var(--space-8);
-        --logo-pad-inline: var(--space-16);
+        --logo-pad-block: var(--sp-8);
+        --logo-pad-inline: var(--sp-16);
 
         --btn-main-shadow: var(--shadow-M);
-        --btn-main-pad-inline: var(--space-16);
+        --btn-main-pad-inline: var(--sp-16);
     }
 }
