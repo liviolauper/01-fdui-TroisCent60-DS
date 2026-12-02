@@ -1,0 +1,7 @@
+<!-- faq-title:mobile (Figma : mobile:title-dropdown, états closed / open). Paramètres (locals) : text, controls (id de la liste de questions à ouvrir ou fermer).
+     Fermé : aria-expanded="false" ; ouvert : aria-expanded="true". [!!!] L'ouverture / fermeture (aria-expanded + liste de questions) reste à brancher en JavaScript. -->
+<!-- [!!!] chevron › = PLACEHOLDER, à remplacer par svg -->
+<button class="faq-title-mobile" type="button" aria-expanded="false" aria-controls="{{ controls }}">
+  <span class="faq-title-mobile-chevron" aria-hidden="true">›</span>
+  <span class="faq-title-mobile-txt header-xs-alt">{{text}}</span>
+</button>

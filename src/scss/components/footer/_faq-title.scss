@@ -1,0 +1,54 @@
+// FAQ-TITLE (Figma : footer > section-faq > title en desktop, mobile:title-dropdown en mobile)
+
+// --- desktop : titre + pictogramme, filet de 4px dessous ---
+.faq-title-desktop {
+	display: flex;
+	align-items: center;
+	gap: var(--sp-8);
+	border-bottom: var(--stroke-4) solid var(--c-brand-sec-B-250);
+	color: var(--c-brand-sec-B-250);
+}
+
+.faq-title-desktop-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 3.9375rem;														//63px
+	height: 3.9375rem;
+	background-color: var(--c-brand-sec-B-250);
+	color: var(--c-brand-prim-A);											//pictogramme orange sur fond gris foncé
+	font-size: 2rem;
+	line-height: 1;
+}
+
+// --- mobile : bouton déroulant (closed / open) ---
+.faq-title-mobile {
+	display: flex;
+	align-items: center;
+	gap: var(--sp-4);
+	width: 100%;
+	padding: var(--sp-8) var(--sp-16);
+	background-color: var(--c-brand-sec-A-1000);
+	border: var(--stroke-2) solid var(--c-brand-sec-B-250);
+	box-shadow: var(--shadow-M);
+	color: var(--c-brand-sec-B-250);
+	text-align: left;
+	cursor: pointer;
+}
+
+.faq-title-mobile-chevron {
+	font-size: 1.5rem;
+	line-height: 1;
+}
+
+.faq-title-mobile[aria-expanded="true"] {
+	background-color: var(--c-brand-sec-A-800, #D4D1C4);					//[!!!] --c-brand-sec-A-800 absente de _colors.scss
+	border-color: var(--c-brand-sec-B-000);
+	border-bottom-width: 0;
+	box-shadow: none;
+	color: var(--c-brand-sec-B-000);
+}
+
+.faq-title-mobile[aria-expanded="true"] .faq-title-mobile-chevron {
+	transform: rotate(90deg);												//chevron-open (›) -> chevron-close (⌄)
+}

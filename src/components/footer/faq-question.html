@@ -1,0 +1,10 @@
+<!-- faq-question (Figma : faq-question, états answer-hidden / answer-shown, desktop et mobile). Paramètres (locals) : question, answer.
+     Fermée par défaut ; pour afficher la réponse d'office, ajouter l'attribut open sur <details>. -->
+<!-- [!!!] chevron › = PLACEHOLDER, à remplacer par svg -->
+<details class="faq-question">
+  <summary class="faq-question-line">
+    <span class="faq-question-chevron" aria-hidden="true">›</span>
+    <span class="faq-question-txt">{{ question }}</span>
+  </summary>
+  <p class="faq-question-answer paragraph-xs-heavy">{{ answer }}</p>
+</details>

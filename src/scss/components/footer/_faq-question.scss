@@ -1,0 +1,81 @@
+// FAQ-QUESTION (Figma : footer > faq-question) -> mobile par défaut (mobile:answer-hidden / mobile:answer-shown), desktop dès 1200px
+// Fermée = answer-hidden (<details> fermé), ouverte = answer-shown (<details open>)
+
+.faq-question {
+	padding: var(--sp-8);
+	background-color: var(--c-brand-sec-A-1000);
+	border-style: solid;
+	border-color: var(--c-brand-sec-B-600);
+	border-width: var(--stroke-2) 0 0 var(--stroke-2);						//haut et gauche seulement
+	color: var(--c-brand-sec-B-300);
+}
+
+.faq-question[open] {
+	padding-inline: var(--sp-16);
+	background-color: var(--c-brand-prim-A);
+	border-color: var(--c-brand-sec-B-000);
+	border-width: var(--stroke-2);
+	box-shadow: var(--shadow-S);											//2/1.5 en mobile
+	color: var(--c-brand-sec-B-000);
+}
+
+.faq-question-line {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--sp-4);
+	list-style: none;
+	cursor: pointer;
+}
+
+.faq-question-line::-webkit-details-marker {
+	display: none;
+}
+
+.faq-question-chevron {
+	font-size: 1.25rem;														//20px
+	line-height: 1.5;
+}
+
+.faq-question[open] .faq-question-chevron {
+	transform: rotate(90deg);												//chevron-open (›) -> chevron-close (⌄)
+}
+
+.faq-question-txt {															//style desktop+mobile/header-3XS (mobile)
+	font-family: var(--font-archivo-black);
+	font-size: 1rem;
+	line-height: 1.5;
+	letter-spacing: 3%;
+}
+
+.faq-question-answer {
+	margin-top: var(--sp-8);
+	color: var(--c-brand-sec-B-000);										//[!!!] mobile : Figma utilise paragraph-2XS-heavy (non défini dans _fonts.scss)
+}
+
+@media (min-width: 1200px) {
+	.faq-question {
+		padding-inline: var(--sp-16);
+		border-width: var(--stroke-4) 0 0 var(--stroke-4);
+	}
+
+	.faq-question[open] {
+		border-width: var(--stroke-2);
+		box-shadow: var(--shadow-M);										//4/3 en desktop
+	}
+
+	.faq-question-line {
+		gap: var(--sp-8);
+	}
+
+	.faq-question-chevron {
+		font-size: 1.5rem;													//24px
+	}
+
+	.faq-question-txt {														//desktop+mobile/header-2XS (fermée)
+		font-size: 1.25rem;
+	}
+
+	.faq-question[open] .faq-question-txt {									//desktop+mobile/header-XS (ouverte)
+		font-size: 1.5rem;
+	}
+}
