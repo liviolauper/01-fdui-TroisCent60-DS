@@ -1,0 +1,1 @@
+header/ titre "rubriques" ≠ italique -> seul élément en Archivo + Italique => incohérence
