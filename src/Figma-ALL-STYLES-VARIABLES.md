@@ -7,7 +7,7 @@
 - `page-article:mobile:360px` (328:7544, largeur 360 px ; le cadre homonyme de 578 px est exclu)
 - `page-article:desktop:1200px` (353:8280)
 
-**Légende** : `[H]` utilisé dans homepage · `[A]` utilisé dans page-article · `[NEW]` absent des fichiers `_colors.scss` / `_fonts.scss` / `_padding.scss` actuels · `[OK]` déjà présent.
+**Légende** : `[H]` utilisé dans homepage · `[A]` utilisé dans page-article · `[NEW]` absent des fichiers `_colors.scss` / `_fonts.scss` / `_padding.scss` actuels · ` ` déjà présent.
 Format repris de `_colors.scss` (teinte `--xxx-nnn` puis alias sémantique `--c-…`), de `_fonts.scss` (`@font-face`, `--font-…`, classes de style de texte) et de `_padding.scss` (variables dans `:root`).
 
 > Aucun autre fichier du projet n'a été modifié. Ce document est un relevé, à copier ensuite dans `src/scss/tokens/`.
@@ -20,54 +20,69 @@ Aucune variable de couleur n'existe dans Figma : toutes les couleurs sont des **
 
 | Style Figma | Hex | Usage | Rôle | État |
 |---|---|---|---|---|
-| `neu360/brand/main-A` | `#FFA552` | fond [H][A] | primaire A (orange) | [OK] |
-| `neu360/brand/main-B` | `#B8A9FA` | fond [H][A] | primaire B (violet) | [OK] |
-| `neu360/brand/secondary-A-1000` | `#FFFDF5` | fond [H][A] | secondaire A (blanc cassé) | [OK] |
-| `neu360/brand/secondary-B-000` | `#000000` | fond + contour [H][A] | secondaire B (noir) | [OK] |
-| `neu360/brand/secondary-B-250` | `#404040` | fond + contour [H][A] | secondaire B | [OK] |
+| `neu360/brand/main-A` | `#FFA552` | fond [H][A] | primaire A (orange) |   |
+| `neu360/brand/main-B` | `#B8A9FA` | fond [H][A] | primaire B (violet) |   |
+| `neu360/brand/secondary-A-1000` | `#FFFDF5` | fond [H][A] | secondaire A (blanc cassé) |   |
+| `neu360/brand/secondary-B-000` | `#000000` | fond + contour [H][A] | secondaire B (noir) |   |
+| `neu360/brand/secondary-B-250` | `#404040` | fond + contour [H][A] | secondaire B |   |
 | `neu360/brand/secondary-B-300` | `#4D4D4D` | fond [H][A] | secondaire B | [NEW] |
-| `neu360/brand/secondary-B-500` | `#808080` | contour [A] | secondaire B | [OK] |
+| `neu360/brand/secondary-B-500` | `#808080` | contour [A] | secondaire B |   |
 | `neu360/brand/secondary-B-600` | `#999999` | fond + contour [H][A] | secondaire B | [NEW] |
 | `neu360/brand/pink-media-80` | `#F5A3DA` | fond [H][A] | rose média (80 %) | [NEW] |
-| `neu360/accents-rubriques/blue-sciences` | `#74B9FF` | fond [A] | rubrique Sciences | [OK] |
-| `neu360/accents-rubriques/green-santé` | `#88D498` | fond [H] | rubrique Santé | [OK] |
+| `neu360/accents-rubriques/red-culture` | `#FF6B6B` | non utilisé ici | rubrique Culture |   |
+| `neu360/accents-rubriques/blue-sciences` | `#74B9FF` | fond [A] | rubrique Sciences |   |
+| `neu360/accents-rubriques/green-santé` | `#88D498` | fond [H] | rubrique Santé |   |
+| `neu360/accents-rubriques/yellow-technologies` | `#FFD23F` | non utilisé ici | rubrique Technologies |   |
+| `neu360/accents-rubriques/grey-économie` | `#A39F8F` | non utilisé ici | rubrique Économie |   |
+| `neu360/img-col-filter/red-culture` | `#FF6B6B` à 60 % | non utilisé ici | filtre rubrique Culture | [NEW] |
 | `neu360/img-col-filter/blue-sciences` | `#74B9FF` à 60 % | filtre image [A] | filtre rubrique Sciences | [NEW] |
 | `neu360/img-col-filter/green-santé` | `#88D498` à 60 % | filtre image [H] | filtre rubrique Santé | [NEW] |
+| `neu360/img-col-filter/yellow-technologies` | `#FFD23F` à 60 % | non utilisé ici | filtre rubrique Technologies | [NEW] |
+| `neu360/img-col-filter/grey-économie` | `#A39F8F` à 60 % | non utilisé ici | filtre rubrique Économie | [NEW] |
 
-Non utilisés ici (donc non relevés) : `secondary-A-800`, accents `culture`, `technologies`, `economy`, autres filtres d'image.
+Les 5 rubriques des styles `accents-rubriques` et `img-col-filter` sont reprises, y compris celles non utilisées dans les 4 interfaces. Non relevé : `secondary-A-800`.
 
 ### SCSS (même écriture que `_colors.scss`)
 
 ```scss
 :root {                                         //BRAND COLORS
-  --orange-500: #FFA552;                      //brand primary color-A -> tint                       [OK]
-  --violet-500: #B8A9FA;                      //brand primary color-B -> tint                       [OK]
-  --c-brand-prim-A: var(--orange-500);          //brand primary color-A                              [OK]
-  --c-brand-prim-B: var(--violet-500);          //brand primary color-B                              [OK]
-  --white-1000: #FFFDF5;                      //brand secondary color-A-1000 -> tint                [OK]
-  --black-000: #000000;                       //brand secondary color-B-000 -> tint                 [OK]
-  --black-250: #404040;                       //brand secondary color-B-250 -> tint                 [OK]
+  --orange-500: #FFA552;                      //brand primary color-A -> tint                       
+  --violet-500: #B8A9FA;                      //brand primary color-B -> tint                        
+  --c-brand-prim-A: var(--orange-500);          //brand primary color-A                               
+  --c-brand-prim-B: var(--violet-500);          //brand primary color-B                               
+  --white-1000: #FFFDF5;                      //brand secondary color-A-1000 -> tint                 
+  --black-000: #000000;                       //brand secondary color-B-000 -> tint                  
+  --black-250: #404040;                       //brand secondary color-B-250 -> tint                  
   --black-300: #4D4D4D;                       //brand secondary color-B-300 -> tint                 [NEW]
-  --black-500: #808080;                       //brand secondary color-B-500 -> tint                 [OK]
+  --black-500: #808080;                       //brand secondary color-B-500 -> tint                  
   --black-600: #999999;                       //brand secondary color-B-600 -> tint                 [NEW]
-  --c-brand-sec-A-1000: var(--white-1000);     //brand secondary color-A-1000                       [OK]
-  --c-brand-sec-B-000: var(--black-000);       //brand secondary color-B-000                        [OK]
-  --c-brand-sec-B-250: var(--black-250);       //brand secondary color-B-250                        [OK]
+  --c-brand-sec-A-1000: var(--white-1000);     //brand secondary color-A-1000                        
+  --c-brand-sec-B-000: var(--black-000);       //brand secondary color-B-000                         
+  --c-brand-sec-B-250: var(--black-250);       //brand secondary color-B-250                         
   --c-brand-sec-B-300: var(--black-300);       //brand secondary color-B-300                        [NEW]
-  --c-brand-sec-B-500: var(--black-500);       //brand secondary color-B-500                        [OK]
+  --c-brand-sec-B-500: var(--black-500);       //brand secondary color-B-500                         
   --c-brand-sec-B-600: var(--black-600);       //brand secondary color-B-600                        [NEW]
   --pink-80: #F5A3DA;                         //brand pink-media-80 -> tint                         [NEW]
   --c-brand-pink-media-80: var(--pink-80);      //brand pink-media-80                                [NEW]
 
                                                 //ACCENT COLORS/RUBRIQUES
-  --blue-500: #74B9FF;                        //blue-sciences -> tint                               [OK]
-  --c-acc-sciences: var(--blue-500);            //blue-sciences                                      [OK]
-  --green-500: #88D498;                       //green-health -> tint                                [OK]
-  --c-acc-health: var(--green-500);             //green-health (Figma : « green-santé »)             [OK]
+  --red-500: #FF6B6B;                         //red-culture -> tint                                  
+  --c-acc-culture: var(--red-500);              //red-culture                                         
+  --blue-500: #74B9FF;                        //blue-sciences -> tint                                
+  --c-acc-sciences: var(--blue-500);            //blue-sciences                                       
+  --green-500: #88D498;                       //green-health -> tint (Figma : « green-santé »)       
+  --c-acc-health: var(--green-500);             //green-health                                        
+  --yellow-500: #FFD23F;                      //yellow-technologies -> tint                          
+  --c-acc-technologies: var(--yellow-500);      //yellow-technologies                                 
+  --grey-500: #A39F8F;                        //grey-economy -> tint (Figma : « grey-économie »)     
+  --c-acc-economy: var(--grey-500);             //grey-economy                                        
 
                                                 //IMAGE COLOR FILTERS (accent à 60 % d'opacité)
-  --c-img-filter-sciences: rgb(116 185 255 / 60%);   //blue-sciences filter                         [NEW]
-  --c-img-filter-health: rgb(136 212 152 / 60%);     //green-health filter (Figma : « green-santé ») [NEW]
+  --c-img-filter-culture: rgb(255 107 107 / 60%);       //red-culture filter                         [NEW]
+  --c-img-filter-sciences: rgb(116 185 255 / 60%);      //blue-sciences filter                       [NEW]
+  --c-img-filter-health: rgb(136 212 152 / 60%);        //green-health filter (Figma : « green-santé ») [NEW]
+  --c-img-filter-technologies: rgb(255 210 63 / 60%);   //yellow-technologies filter                 [NEW]
+  --c-img-filter-economy: rgb(163 159 143 / 60%);       //grey-economy filter (Figma : « grey-économie ») [NEW]
 }
 ```
 
@@ -77,7 +92,7 @@ Non utilisés ici (donc non relevés) : `secondary-A-800`, accents `culture`, `t
 
 | Police Figma | Graisse | Utilisée par | État |
 |---|---|---|---|
-| Bebas Neue | Regular (400) | `header-4XS-alt` … `header-M-alt-thin` | [OK] (`--font-bebas`) |
+| Bebas Neue | Regular (400) | `header-4XS-alt` … `header-M-alt-thin` |   (`--font-bebas`) |
 | Archivo | Black (900) | `header-3XS`, `header-2XS`, `header-XS`, `header-S` | [NEW] fichier à ajouter |
 | Archivo | SemiBold (600) | `header-2XS-light` | [NEW] fichier à ajouter |
 | Newsreader | Medium (500) | `paragraph-XS-heavy` | [NEW] fichier à ajouter |
@@ -86,7 +101,7 @@ Non utilisés ici (donc non relevés) : `secondary-A-800`, accents `culture`, `t
 
 ```scss
 @font-face {                                                                //FONT-FAMILIES
-	font-family: "Bebas";                                                     //[OK]
+	font-family: "Bebas";                                                     // 
 	src: url("../assets/fonts/bebas-regular.ttf") format("truetype");
 }
 @font-face {
@@ -103,7 +118,7 @@ Non utilisés ici (donc non relevés) : `secondary-A-800`, accents `culture`, `t
 }
 
 :root {
-	--font-bebas: "Bebas", sans-serif;                                        //[OK]
+	--font-bebas: "Bebas", sans-serif;                                        // 
 	--font-archivo-black: "Archivo Black", sans-serif;                        //[NEW]
 	--font-archivo-semibold: "Archivo SemiBold", sans-serif;                  //[NEW]
 	--font-newsreader-medium: "Newsreader Medium", serif;                     //[NEW]
