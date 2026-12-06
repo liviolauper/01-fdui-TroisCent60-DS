@@ -1,0 +1,17 @@
+// ARTICLE:IMG (Figma : components:page-article > article:img) -> s'utilise avec .card-img (filtre de la rubrique), contour de 4px
+// Bouton « more » (img:show-more) : 48x48 violet en haut à droite (Figma : 2px du bord), ombre présente mais masquée
+
+.article-img {
+	--card-img-stroke: var(--stroke-4);
+	width: 100%;
+}
+
+.article-img-more {
+	position: absolute;
+	top: 0.125rem;															//2px
+	right: 0.125rem;
+	z-index: 1;																//au-dessus du filtre de couleur
+	width: 3rem;															//48px
+	padding: 0;
+	box-shadow: none;
+}

@@ -1,0 +1,27 @@
+// CHAPÔ (Figma : composant distant « chapô ») -> guillemet de 18px de la couleur de la rubrique, puis texte (classe header-2xs-semi)
+
+.chapo {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	padding: var(--sp-32) var(--sp-16);
+}
+
+.chapo-quote {
+	width: 1.125rem;														//18px
+	height: auto;
+}
+
+.chapo-quote path {
+	fill: currentColor;
+}
+
+.chapo-txt {
+	color: var(--c-brand-sec-B-000);
+}
+
+.chapo--culture { color: var(--c-acc-culture); }
+.chapo--sciences { color: var(--c-acc-sciences); }
+.chapo--sante { color: var(--c-acc-health); }
+.chapo--technologies { color: var(--c-acc-technologies); }
+.chapo--economie { color: var(--c-acc-economy); }
