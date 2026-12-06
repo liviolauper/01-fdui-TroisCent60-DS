@@ -1,0 +1,30 @@
+<!-- mid+bot (Figma : interfaces > homepage:desktop > section-1 > mid+bot ; homepage:mobile > section-1 > bot) :
+     la carte principale (card-article-base) puis les cartes secondaires (card-article-mini). Pas de paramètres.
+     Desktop : 3 cartes mini côte à côte (la 4e est masquée dans Figma, elle n'est pas reprise) ; mobile : 2 cartes mini empilées (la 3e est masquée par le SCSS). -->
+<!-- [!!!] contenus = PLACEHOLDERS repris de Figma (même article répété) -->
+<div class="mid-bot">
+  <div class="mid-bot-mid">
+    <include src="components/cards/card-article-base.html">
+      { "href": "page-article.html", "rubrique": "sante", "type": "txt", "datetime": "2026-03-10", "date": "10.03.2026", "author": "Nicolas Durand",
+        "title": "Comment le sommeil influence notre productivité", "tags": ["santé", "sommeil", "productivité", "bien-être", "neurosciences"],
+        "intro": "Dormir suffisamment ne se résume pas à éviter la fatigue : un sommeil de qualité améliore la concentration, la prise de décision et même la créativité. Découvrez comment optimiser vos nuits pour booster votre efficacité au quotidien." }
+    </include>
+  </div>
+  <div class="mid-bot-bot">
+    <include src="components/cards/card-article-mini.html">
+      { "href": "page-article.html", "rubrique": "sante", "type": "txt", "datetime": "2026-03-10", "date": "10.03.2026", "author": "Nicolas Durand",
+        "title": "Comment le sommeil influence notre productivité", "tags": ["santé", "sommeil"],
+        "intro": "Dormir suffisamment ne se résume pas à éviter la fatigue : un sommeil de qualité améliore la concentration, la prise de décision et même la créativité. Découvrez comment optimiser vos nuits pour booster votre efficacité au quotidien." }
+    </include>
+    <include src="components/cards/card-article-mini.html">
+      { "href": "page-article.html", "rubrique": "sante", "type": "txt", "datetime": "2026-03-10", "date": "10.03.2026", "author": "Nicolas Durand",
+        "title": "Comment le sommeil influence notre productivité", "tags": ["santé", "sommeil"],
+        "intro": "Dormir suffisamment ne se résume pas à éviter la fatigue : un sommeil de qualité améliore la concentration, la prise de décision et même la créativité. Découvrez comment optimiser vos nuits pour booster votre efficacité au quotidien." }
+    </include>
+    <include src="components/cards/card-article-mini.html">
+      { "href": "page-article.html", "rubrique": "sante", "type": "txt", "datetime": "2026-03-10", "date": "10.03.2026", "author": "Nicolas Durand",
+        "title": "Comment le sommeil influence notre productivité", "tags": ["santé", "sommeil"],
+        "intro": "Dormir suffisamment ne se résume pas à éviter la fatigue : un sommeil de qualité améliore la concentration, la prise de décision et même la créativité. Découvrez comment optimiser vos nuits pour booster votre efficacité au quotidien." }
+    </include>
+  </div>
+</div>

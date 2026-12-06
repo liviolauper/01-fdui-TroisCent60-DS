@@ -1,0 +1,40 @@
+// MID+BOT (Figma : homepage:desktop > section-1 > mid+bot ; homepage:mobile > section-1 > bot) -> mobile par défaut, desktop dès 1200px
+
+.mid-bot {
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-48);
+}
+
+.mid-bot-bot {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--sp-16);
+	padding-bottom: 0.375rem;												//6px : place de l'ombre des cartes (hors échelle dans Figma)
+}
+
+.mid-bot-bot > :nth-child(n + 3) {
+	display: none;															//mobile : 2 cartes mini (Figma)
+}
+
+@media (min-width: 1200px) {
+	.mid-bot {
+		gap: 0;
+	}
+
+	.mid-bot-mid, .mid-bot-bot {
+		padding: 0 var(--sp-64) 0.375rem;									//6px : place de l'ombre des cartes (hors échelle dans Figma)
+	}
+
+	.mid-bot-bot {
+		flex-direction: row;
+		flex-wrap: wrap;
+		align-items: flex-start;
+		gap: 0;																//[!!!] Figma : aucun espace entre les cartes mini
+	}
+
+	.mid-bot-bot > :nth-child(n + 3) {
+		display: flex;
+	}
+}
