@@ -1,0 +1,52 @@
+// BOT (Figma : components:homepage > bot ; homepage:desktop > section-2 > bot) : carrousel des articles-médias -> mobile par défaut, desktop dès 1200px
+// Mobile : cartes sur toute la largeur puis boutons précédent / suivant dessous ; desktop : boutons de part et d'autre des cartes
+
+.homepage-bot {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-areas:
+		"cards cards"
+		"prev next";
+	gap: var(--sp-24) var(--sp-32);
+}
+
+.homepage-bot-cards {
+	grid-area: cards;
+	display: flex;
+	align-items: center;
+	min-width: 0;
+	padding: 0 var(--sp-8) var(--sp-8) 0;									//place de l'ombre des cartes (8/6px)
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	list-style: none;
+}
+
+.homepage-bot-cards > li {
+	display: flex;
+	flex: none;
+	scroll-snap-align: start;
+}
+
+.homepage-bot-prev {
+	grid-area: prev;
+	justify-self: end;
+}
+
+.homepage-bot-next {
+	grid-area: next;
+	justify-self: start;
+}
+
+@media (min-width: 1200px) {
+	.homepage-bot {
+		grid-template-columns: auto minmax(0, 52.625rem) auto;				//842px : largeur des cartes dans Figma
+		grid-template-areas: "prev cards next";
+		justify-content: center;
+		align-items: center;
+		gap: var(--sp-16);
+	}
+
+	.homepage-bot-prev, .homepage-bot-next {
+		justify-self: auto;
+	}
+}
