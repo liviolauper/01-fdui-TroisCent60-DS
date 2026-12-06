@@ -1,0 +1,29 @@
+<!-- card-article-mini (Figma : cards > card-article-mini) : 288px de large, identique en desktop et mobile.
+     Paramètres (locals) : href (page de l'article), rubrique (culture | sciences | sante | technologies | economie), type (txt | pod | vid | img),
+     datetime, date, author, title, tags (liste, sans #), intro. Optionnels : img (chemin de l'image), alt. -->
+<!-- [!!!] image = PLACEHOLDER tant que img n'est pas donné (Figma : « card-placeholder 1 ») -->
+<article class="card card-article-mini">
+  <div class="card-article-mini-top">
+    <div class="card-img card-img--{{rubrique}} card-article-mini-img">
+      <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>
+    </div>
+    <div class="card-top">
+      <include src="components/btns/btn-date.html">{ "size": "small", "datetime": "{{datetime}}", "text": "{{date}}" }</include>
+      <include src="components/cards/article-type.html">{ "type": "{{type}}", "iconOnly": true }</include>
+    </div>
+  </div>
+  <div class="card-article-mini-mid">
+    <div class="card-mid-top">
+      <include src="components/cards/author.html">{ "name": "{{author}}", "href": "#" }</include>
+      <h2 class="card-title header-2xs">{{title}}</h2>
+      <ul class="card-tags">
+        <each loop="tag in tags"><li><include src="components/btns/btn-tag.html">{ "rubrique": "{{rubrique}}", "href": "#", "text": "{{tag}}" }</include></li></each>
+      </ul>
+    </div>
+    <p class="card-intro paragraph-xs-med">{{intro}}</p>
+  </div>
+  <div class="card-bot">
+    <include src="components/btns/btn-sec-article-icon-only.html">{ "size": "big", "href": "{{href}}", "label": "Lire l’article", "main": true }</include>
+    <include src="components/btns/btn-sec-article-icon-only.html">{ "size": "big", "href": "#", "label": "Partager l’article" }</include>
+  </div>
+</article>

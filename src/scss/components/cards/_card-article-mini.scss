@@ -1,0 +1,24 @@
+// CARD-ARTICLE-MINI (Figma : cards > card-article-mini) -> s'utilise avec .card, 288px de large, identique desktop et mobile
+
+.card-article-mini {
+	flex-direction: column;													//contour de l'image : --card-img-stroke (2px, _spacing.scss)
+	padding: var(--card-mini-pad);
+	gap: var(--card-mini-gap);
+	width: 18rem;															//288px
+	border-width: var(--card-mini-stroke);
+}
+
+.card-article-mini-top {
+	display: flex;
+	flex-direction: column;
+}
+
+.card-article-mini-mid {
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-16);
+}
+
+.card-article-mini .card-bot {
+	gap: var(--sp-8);														//[!!!] Figma : 10px (hors échelle)
+}
