@@ -1,0 +1,8 @@
+// BG-PATTERN (Figma : interfaces > bg-pattern:constellation) : motif « constellation » sur le fond violet de la page
+// Figma : motif à 10 % de sa taille, pavage hexagonal vertical, espacement -5 % ; ici, simple répétition de l'image (pavage approché)
+
+body {
+	background-image: url("../assets/img/pattern-no-padding.png");
+	background-size: 35.21875rem auto;										//563.5px = 5635px x 10 %
+	background-repeat: repeat;
+}

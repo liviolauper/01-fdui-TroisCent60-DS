@@ -11,7 +11,12 @@
     <main>
       <section>
         <include src="components/section.html"
-        locals='{"name": "Nos derniers articles"}'></include>
+        locals='{"name": "Nos derniers articles", "icon": "time"}'></include>
+        <include src="components/homepage/mid-bot.html"></include>
+      </section>
+      <section>
+        <include src="components/section.html">{ "name": "Nos articles-médias", "icon": "img--section-icon" }</include>
+        <include src="components/homepage/bot.html"></include>
       </section>
       <!-- [!!!] filled with placeholders [!!!]
       <section class="hero">
