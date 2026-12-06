@@ -1,0 +1,30 @@
+// CARD-ARTICLE-MEDIA (Figma : cards > card-article-media) -> s'utilise avec .card
+// big = variantes >278px (278px de large) ; small = variantes <278px (245px de large) ; image carrée
+
+.card-article-media {
+	flex-direction: column;													//contour de l'image : --card-img-stroke (2px, _spacing.scss)
+	padding: var(--card-media-pad);
+	gap: var(--card-media-gap);
+	width: 17.375rem;														//278px
+	border-width: var(--card-media-stroke);
+}
+
+.card-article-media--small {
+	width: 15.3125rem;														//245px
+}
+
+.card-article-media-top {
+	position: relative;														//point d'ancrage du media-indicator
+	display: flex;
+	flex-direction: column;
+}
+
+.card-article-media-img {
+	aspect-ratio: 1 / 1;
+}
+
+.card-article-media-top .media-indicator {
+	position: absolute;
+	top: -0.5rem;															//Figma : -8 / -8 par rapport à l'image
+	left: -0.5rem;
+}
