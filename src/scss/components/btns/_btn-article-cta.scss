@@ -1,0 +1,25 @@
+// BTN-ARTICLE-CTA (Figma : cards > btn-article-cta) -> s'utilise avec la base .btn-sec : ne redéfinit que la hauteur, le padding, le fond et l'icône
+// big = variantes >278px (40px de haut) ; small = variantes <278px (36px de haut) ; ombre 4/3 présente dans Figma mais masquée
+
+.btn-article-cta {
+	height: 2.5rem;															//40px
+	padding: var(--sp-8);
+	background-color: var(--c-brand-prim-A);
+}
+
+.btn-article-cta--small {
+	height: 2.25rem;														//36px
+}
+
+.btn-article-cta-icon {
+	width: auto;
+	height: 1.5rem;															//24px (play 14x24, go 26x24)
+}
+
+.btn-article-cta--small .btn-article-cta-icon {
+	height: 1.25rem;														//20px (play 12x20, go 22x20)
+}
+
+.btn-article-cta-icon path {
+	fill: currentColor;
+}

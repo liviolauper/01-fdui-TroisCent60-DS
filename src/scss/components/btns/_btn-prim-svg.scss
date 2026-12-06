@@ -1,0 +1,17 @@
+// BTN-PRIM-SVG : icône svg de assets/icons dans un bouton .btn-prim (Figma : button-main > icons) -> 20px en mobile, 24px en desktop
+// (btn-prim.html affiche son icône en texte : les nouveaux boutons à icône svg sont écrits avec les classes de btn-prim et <icon class="btn-prim-svg">)
+
+.btn-prim-svg {
+	width: auto;
+	height: 1.25rem;														//20px
+}
+
+.btn-prim-svg path {
+	fill: currentColor;
+}
+
+@media (min-width: 1200px) {
+	.btn-prim-svg {
+		height: 1.5rem;														//24px
+	}
+}

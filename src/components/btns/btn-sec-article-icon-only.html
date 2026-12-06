@@ -1,0 +1,7 @@
+<!-- btn-sec-article-icon-only (Figma : cards > btn-sec-article-icon-only, variantes >278px / <278px), se combine avec la base btn-sec.
+     Paramètres (locals) : size (big : >278px | small : <278px), href, label (aria-label).
+     Optionnel : main (true : variante « btn-sec-article-icon-only/main » de card-article-mini, fond orange et icône go ; composant distant dans Figma). -->
+<a class="btn-sec btn-sec-article-icon-only btn-sec-article-icon-only--{{size}}{{this.main ? ' btn-sec-article-icon-only--main' : ''}}" href="{{href}}" aria-label="{{label}}">
+  <if condition="this.main"><icon src="assets/icons/go.svg" class="btn-sec-article-icon-only-icon" aria-hidden="true"></icon></if>
+  <else><icon src="assets/icons/share.svg" class="btn-sec-article-icon-only-icon" aria-hidden="true"></icon></else>
+</a>

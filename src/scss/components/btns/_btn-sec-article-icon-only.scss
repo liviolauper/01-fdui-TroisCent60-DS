@@ -1,0 +1,36 @@
+// BTN-SEC-ARTICLE-ICON-ONLY (Figma : cards > btn-sec-article-icon-only) -> s'utilise avec la base .btn-sec : ne redéfinit que la taille, le padding et le fond
+// big = >278px (40x40, icône 24px) ; small = <278px (40x36, icône 20px) ; main = variante distante « /main » de card-article-mini (fond orange, 40x38)
+
+.btn-sec-article-icon-only {
+	justify-content: center;
+	width: 2.5rem;															//40px
+	height: 2.5rem;
+	padding: var(--sp-8);
+	background-color: var(--c-brand-prim-B);
+}
+
+.btn-sec-article-icon-only--small {
+	height: 2.25rem;														//36px
+}
+
+.btn-sec-article-icon-only--main {
+	height: 2.375rem;														//38px
+	background-color: var(--c-brand-prim-A);
+}
+
+.btn-sec-article-icon-only-icon {
+	width: auto;
+	height: 1.5rem;															//24px
+}
+
+.btn-sec-article-icon-only--small .btn-sec-article-icon-only-icon {
+	height: 1.25rem;														//20px
+}
+
+.btn-sec-article-icon-only--main .btn-sec-article-icon-only-icon {
+	height: 1.375rem;														//22px (go 24x22)
+}
+
+.btn-sec-article-icon-only-icon path {
+	fill: currentColor;
+}
