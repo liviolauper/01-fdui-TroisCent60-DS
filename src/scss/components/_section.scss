@@ -1,0 +1,85 @@
+// SECTION (Figma : homepage > section-1 / section-2, page-article > section-1) -> mobile par défaut, desktop dès 1200px
+// Les <section> de <main> n'ont pas de classe dans index.html : elles sont ciblées par « main > section »
+// section-top = Figma « top » (homepage) et « section:title » (page article), composant section.html
+
+main > section {
+	position: relative;														//point d'ancrage des boutons posés en absolu (button:down-up, info)
+	display: flex;
+	flex-direction: column;
+	gap: var(--section-gap);
+	padding: var(--section-padding-top) var(--section-margin-inline) var(--section-padding-bottom);
+	background-color: var(--c-brand-sec-A-1000);
+	border-bottom: 1rem solid var(--c-brand-sec-B-000);						//16px
+}
+
+.section-top {
+	display: flex;
+	align-items: center;
+	gap: var(--sp-8);
+	width: fit-content;
+	border-bottom: var(--stroke-2) solid var(--c-brand-prim-A);				//homepage : filet orange
+}
+
+.section-top:has(.section-sign) {
+	border-bottom-color: var(--c-brand-sec-B-000);							//page article : filet noir
+}
+
+.section-title {
+	color: var(--c-brand-sec-B-000);
+}
+
+// --- homepage : pictogramme (section:icon) ---
+.section-icon {
+	order: -1;																//mobile : le pictogramme précède le titre
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: 2.5rem;															//40px
+	height: 2.5rem;
+	background-color: var(--c-brand-prim-A);
+	color: var(--c-brand-sec-A-1000);
+}
+
+.section-icon-svg {
+	width: 1.25rem;															//20px
+	height: auto;
+}
+
+.section-icon-svg path {
+	fill: currentColor;
+}
+
+// --- page article : signe de la rubrique (rubrique:sign) ---
+.section-sign {
+	flex: none;
+	width: 1.5rem;															//24px
+	height: 3rem;															//48px
+	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
+}
+
+.section-sign--culture { background-color: var(--c-acc-culture); }
+.section-sign--sciences { background-color: var(--c-acc-sciences); }
+.section-sign--sante { background-color: var(--c-acc-health); }
+.section-sign--technologies { background-color: var(--c-acc-technologies); }
+.section-sign--economie { background-color: var(--c-acc-economy); }
+
+@media (min-width: 1200px) {
+	.section-top {
+		border-bottom-width: var(--stroke-4);
+	}
+
+	.section-icon {
+		order: 0;															//desktop : le pictogramme suit le titre
+		width: 3rem;														//48px
+		height: 3rem;
+	}
+
+	.section-icon-svg {
+		width: 1.5rem;														//24px
+	}
+
+	.section-sign {
+		border-width: var(--stroke-4);
+	}
+}
