@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Trois Cent 60 - La mission Europa Clipper</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="scss/main.scss" />
+  </head>
+  <body>
+    <!-- page-article (Figma : interfaces > page-article:desktop:1200px / page-article:mobile:360px) -->
+    <include src="components/header/header.html"></include>
+    <main>
+      <section>
+        <include src="components/section.html">{ "name": "rubrique sciences", "rubrique": "sciences" }</include>
+
+        <!-- mobile : bouton « info » qui ouvre article:infos-sup (Figma : button-main + info, en haut à droite de section-1) -->
+        <a class="btn-prim page-article-info" href="#infos-sup" aria-label="Informations sur l’article">
+          <icon src="assets/icons/info.svg" class="btn-prim-svg" aria-hidden="true"></icon>
+        </a>
+        <!-- desktop : button:down-up (section:bot) vers la fin de l'article -->
+        <div class="page-article-down">
+          <include src="components/btns/btn-down-up.html">{ "bot": true, "href": "#partage", "label": "Aller à la fin de l’article" }</include>
+        </div>
+
+        <article class="page-article" id="article">
+          <div class="page-article-top">
+            <div class="page-article-title">
+              <include src="components/btns/btn-date.html">{ "size": "big", "datetime": "2025-10-20", "text": "20.10.2025" }</include>
+              <!-- [!!!] Figma : header-S en desktop, header-XS en mobile ; une seule classe de texte possible ici, celle du desktop -->
+              <h2 class="page-article-title-txt header-s">La mission Europa Clipper : à la recherche de vie extraterrestre dans les océans de Jupiter</h2>
+            </div>
+            <include src="components/page-article/article:img.html">{ "rubrique": "sciences" }</include>
+          </div>
+
+          <div class="page-article-bot">
+            <div class="page-article-left">
+              <div class="page-article-txt">
+                <include src="components/page-article/chapo.html">
+                  { "rubrique": "sciences", "text": "La sonde Europa Clipper, lancée le 10 octobre 2024, atteindra Jupiter en avril 2030 pour une mission de quatre ans. Découvrez les enjeux de cette exploration et ce qu’elle pourrait révéler sur notre place dans l’univers." }
+                </include>
+                <div class="page-article-paras">
+                  <include src="components/page-article/para.html">{ "text": "La sonde Europa Clipper, lancée le 10 octobre 2024, mettra près de six ans à atteindre Jupiter. Une fois sur place, elle effectuera 45 survols rapprochés d’Europe entre 2030 et 2034, analysant sa surface glacée et son océan souterrain à l’aide de neuf instruments scientifiques." }</include>
+                  <include src="components/page-article/para.html">{ "text": "Les scientifiques pensent que cet océan, chauffé par les forces de marée exercées par Jupiter, pourrait contenir des ingrédients essentiels à la vie, comme de l’eau liquide, des sels minéraux, et une source d’énergie." }</include>
+                  <include src="components/page-article/para.html">{ "text": "Les scientifiques pensent que cet océan, chauffé par les forces de marée exercées par Jupiter, pourrait contenir des ingrédients essentiels à la vie, comme de l’eau liquide, des sels minéraux, et une source d’énergie." }</include>
+                  <include src="components/page-article/para:title.html">{ "text": "Des instruments de pointe" }</include>
+                  <include src="components/page-article/para.html">{ "text": "La sonde est équipée de neuf instruments scientifiques, dont des caméras haute résolution, des spectromètres pour analyser la composition de la surface, et un radar capable de percer la glace pour étudier la structure de l’océan sous-jacent. L’un des objectifs principaux est de cartographier la surface d’Europe et d’identifier les zones où l’océan pourrait être le plus proche de la surface, facilitant ainsi de futures missions d’exploration." }</include>
+                  <include src="components/page-article/para:title.html">{ "text": "Un environnement extrême" }</include>
+                  <include src="components/page-article/para.html">{ "text": "Europe est soumise à un environnement radiatif intense en raison de sa proximité avec Jupiter. Pour résister à ces conditions, la sonde est dotée d’un bouclier anti-radiation et effectuera des survols rapides pour limiter son exposition. Malgré ces défis, les données recueillies pourraient révolutionner notre compréhension des mondes océaniques et de leur potentiel à abriter la vie." }</include>
+                  <include src="components/page-article/para:title.html">{ "text": "Et après ?" }</include>
+                  <include src="components/page-article/para.html">{ "text": "Si Europa Clipper confirme la présence de conditions favorables à la vie, la prochaine étape pourrait être l’envoi d’un atterrisseur pour analyser directement le matériau de surface, voire forer la glace pour accéder à l’océan. Une telle mission, bien que complexe, ouvrirait la voie à une nouvelle ère dans la recherche de vie extraterrestre." }</include>
+                </div>
+              </div>
+              <div class="page-article-share" id="partage">
+                <a class="btn-prim header-3xs-plus-alt" href="#" aria-label="Partager l’article">
+                  <icon src="assets/icons/share.svg" class="btn-prim-svg" aria-hidden="true"></icon>
+                  <span class="btn-prim-txt">partager l’article</span>
+                </a>
+              </div>
+            </div>
+
+            <include src="components/page-article/article:infos-sup.html">
+              { "rubrique": "sciences", "tags": ["santé", "sommeil", "productivité", "bien-être", "neurosciences"], "author": "Lucas Moreau" }
+            </include>
+          </div>
+        </article>
+      </section>
+    </main>
+    <include src="components/footer/footer.html"></include>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>

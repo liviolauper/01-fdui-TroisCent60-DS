@@ -1,0 +1,95 @@
+// PAGE ARTICLE (Figma : interfaces > page-article:mobile:360px / page-article:desktop:1200px) -> mise en page propre à page-article.html
+// mobile par défaut, desktop dès 1200px
+
+.page-article {
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-16);
+}
+
+.page-article-top {
+	display: flex;
+	flex-direction: column;
+	padding-inline: var(--sp-16);
+}
+
+.page-article-title {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--sp-4);
+}
+
+.page-article-title-txt {
+	color: var(--c-brand-sec-B-000);
+}
+
+.page-article-bot {
+	display: flex;
+	flex-direction: column;
+}
+
+.page-article-left {
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-64);
+	padding-left: var(--sp-16);
+}
+
+.page-article-txt, .page-article-paras {
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-32);
+}
+
+.page-article-share .btn-prim {
+	padding-inline: var(--sp-8);
+}
+
+.page-article-share .btn-prim-txt {
+	display: inline;														//Figma : le texte « partager l'article » reste visible en mobile
+}
+
+// --- bouton « info » (mobile) : ouvre article:infos-sup ---
+.page-article-info {
+	position: absolute;
+	top: var(--section-padding-top);										//Figma : 32px du haut, 16px de la droite
+	right: var(--section-margin-inline);
+}
+
+// --- button:down-up (desktop) ---
+.page-article-down {
+	display: none;
+}
+
+@media (min-width: 1200px) {
+	.page-article-info {
+		display: none;
+	}
+
+	.page-article-down {
+		display: block;
+		position: absolute;
+		top: var(--sp-32);													//Figma : bouton à 32px du haut et de la droite de la section
+		right: var(--sp-32);
+	}
+
+	.page-article-top {
+		padding-inline: var(--sp-64);
+	}
+
+	.page-article-bot {
+		flex-direction: row;
+		justify-content: space-between;
+		gap: var(--sp-16);
+	}
+
+	.page-article-left {
+		flex: 1;
+		padding: 0 var(--sp-128) 0 var(--sp-64);
+	}
+
+	.page-article-share .btn-prim {
+		padding-inline: var(--sp-16);
+	}
+}
