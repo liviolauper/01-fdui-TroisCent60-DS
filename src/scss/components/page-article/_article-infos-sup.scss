@@ -1,0 +1,79 @@
+// ARTICLE:INFOS-SUP (Figma : components:page-article > article:infos-sup) -> mobile par défaut, desktop dès 1200px
+// Mobile (mobile:active) : panneau orange de 274px, masqué tant que #infos-sup n'est pas ciblé (lien du bouton « info », sélecteur :target)
+// Desktop (desktop:inactive) : colonne de droite de 347px, toujours visible, filet gris à gauche
+
+.infos-sup {
+	display: none;
+}
+
+.infos-sup:target {
+	position: fixed;
+	top: 0;
+	right: 0;
+	z-index: 20;															//au-dessus du header (z-index 10)
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-48);
+	width: min(100%, 17.125rem);											//274px
+	height: 100%;
+	padding: var(--sp-16);
+	overflow-y: auto;
+	background-color: var(--c-brand-prim-A);
+}
+
+.infos-sup-close {
+	align-self: flex-start;
+	flex: none;
+}
+
+.infos-sup-block {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--sp-4);
+}
+
+.infos-sup-info {
+	color: var(--c-brand-sec-B-000);
+}
+
+// --- carte de l'auteur·e (author:card) : s'utilise avec .card ---
+.infos-sup-author {
+	flex-direction: column;
+	align-items: center;
+	gap: var(--sp-4);
+	width: 100%;
+}
+
+.infos-sup-author-name {
+	color: var(--c-brand-sec-B-000);
+}
+
+.infos-sup-author-img {
+	width: 100%;
+	aspect-ratio: 1 / 1;													//Figma : contour seul, sans filtre de couleur
+}
+
+.infos-sup .card-article-media {
+	width: 100%;
+}
+
+@media (min-width: 1200px) {
+	.infos-sup, .infos-sup:target {
+		position: static;
+		display: flex;
+		flex-direction: column;
+		flex: none;
+		gap: var(--sp-48);
+		width: 21.6875rem;													//347px
+		height: auto;
+		padding: 0 var(--sp-64) 0 var(--sp-16);
+		overflow: visible;
+		background-color: transparent;
+		border-left: var(--stroke-2) solid var(--c-brand-sec-B-500);
+	}
+
+	.infos-sup-close {
+		display: none;
+	}
+}

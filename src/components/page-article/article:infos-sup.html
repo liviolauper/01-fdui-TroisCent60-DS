@@ -1,0 +1,28 @@
+<!-- article:infos-sup (Figma : components:page-article > article:infos-sup, variantes desktop:inactive / desktop:active / mobile:active) :
+     tags, auteur·e de l'article et article du même genre.
+     Paramètres (locals) : rubrique (couleur des tags), tags (liste, sans #), author.
+     Desktop : colonne de droite toujours visible. Mobile : panneau masqué, ouvert par un lien vers #infos-sup (bouton « info » de la page)
+     et fermé par le bouton « quit » (sélecteur CSS :target, sans JavaScript). -->
+<!-- [!!!] image de l'auteur·e et contenu de la carte = PLACEHOLDERS repris de Figma -->
+<aside class="infos-sup" id="infos-sup" aria-label="Informations sur l’article">
+  <a class="btn-prim infos-sup-close" href="#article" aria-label="Fermer les informations">
+    <icon src="assets/icons/quit.svg" class="btn-prim-svg" aria-hidden="true"></icon>
+  </a>
+  <ul class="card-tags infos-sup-tags">
+    <each loop="tag in tags"><li><include src="components/btns/btn-tag.html">{ "rubrique": "{{rubrique}}", "href": "#", "text": "{{tag}}" }</include></li></each>
+  </ul>
+  <div class="infos-sup-block">
+    <p class="infos-sup-info header-3xs-alt">auteur de cet article</p>
+    <div class="card infos-sup-author">
+      <p class="infos-sup-author-name header-xs-alt">{{author}}</p>
+      <div class="card-img infos-sup-author-img"></div>
+    </div>
+  </div>
+  <div class="infos-sup-block">
+    <p class="infos-sup-info header-3xs-alt">plus d’articles du genre</p>
+    <include src="components/cards/card-article-media.html">
+      { "size": "big", "href": "page-article.html", "rubrique": "sante", "type": "pod", "datetime": "2026-03-10", "date": "10.03.2026",
+        "author": "Nicolas Durand", "title": "Comment le sommeil influence notre productivité", "tags": ["santé", "sommeil"] }
+    </include>
+  </div>
+</aside>
