@@ -1,7 +1,7 @@
 <!-- faq-title:mobile (Figma : mobile:title-dropdown, états closed / open). Paramètres (locals) : text, controls (id de la liste de questions à ouvrir ou fermer).
      Fermé : aria-expanded="false" ; ouvert : aria-expanded="true". main.js bascule aria-expanded et masque / affiche (attribut hidden) l'élément dont l'id est donné dans controls. -->
 <!-- [!!!] chevron › = PLACEHOLDER, à remplacer par svg -->
-<button class="faq-title-mobile" type="button" aria-expanded="false" aria-controls="{{ controls }}">
+<button class="faq-title-mobile" type="button" aria-expanded="false" aria-controls="{{controls}}">
   <span class="faq-title-mobile-chevron" aria-hidden="true">›</span>
   <span class="faq-title-mobile-txt header-xs-alt">{{text}}</span>
 </button>

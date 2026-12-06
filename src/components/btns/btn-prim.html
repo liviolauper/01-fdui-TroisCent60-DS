@@ -1,6 +1,6 @@
 <!-- button-main (Figma). Paramètres (locals) : classes (classes en plus, ex. btn-prim--c-brand-sec-A-1000 ; fond violet par défaut), href, label (aria-label), icon, iconMobileOnly (true : icône visible en mobile seulement), text (vide : icône seule). Texte visible en desktop, icône seule en mobile. -->
 <!-- [!!!] icônes = PLACEHOLDERS, à remplacer par les svgs (share, email, avatar, search, menu, bell, arrow-left, arrow-right, quit, info) -->
-<a class="btn-prim {{ classes }} header-3xs-plus-alt" href="{{ href }}" aria-label="{{ label }}">
-  <span class="btn-prim-icon{{ iconMobileOnly ? ' btn-prim-icon--mobile' : '' }}" aria-hidden="true">{{ icon }}</span>
-  <if condition="text"><span class="btn-prim-txt">{{ text }}</span></if>
+<a class="btn-prim {{classes}} header-3xs-plus-alt" href="{{href}}" aria-label="{{label}}">
+  <span class="btn-prim-icon{{iconMobileOnly ? ' btn-prim-icon--mobile' : ''}}" aria-hidden="true">{{icon}}</span>
+  <if condition="text"><span class="btn-prim-txt">{{text}}</span></if>
 </a>
