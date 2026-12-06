@@ -1,0 +1,30 @@
+// ARTICLE-TYPE (Figma : cards > article-type) -> 24px de haut, fond gris, icône et texte blanc cassé
+
+.article-type {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--sp-8);
+	height: 1.5rem;															//24px
+	padding-inline: var(--sp-8);
+	background-color: var(--c-brand-sec-B-600);
+	color: var(--c-brand-sec-A-1000);
+}
+
+.article-type-icon {
+	width: 1rem;															//16px (txt-icon : 12x14 dans Figma)
+	height: 1rem;
+}
+
+.article-type-icon path {
+	fill: currentColor;
+}
+
+// --- icône seule (card-article-mini) : le nom reste lisible par les lecteurs d'écran ---
+.article-type--icon-only .article-type-name {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}

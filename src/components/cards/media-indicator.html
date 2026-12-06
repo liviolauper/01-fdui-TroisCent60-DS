@@ -1,0 +1,6 @@
+<!-- media-indicator (Figma : cards > media-indicator, variantes pod / vid / img). Paramètres (locals) : type (pod | vid | img). -->
+<span class="media-indicator" aria-hidden="true">
+  <if condition="type === 'vid'"><icon src="assets/icons/vid.svg" class="media-indicator-icon"></icon></if>
+  <elseif condition="type === 'img'"><icon src="assets/icons/img.svg" class="media-indicator-icon"></icon></elseif>
+  <else><icon src="assets/icons/volume.svg" class="media-indicator-icon"></icon></else>
+</span>

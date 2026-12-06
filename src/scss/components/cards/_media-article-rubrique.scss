@@ -1,0 +1,16 @@
+// MEDIA-ARTICLE-RUBRIQUE (Figma : cards > media-article-rubrique) -> étiquette de rubrique de 24px de haut, fond de la couleur de la rubrique
+
+.media-article-rubrique {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	height: 1.5rem;															//24px
+	padding-inline: var(--sp-8);
+	color: var(--c-brand-sec-B-000);
+}
+
+.media-article-rubrique--culture { background-color: var(--c-acc-culture); }
+.media-article-rubrique--sciences { background-color: var(--c-acc-sciences); }
+.media-article-rubrique--sante { background-color: var(--c-acc-health); }
+.media-article-rubrique--technologies { background-color: var(--c-acc-technologies); }
+.media-article-rubrique--economie { background-color: var(--c-acc-economy); }

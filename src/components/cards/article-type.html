@@ -1,0 +1,20 @@
+<!-- article-type (Figma : cards > article-type, variantes txt / pod / vid / img). Paramètres (locals) : type (txt | pod | vid | img).
+     Optionnel : iconOnly (true : icône seule, le nom reste lisible par les lecteurs d'écran ; Figma : card-article-mini). -->
+<span class="article-type{{this.iconOnly ? ' article-type--icon-only' : ''}}">
+  <if condition="type === 'pod'">
+    <icon src="assets/icons/volume.svg" class="article-type-icon" aria-hidden="true"></icon>
+    <span class="article-type-name header-4xs-alt">podcast audio</span>
+  </if>
+  <elseif condition="type === 'vid'">
+    <icon src="assets/icons/Vector--article-type.svg" class="article-type-icon" aria-hidden="true"></icon>
+    <span class="article-type-name header-4xs-alt">reportage vidéo</span>
+  </elseif>
+  <elseif condition="type === 'img'">
+    <icon src="assets/icons/img.svg" class="article-type-icon" aria-hidden="true"></icon>
+    <span class="article-type-name header-4xs-alt">reportage photo</span>
+  </elseif>
+  <else>
+    <icon src="assets/icons/txt-icon.svg" class="article-type-icon" aria-hidden="true"></icon>
+    <span class="article-type-name header-4xs-alt">article textuel</span>
+  </else>
+</span>

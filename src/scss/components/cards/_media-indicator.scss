@@ -1,0 +1,21 @@
+// MEDIA-INDICATOR (Figma : cards > media-indicator) -> carré rose de 48px, icône noire de 24px
+
+.media-indicator {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 3rem;															//48px
+	height: 3rem;
+	background-color: var(--c-brand-pink-media-80);
+	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
+	color: var(--c-brand-sec-B-000);
+}
+
+.media-indicator-icon {
+	width: 1.5rem;															//24px
+	height: 1.5rem;
+}
+
+.media-indicator-icon path {
+	fill: currentColor;
+}
