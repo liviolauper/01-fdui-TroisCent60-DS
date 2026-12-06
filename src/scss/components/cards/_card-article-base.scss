@@ -1,0 +1,27 @@
+// CARD-ARTICLE-BASE (Figma : cards > card-article-base) -> s'utilise avec .card
+// Deux colonnes de même largeur (476px dans Figma) qui passent l'une sous l'autre quand la place manque (auto-layout « wrap »)
+
+.card-article-base {
+	--card-img-stroke: var(--card-base-img-stroke);							//contour de l'image : 4px (au lieu de 2px)
+	flex-wrap: wrap;
+	padding: var(--card-base-pad);
+	gap: var(--card-base-gap);
+	border-width: var(--card-base-stroke);
+}
+
+.card-article-base-img, .card-article-base-right {
+	flex: 1 1 18rem;														//288px : en dessous, les deux colonnes s'empilent
+	min-width: 0;
+}
+
+.card-article-base-right {
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-24);
+}
+
+.card-article-base-mid {
+	display: flex;
+	flex-direction: column;
+	gap: var(--sp-16);
+}
