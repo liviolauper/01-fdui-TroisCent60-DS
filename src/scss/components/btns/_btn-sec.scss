@@ -13,3 +13,12 @@
 	text-decoration: none;
 	cursor: pointer;
 }
+
+.btn-sec-icon {																//icône svg (Figma : button-icon, 24px)
+	width: 1.5rem;
+	height: 1.5rem;
+}
+
+.btn-sec-icon path {
+	fill: currentColor;
+}

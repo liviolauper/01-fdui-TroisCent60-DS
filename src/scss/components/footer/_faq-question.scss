@@ -56,3 +56,20 @@
 		gap: var(--sp-8);
 	}
 }
+
+.faq-question-chevron {														//icône chevron-open (Figma : 13x20 en mobile, 16x24 en desktop)
+	flex: none;
+	width: auto;
+	height: 1.25rem;
+	margin-top: 0.25rem;
+}
+
+.faq-question-chevron path {
+	fill: currentColor;
+}
+
+@media (min-width: 1200px) {
+	.faq-question-chevron {
+		height: 1.5rem;
+	}
+}

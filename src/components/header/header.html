@@ -1,13 +1,12 @@
 <header class="header">
   <div class="header-top">
     <div class="header-left">
-      <!-- [!!!] icônes ≡ ⌕ ✉ ☺ × = PLACEHOLDERS, à remplacer par les svgs -->
-      <button class="header-burger btn-prim" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="burger-menu">
-        <span class="btn-prim-icon" aria-hidden="true">≡</span>
+      <button class="header-burger btn-prim no-txt" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="burger-menu">
+        <icon src="assets/icons/menu.svg" class="btn-prim-svg" aria-hidden="true"></icon>
       </button>
       <include src="components/header/burger-menu.html"></include>
       <include src="components/btns/btn-prim.html">
-        { "classes": "header-search btn-prim--c-brand-sec-A-1000", "href": "#", "label": "Rechercher", "icon": "⌕", "iconMobileOnly": false, "text": "rechercher" }
+        { "classes": "header-search btn-prim--c-brand-sec-A-1000", "href": "#", "label": "Rechercher", "icon": "search", "iconMobileOnly": false, "text": "rechercher" }
       </include>
     </div>
 
@@ -17,10 +16,10 @@
 
     <div class="header-right">
       <include src="components/btns/btn-prim.html">
-        { "classes": "btn-prim--c-brand-sec-A-1000", "href": "#", "label": "S'abonner", "icon": "✉", "iconMobileOnly": true, "text": "s'abonner" }
+        { "classes": "btn-prim--c-brand-sec-A-1000", "href": "#", "label": "S'abonner", "icon": "email", "iconMobileOnly": true, "text": "s'abonner" }
       </include>
       <include src="components/btns/btn-prim.html">
-        { "classes": "", "href": "#", "label": "Mon compte", "icon": "☺", "iconMobileOnly": false, "text": "" }
+        { "classes": "no-txt", "href": "#", "label": "Mon compte", "icon": "avatar", "iconMobileOnly": false, "text": "" }
       </include>
     </div>
   </div>

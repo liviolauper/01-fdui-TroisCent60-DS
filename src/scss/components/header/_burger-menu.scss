@@ -43,3 +43,20 @@
 .burger-menu-list li {
 	display: flex;															//le bouton btn-rubrique (inline-flex) remplit la ligne, sans espace parasite
 }
+
+.burger-menu-close-svg {													//icône quit (Figma : 20px en mobile, 24px en desktop)
+	display: block;
+	width: 1.25rem;
+	height: 1.25rem;
+}
+
+.burger-menu-close-svg path {
+	fill: currentColor;
+}
+
+@media (min-width: 1200px) {
+	.burger-menu-close-svg {
+		width: 1.5rem;
+		height: 1.5rem;
+	}
+}

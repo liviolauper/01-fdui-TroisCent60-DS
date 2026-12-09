@@ -45,3 +45,18 @@
 .faq-title-mobile[aria-expanded="true"] .faq-title-mobile-chevron {
 	transform: rotate(90deg);												//chevron-open (›) -> chevron-close (⌄)
 }
+
+.faq-title-mobile-chevron {													//icône chevron-open (Figma : 16x24)
+	flex: none;
+	width: auto;
+	height: 1.5rem;
+}
+
+.faq-title-mobile-chevron path, .faq-title-desktop-svg path {
+	fill: currentColor;
+}
+
+.faq-title-desktop-svg {													//icône question-mark (Figma : 20x32)
+	width: 1.25rem;
+	height: 2rem;
+}
