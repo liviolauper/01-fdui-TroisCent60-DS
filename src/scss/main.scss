@@ -1,9 +1,4 @@
-@import "tokens/fonts";
-@import "base";
-@import "layout";
 @import "components/card";
-@import "tokens/colors";
-@import "tokens/spacing";
 @import "components/btns/btn-prim";
 @import "components/btns/btn-sec";
 @import "components/btns/btn-rubrique";
@@ -39,3 +34,8 @@
 @import "components/page-article/para-title";
 @import "components/page-article/article-infos-sup";
 @import "pages/page-article";
+@import "tokens/fonts";
+@import "tokens/colors";
+@import "tokens/spacing";
+@import "base";
+@import "layout";
