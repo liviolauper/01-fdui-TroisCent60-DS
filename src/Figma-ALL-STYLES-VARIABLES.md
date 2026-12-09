@@ -273,14 +273,14 @@ Ce sont les seules variables utilisées dans les 4 interfaces. Elles sont toutes
 
 | Variable Figma | Valeur | Syntaxe code Figma | Usage |
 |---|---|---|---|
-| `space/4` | 4 | `var(--space-4)` | [H][A] |
-| `space/8` | 8 | `var(--space-8)` | [H][A] |
-| `space/16` | 16 | `var(--space-16)` | [H][A] |
-| `space/24` | 24 | `var(--space-24)` | [H][A] |
-| `space/32` | 32 | `var(--space-32)` | [H][A] |
-| `space/48` | 48 | `var(--space-48)` | [H][A] |
-| `space/64` | 64 | `var(--space-64)` | [H][A] |
-| `space/128` | 128 | `var(--space-128)` | [H][A] |
+| `space/4` | 4 | `var(--sp-4)` | [H][A] |
+| `space/8` | 8 | `var(--sp-8)` | [H][A] |
+| `space/16` | 16 | `var(--sp-16)` | [H][A] |
+| `space/24` | 24 | `var(--sp-24)` | [H][A] |
+| `space/32` | 32 | `var(--sp-32)` | [H][A] |
+| `space/48` | 48 | `var(--sp-48)` | [H][A] |
+| `space/64` | 64 | `var(--sp-64)` | [H][A] |
+| `space/128` | 128 | `var(--sp-128)` | [H][A] |
 
 ### 4.2 Collection `neu360/spacing` (modes `desktop-1200` et `mobile-578`)
 
@@ -310,30 +310,30 @@ Ces trois variables viennent d'une bibliothèque externe, pas des collections `n
 
 ```scss
 :root {
-    --space-4: 0.25rem;                                 //SPACING primitives                    [H][A]
-    --space-8: 0.5rem;
-    --space-16: 1rem;
-    --space-24: 1.5rem;
-    --space-32: 2rem;
-    --space-48: 3rem;
-    --space-64: 4rem;
-    --space-128: 8rem;
+    --sp-4: 0.25rem;                                 //SPACING primitives                    [H][A]
+    --sp-8: 0.5rem;
+    --sp-16: 1rem;
+    --sp-24: 1.5rem;
+    --sp-32: 2rem;
+    --sp-48: 3rem;
+    --sp-64: 4rem;
+    --sp-128: 8rem;
 
     --border-width: 1px;                                //BORDER (Figma : Responsive/border-width, 1 px sur tous les formats)
 
                                                         //SPACING semantic -> mode mobile-578 (défaut)
-    --section-margin-inline: var(--space-16);
-    --section-padding-top: var(--space-32);
-    --section-padding-bottom: var(--space-64);
-    --section-gap: var(--space-32);
-    --gap-tags: var(--space-4);
+    --section-margin-inline: var(--sp-16);
+    --section-padding-top: var(--sp-32);
+    --section-padding-bottom: var(--sp-64);
+    --section-gap: var(--sp-32);
+    --gap-tags: var(--sp-4);
 }
 
 @media (min-width: 1200px) {                            //SPACING semantic -> mode desktop-1200
     :root {
-        --section-margin-inline: var(--space-64);
-        --section-padding-top: var(--space-64);
-        --section-padding-bottom: var(--space-128);
+        --section-margin-inline: var(--sp-64);
+        --section-padding-top: var(--sp-64);
+        --section-padding-bottom: var(--sp-128);
     }
 }
 ```
@@ -432,25 +432,25 @@ Contour : `border` avec `box-sizing: border-box` (équivalent du contour « int�
                                                                         //BUTTON-MAIN -> mobile (défaut, icône seule 48x48)
     --btn-main-stroke: var(--stroke-2);
     --btn-main-shadow: var(--shadow-S);
-    --btn-main-pad-block: var(--space-8);
-    --btn-main-pad-inline: var(--space-8);
-    --btn-main-gap: var(--space-8);
+    --btn-main-pad-block: var(--sp-8);
+    --btn-main-pad-inline: var(--sp-8);
+    --btn-main-gap: var(--sp-8);
 
                                                                         //CARDS -> identiques desktop et mobile
     --card-base-stroke: var(--stroke-4);
     --card-base-shadow: var(--shadow-L);
-    --card-base-pad: var(--space-16);
-    --card-base-gap: var(--space-16);
+    --card-base-pad: var(--sp-16);
+    --card-base-gap: var(--sp-16);
 
     --card-mini-stroke: var(--stroke-3);
     --card-mini-shadow: var(--shadow-L);
-    --card-mini-pad: var(--space-16);
-    --card-mini-gap: var(--space-24);
+    --card-mini-pad: var(--sp-16);
+    --card-mini-gap: var(--sp-24);
 
     --card-media-stroke: var(--stroke-4);                               //>278px et <278px
     --card-media-shadow: var(--shadow-L);
-    --card-media-pad: var(--space-16);
-    --card-media-gap: var(--space-24);
+    --card-media-pad: var(--sp-16);
+    --card-media-gap: var(--sp-24);
 
     --card-img-stroke: var(--stroke-2);                                 //img-color-filter+stroke (media et mini)
     --card-base-img-stroke: var(--stroke-4);                            //img-color-filter+stroke (base)
@@ -462,11 +462,11 @@ Contour : `border` avec `box-sizing: border-box` (équivalent du contour « int�
     :root {
         --logo-stroke: var(--stroke-3);
         --logo-shadow: var(--shadow-L);
-        --logo-pad-block: var(--space-8);
-        --logo-pad-inline: var(--space-16);
+        --logo-pad-block: var(--sp-8);
+        --logo-pad-inline: var(--sp-16);
 
         --btn-main-shadow: var(--shadow-M);
-        --btn-main-pad-inline: var(--space-16);
+        --btn-main-pad-inline: var(--sp-16);
     }
 }
 ```

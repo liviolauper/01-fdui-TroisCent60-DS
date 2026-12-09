@@ -1,5 +1,4 @@
 // BUTTON-MAIN (Figma : button-main) -> mobile par défaut (48x48, icône seule), desktop dès 1200px (texte visible)
-// [!!!] padding en --sp-* : les variables --btn-main-pad-* de _spacing.scss peuvent pointer vers --space-* (inexistantes)
 
 .btn-prim {
 	display: inline-flex;
