@@ -1,3 +1,7 @@
 main {
-	margin-top: var(--burger-menu-overflow, 0px);							//descend de ce que le menu burger ouvert dépasse sous le header (valeur mesurée par main.js)
+	margin-top: calc(var(--burger-menu-overflow, 0px) + 2rem);							//descend de ce que le menu burger ouvert dépasse sous le header (valeur mesurée par main.js) + 32px (margin-top de 1ere section est ignorée)
+}
+
+section {
+	margin-top: 2rem;
 }
