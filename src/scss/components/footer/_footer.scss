@@ -1,5 +1,5 @@
-// FOOTER (Figma : footer) -> footer:mobile par défaut, footer:desktop dès 1200px
-// Réutilise : faq-title (desktop / mobile), faq-question, logo-secondary (logo/sec), btn-link, btn-prim
+// FOOTER (Figma: footer) -> footer:mobile par défaut, footer:desktop dès 1200px
+// Réutilise: faq-title (desktop / mobile), faq-question, logo-secondary (logo/sec), btn-link, btn-prim
 
 .footer-desktop {
 	display: none;
@@ -20,7 +20,7 @@
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
-	width: 2rem;															//32px (mobile)
+	width: 2rem;
 	height: 2rem;
 	color: var(--c-brand-sec-B-250);
 	text-decoration: none;
@@ -81,7 +81,7 @@
 }
 
 .newsletter-sub .btn-prim {
-	padding-inline: var(--sp-16);											//le texte « je m'inscris » reste visible en mobile
+	padding-inline: var(--sp-16);
 }
 
 .newsletter-sub .btn-prim-txt {
@@ -111,7 +111,7 @@
 	display: flex;
 	justify-content: space-between;
 	align-items: flex-end;
-	gap: 5rem;																//80px : hors échelle d'espacement
+	gap: 5rem;
 	padding: var(--sp-16);
 	background-color: var(--c-brand-prim-A);
 	border-top: var(--stroke-2) solid var(--c-brand-sec-B-000);
@@ -126,10 +126,11 @@
 .footer-mobile-left .footer-socials {
 	justify-content: space-between;
 	gap: var(--sp-8);
-	width: 10.125rem;														//162px
+	width: 10rem;
 }
 
-.footer-mobile .logo-sec {													//Figma : le footer mobile utilise le logo-secondary desktop (162x80)
+//Figma: footer mobile utilise logo-secondary desktop (162x80)
+.footer-mobile .logo-sec {
 	width: 10.125rem;
 	height: 5rem;
 	padding: var(--sp-8) var(--sp-16);
@@ -165,13 +166,13 @@
 	}
 
 	.footer-socials a {
-		width: 1.5rem;														//24px (desktop)
+		width: 1.5rem;
 		height: 1.5rem;
 	}
 
 	.newsletter-sub {
 		gap: var(--sp-8);
-		max-width: 41.75rem;												//668px
+		max-width: 42rem;
 		border-width: var(--stroke-4);
 	}
 
@@ -188,7 +189,7 @@
 	.footer-desktop-top {
 		padding: var(--sp-64) var(--sp-64) var(--sp-128);
 		background-color: var(--c-brand-prim-A);
-		border-bottom: 0.5rem solid var(--c-brand-sec-B-000);				//8px
+		border-bottom: 0.5rem solid var(--c-brand-sec-B-000);
 	}
 
 	.footer-desktop-faq {
@@ -203,11 +204,11 @@
 	}
 
 	.footer-desktop .faq-question {
-		width: min(100%, 40.25rem);											//644px (fermée)
+		width: min(100%, 40rem);
 	}
 
 	.footer-desktop .faq-question[open] {
-		width: min(100%, 65.875rem);										//1054px (ouverte)
+		width: min(100%, 65rem);
 	}
 
 	.footer-desktop-mid {
@@ -220,7 +221,7 @@
 		display: flex;
 		justify-content: space-between;
 		align-items: center;
-		gap: 5rem;															//80px : hors échelle d'espacement
+		gap: 5rem;
 		padding: var(--sp-16) var(--sp-64);
 		background-color: var(--c-brand-prim-A);
 		border-top: var(--stroke-4) solid var(--c-brand-sec-B-000);
@@ -233,7 +234,8 @@
 
 // ---------- icônes svg ----------
 
-.newsletter-sub-icon {														//icône icon--newsletter-sub (Figma : 24x19)
+//icône icon--newsletter-sub (Figma : 24x19)
+.newsletter-sub-icon {
 	flex: none;
 	width: 1.5rem;
 	height: auto;
@@ -243,7 +245,8 @@
 	fill: currentColor;
 }
 
-.footer-socials svg {														//réseaux : 32px en mobile, 24px en desktop (taille du lien)
+//réseaux : 32px en mobile, 24px en desktop (taille du lien)
+.footer-socials svg {
 	width: 100%;
 	height: 100%;
 }
