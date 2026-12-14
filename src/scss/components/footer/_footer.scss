@@ -3,10 +3,12 @@
 
 .footer-desktop {
 	display: none;
+	margin-top: var(--sp-32);
 }
 
 .footer-mobile {
 	display: block;
+	margin-top: var(--sp-32);
 }
 
 // ---------- parties communes ----------
@@ -99,7 +101,6 @@
 .footer-mobile-faq {
 	display: flex;
 	flex-direction: column;
-	margin-top: var(--sp-32);
 	padding: var(--sp-32) 0 var(--sp-64);
 }
 
