@@ -24,6 +24,10 @@
 	object-fit: cover;
 }
 
+.card-article-media-img {
+	background-size: contain;
+}
+
 .card-img::after {
 	content: "";
 	position: absolute;
