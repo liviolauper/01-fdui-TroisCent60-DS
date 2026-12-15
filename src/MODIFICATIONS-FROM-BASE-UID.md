@@ -1,7 +1,9 @@
 usage de l'IA: 
 Pour ce projet, j'ai principalement utilisé Claude pour lire et commenter des sections de mon code (surtout en CSS) afin de délimiter automatiquement une certaine structure et pour m'aider à me repérer plus aisément dans mes fichiers (pour identifier les ensembles de lignes qui correspondent à certains sous-composants par exemple). 
-J'ai également utilisé Claude Code pour nommer automatiquement et placer en vrac dans les fichiers .html de mes composants (src/components/...) les éléments suivants: 
+
+Dans le but de profiter autant que possible de l'attention que j'ai portée à la structuration de mes interfaces et de mes composants sur Figma (en axant cette dernière par le prisme d'une implémentation FD aussi simple que possible), j'ai également utilisé Claude Code pour nommer automatiquement et placer en vrac dans les fichiers .html de mes composants (src/components/...) les éléments suivants: 
 - les placeholders de mes composants qui sont remplacés par les attributs "locals" dans les fichiers html principaux
+- les sous-composants qui s'inscrivent au sein de composants plus importants
 - les classes correspondantes à mes composant et sous-composants.
 Il m'a également servi à créer automatiquement les fichiers de styles "homonymes" de ces (sous-)composants au fur et à mesure de l'avancée de l'écriture html.
 
