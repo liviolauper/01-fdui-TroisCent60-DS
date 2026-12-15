@@ -29,6 +29,10 @@
 	.header.is-open .header-center {
 		visibility: hidden;													//mobile actif : logo masqué
 	}
+
+	.header-sub--desktop {
+		display: none;														//« s'abonner » vers le footer desktop
+	}
 }
 
 @media (min-width: 1200px) {
@@ -43,5 +47,9 @@
 
 	.header.is-open .header-search {
 		visibility: hidden;													//desktop actif : « rechercher » masqué
+	}
+
+	.header-sub--mobile {
+		display: none;														//« s'abonner » vers le footer mobile
 	}
 }

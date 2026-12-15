@@ -15,8 +15,12 @@
     </div>
 
     <div class="header-right">
+      <!-- « s'abonner » : un lien par version du footer (desktop / mobile) ; la feuille de style n'affiche que celui qui correspond -->
       <include src="components/btns/btn-prim.html">
-        { "classes": "btn-prim--c-brand-sec-A-1000", "href": "#", "label": "S'abonner", "icon": "email", "iconMobileOnly": true, "text": "s'abonner" }
+        { "classes": "header-sub--desktop btn-prim--c-brand-sec-A-1000", "href": "#footer-desktop-mid", "label": "S'abonner", "icon": "email", "iconMobileOnly": true, "text": "s'abonner" }
+      </include>
+      <include src="components/btns/btn-prim.html">
+        { "classes": "header-sub--mobile btn-prim--c-brand-sec-A-1000", "href": "#footer-mobile-mid", "label": "S'abonner", "icon": "email", "iconMobileOnly": true, "text": "s'abonner" }
       </include>
       <include src="components/btns/btn-prim.html">
         { "classes": "", "href": "#", "label": "Mon compte", "icon": "avatar", "iconMobileOnly": false, "text": "" }
