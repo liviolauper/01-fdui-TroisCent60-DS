@@ -25,11 +25,6 @@
 }
 
 @media (min-width: 1200px) {
-	.btn-prim {
-		padding-inline: var(--sp-16);
-		min-width: 3.75rem;
-	}
-
 	.btn-prim-icon--mobile {
 		display: none;														//icône visible en mobile seulement (ex. « s'abonner » : icône mobile, texte desktop)
 	}

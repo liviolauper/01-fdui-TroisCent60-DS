@@ -45,6 +45,10 @@
 		gap: var(--sp-16);
 	}
 
+	.header .btn-prim {
+		padding-inline: var(--sp-16);										//btn-prim : 8px hors header et footer
+	}
+
 	.header.is-open .header-search {
 		visibility: hidden;													//desktop actif : « rechercher » masqué
 	}

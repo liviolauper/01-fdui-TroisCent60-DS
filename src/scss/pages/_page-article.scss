@@ -42,10 +42,6 @@
 	gap: var(--sp-32);
 }
 
-.page-article-share .btn-prim {
-	padding-inline: var(--sp-8);
-}
-
 .page-article-share .btn-prim-txt {
 	display: inline;														//Figma : le texte « partager l'article » reste visible en mobile
 }
@@ -87,9 +83,5 @@
 	.page-article-left {
 		flex: 1;
 		padding: 0 var(--sp-128) 0 var(--sp-64);
-	}
-
-	.page-article-share .btn-prim {
-		padding-inline: var(--sp-16);
 	}
 }

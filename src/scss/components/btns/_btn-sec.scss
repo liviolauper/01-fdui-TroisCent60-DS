@@ -2,6 +2,7 @@
 // BASE des petits boutons : btn-rubrique, btn-tag et btn-date s'utilisent avec elle (class="btn-sec btn-tag ...") et ne redéfinissent que ce qui diffère
 
 .btn-sec {
+	min-height: 2.5rem;
 	display: inline-flex;
 	align-items: center;
 	gap: var(--sp-8);
