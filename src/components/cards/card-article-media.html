@@ -5,7 +5,9 @@
 <article class="card card-article-media card-article-media--{{size}}">
   <div class="card-article-media-top">
     <div class="card-img card-img--{{rubrique}} card-article-media-img">
-      <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>
+      <div class="halftone">
+        <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>
+      </div>
     </div>
     <include src="components/cards/media-indicator.html">{ "type": "{{type}}" }</include>
     <div class="card-top">

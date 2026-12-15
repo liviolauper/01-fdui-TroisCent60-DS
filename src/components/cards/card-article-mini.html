@@ -5,7 +5,9 @@
 <article class="card card-article-mini">
   <div class="card-article-mini-top">
     <div class="card-img card-img--{{rubrique}} card-article-mini-img">
-      <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>
+      <div class="halftone">
+        <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>
+      </div>
     </div>
     <div class="card-top">
       <include src="components/btns/btn-date.html">{ "size": "small", "datetime": "{{datetime}}", "text": "{{date}}" }</include>

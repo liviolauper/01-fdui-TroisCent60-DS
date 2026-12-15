@@ -5,7 +5,9 @@
 <!-- [!!!] image = PLACEHOLDER tant que img n'est pas donné (Figma : « card-placeholder 1 ») -->
 <article class="card card-article-base">
   <div class="card-img card-img--{{rubrique}} card-article-base-img">
-    <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>
+    <div class="halftone">
+      <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>
+    </div>
   </div>
   <div class="card-article-base-right">
     <div class="card-top">

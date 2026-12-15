@@ -2,7 +2,9 @@
      Paramètres (locals) : rubrique (culture | sciences | sante | technologies | economie). Optionnels : img (chemin de l'image), alt. -->
 <!-- [!!!] image = PLACEHOLDER tant que img n'est pas donné -->
 <figure class="card-img card-img--{{rubrique}} article-img">
-  <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>
+  <div class="halftone">
+    <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>
+  </div>
   <a class="btn-prim article-img-more" href="#" aria-label="Agrandir l’image">
     <icon src="assets/icons/more.svg" class="btn-prim-svg" aria-hidden="true"></icon>
   </a>
