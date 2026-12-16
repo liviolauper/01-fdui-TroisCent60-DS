@@ -1,9 +1,10 @@
 // BUTTON-TAG (Figma : button-tag) -> 67x24, une couleur par rubrique
-// S'utilise avec la base .btn-sec : ne redéfinit que le gap, le padding vertical et le fond
+// S'utilise avec la base .btn-sec : ne redéfinit que la hauteur minimale, le gap, le padding et le fond
 
 .btn-tag {
+	min-height: 1.5rem;														//24px
 	gap: 0;
-	padding-block: 0;
+	padding: 0 var(--sp-8);
 }
 
 .btn-tag--culture { background-color: var(--c-acc-culture); }

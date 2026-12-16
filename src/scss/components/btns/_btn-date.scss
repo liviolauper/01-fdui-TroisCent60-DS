@@ -1,6 +1,7 @@
 // BUTTON-DATE (Figma : button-date) -> small 70x24 (texte header-4xs-alt), big 78x24 (texte header-3xs-alt)
-// S'utilise avec la base .btn-sec : ne redéfinit que le padding vertical (fond et contour identiques)
+// S'utilise avec la base .btn-sec : ne redéfinit que la hauteur minimale et le padding (fond et contour identiques)
 
 .btn-date {
-	padding-block: 0;
+	min-height: 1.5rem;														//24px
+	padding: 0 var(--sp-8);
 }
