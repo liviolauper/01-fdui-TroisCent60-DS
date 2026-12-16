@@ -95,7 +95,7 @@ Les 5 rubriques des styles `accents-rubriques` et `img-col-filter` sont reprises
 | Bebas Neue | Regular (400) | `header-4XS-alt` … `header-M-alt-thin` |   (`--font-bebas`) |
 | Archivo | Black (900) | `header-3XS`, `header-2XS`, `header-XS`, `header-S` | [NEW] fichier à ajouter |
 | Archivo | SemiBold (600) | `header-2XS-light` | [NEW] fichier à ajouter |
-| Archivo | SemiBold Italic (600) | `header-4XS-it-light` | [NEW] fichier à ajouter (ou `archivo-italic.ttf` existant) |
+| Archivo | SemiBold Italic (600) | `header-4XS-it-light` | [NEW] fichier à ajouter (ou `archivo-italic.woff2` existant) |
 | Newsreader | Medium (500) | `paragraph-XS-heavy` | [NEW] fichier à ajouter |
 
 ### SCSS (même écriture que `_fonts.scss`)
@@ -103,11 +103,11 @@ Les 5 rubriques des styles `accents-rubriques` et `img-col-filter` sont reprises
 ```scss
 @font-face {                                                                //FONT-FAMILIES
 	font-family: "Bebas";                                                     // 
-	src: url("../assets/fonts/bebas-regular.ttf") format("truetype");
+	src: url("../assets/fonts/bebas-regular.woff2") format("woff2");
 }
 @font-face {
 	font-family: "Archivo Black";                                             //[NEW]
-	src: url("../assets/fonts/archivo-black.ttf") format("truetype");
+	src: url("../assets/fonts/archivo-black.woff2") format("woff2");
 }
 @font-face {
 	font-family: "Archivo SemiBold Italic";                                   //[NEW] titre « rubriques » (header:active) [!!!] fichier archivo-semibold-italic.ttf absent de assets/fonts
