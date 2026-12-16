@@ -106,7 +106,7 @@ Les 5 rubriques des styles `accents-rubriques` et `img-col-filter` sont reprises
 	src: url("../assets/fonts/bebas-regular.ttf") format("truetype");
 }
 @font-face {
-	font-family: "Archivo Black";                                             //[NEW] [!!!] fichier archivo-black.ttf absent de assets/fonts
+	font-family: "Archivo Black";                                             //[NEW]
 	src: url("../assets/fonts/archivo-black.ttf") format("truetype");
 }
 @font-face {
@@ -477,7 +477,7 @@ Contour : `border` avec `box-sizing: border-box` (équivalent du contour « int�
 
 ## 6. Points d'attention
 
-- **Archivo Black, Archivo SemiBold, Newsreader Medium** ne sont pas dans `src/assets/fonts/` (seuls `archivo-regular`, `archivo-italic`, `bebas-regular`, `newsreader-regular`, `newsreader-italic` y sont).
+- **Archivo SemiBold, Newsreader Medium** ne sont pas dans `src/assets/fonts/` (seuls `archivo-black`, `archivo-regular`, `archivo-italic`, `bebas-regular`, `newsreader-regular`, `newsreader-italic` y sont).
 - Les anciens styles `desktop-h1` à `desktop-chapo` de `_fonts.scss` ne sont **pas** utilisés dans ces 4 interfaces : le fichier Figma emploie désormais la nomenclature `desktop+mobile/header-…`.
 - Les valeurs d'espacement hors échelle (6, 10, 12, 15, 80) restent en dur dans Figma et sont donc absentes ici.
 - Les textures de fond (noise, constellation, Rectangle 1) ne sont pas considérées.
