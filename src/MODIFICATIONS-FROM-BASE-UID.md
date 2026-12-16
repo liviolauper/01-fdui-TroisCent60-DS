@@ -23,3 +23,5 @@ MODIFICATIONS EFFECTUÉES LORS DE L'IMPLÉMENTATION FD FACE À ÉTAT DE LA MAQUE
 
 - section+footer/ margin-top passé de 32px à 48px pour laisser respirer davantage vue d'ensemble des interfaces
 => --section-padding-top passés (mobile+desktop) de 32px et 64px à 16px et 32px pour compenser légèrement creu créé par margin-top(section) plus conséquente.
+
+- cartes d'articles/ première partie du txt du CTA (action) retirée pour aérer le composant, plus aussi nécessaire car présence d'icônes explicites.
