@@ -50,6 +50,11 @@
 	font-size: 1.5rem;
 }
 
+.header-s-alt-thin {														//titres de section en mobile (header-m-alt-thin en desktop)
+	font-family: var(--font-bebas);
+	font-size: 2rem;
+}
+
 .header-m-alt, .header-m-alt-thin {
 	font-family: var(--font-bebas);
 	font-size: 2.625rem;
@@ -97,7 +102,7 @@
 	line-height: 1.5;
 }
 
-.header-m-alt-thin {
+.header-s-alt-thin, .header-m-alt-thin {
 	line-height: 0.8;
 }
 
@@ -106,7 +111,7 @@
 }
 
 .header-4xs-alt, .header-4xs-semi, .header-3xs-alt, .header-3xs-alt-under, .header-3xs-plus-alt, .header-3xs-plus-alt-under,
-.header-xs-alt, .header-m-alt, .header-m-alt-thin, .header-3xs, .header-2xs, .header-xs, .header-s,
+.header-xs-alt, .header-s-alt-thin, .header-m-alt, .header-m-alt-thin, .header-3xs, .header-2xs, .header-xs, .header-s,
 .header-2xs-semi, .paragraph-xs-med {
 	letter-spacing: 3%;
 }

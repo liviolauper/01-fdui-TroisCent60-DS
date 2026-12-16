@@ -16,11 +16,19 @@ main > section {
 	display: flex;
 	align-items: center;
 	gap: var(--sp-8);
+	position: relative;														//point d'ancrage du filet
 	width: fit-content;
-	border-bottom: var(--stroke-2) solid var(--c-brand-prim-A);				//homepage : filet orange
 }
 
-.section-top:has(.section-sign) {
+.section-top::after {														//filet en absolu : posé sur le bas du bloc, sans décaler titre ni pictogramme
+	content: "";
+	position: absolute;
+	inset: auto 0 0;
+	border-bottom: var(--stroke-2) solid var(--c-brand-prim-A);				//homepage : filet orange
+	pointer-events: none;
+}
+
+.section-top:has(.section-sign)::after {
 	border-bottom-color: var(--c-brand-sec-B-000);							//page article : filet noir
 }
 
@@ -65,8 +73,12 @@ main > section {
 .section-sign--economie { background-color: var(--c-acc-economy); }
 
 @media (min-width: 1200px) {
-	.section-top {
+	.section-top::after {
 		border-bottom-width: var(--stroke-4);
+	}
+
+	.section-top .section-title {
+		font-size: 2.625rem;												//42px : taille de header-m-alt-thin (mobile : header-s-alt-thin)
 	}
 
 	.section-icon {
