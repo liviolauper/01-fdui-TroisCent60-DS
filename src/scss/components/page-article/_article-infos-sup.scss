@@ -78,6 +78,12 @@
 		opacity: 1;
 	}
 
+	@media (prefers-reduced-motion: no-preference) {
+		.infos-sup {
+			transition: opacity 200ms ease-out;
+		}
+	}
+
 	.infos-sup-close {
 		display: none;
 	}

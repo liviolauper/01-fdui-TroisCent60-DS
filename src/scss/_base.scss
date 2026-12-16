@@ -28,7 +28,7 @@ video {
 }
 
 body {
-    background-color: var(--c-brand-prim-B);
+    background-color: var(--c-brand-prim-A);		//orange : colore seulement la barre d'état sur mobile ; le violet visible de la page est dans _bg-pattern.scss
     font-synthesis: none;
 }
 
