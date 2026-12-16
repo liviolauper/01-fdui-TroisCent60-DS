@@ -9,6 +9,7 @@
 	border: var(--stroke-4) solid var(--c-brand-sec-B-000);
 	box-shadow: var(--shadow-L);
 	color: var(--c-brand-sec-B-000);
+	overflow-wrap: anywhere;												//mot plus long que la carte : coupé, jamais plus large que son conteneur
 }
 
 // --- image + filtre de couleur de la rubrique (Figma : img+color-filter > img-color-filter+stroke, mode de fusion « darken ») ---
@@ -76,6 +77,10 @@
 	gap: var(--sp-8);
 }
 
+.card-top .btn-date {
+	flex: none;																//date toujours entière : seul l'article-type est rogné si la place manque
+}
+
 .card-mid-top {
 	display: flex;
 	flex-direction: column;
@@ -84,15 +89,12 @@
 }
 
 .card-title, .card-intro {
-	color: var(--c-brand-sec-B-000);
-}
-
-.card-intro {																//3 lignes au plus, puis « … » (desktop et mobile)
-	display: -webkit-box;
+	display: -webkit-box;													//3 lignes au plus, puis « … » (desktop et mobile)
 	-webkit-box-orient: vertical;
 	-webkit-line-clamp: 3;
 	line-clamp: 3;
 	overflow: hidden;
+	color: var(--c-brand-sec-B-000);
 }
 
 .card-tags {

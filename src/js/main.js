@@ -50,6 +50,8 @@ document.querySelectorAll(".homepage-bot").forEach((carousel) => {
   let scrollTimer;
 
   function setCurrent(index) {
+    if (index === current) return;
+    list.style.minHeight = `${list.offsetHeight}px`;	// hauteur gardée pendant l'animation : boutons et page ne bougent pas
     current = index;
     cards.forEach((card, cardIndex) => card.classList.toggle("is-current", cardIndex === index));
   }

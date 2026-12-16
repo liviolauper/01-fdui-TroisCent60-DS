@@ -3,8 +3,8 @@
 <a class="btn-sec btn-article-cta btn-article-cta--{{size}} header-{{size === 'big' ? '3xs-plus' : '3xs'}}-alt" href="{{href}}">
   <if condition="type === 'pod' || type === 'vid'"><icon src="assets/icons/play.svg" class="btn-article-cta-icon" aria-hidden="true"></icon></if>
   <else><icon src="assets/icons/go.svg" class="btn-article-cta-icon" aria-hidden="true"></icon></else>
-  <if condition="type === 'pod'"><span class="btn-article-cta-txt">écouter le podcast</span></if>
-  <elseif condition="type === 'vid'"><span class="btn-article-cta-txt">regarder la vidéo</span></elseif>
-  <elseif condition="type === 'img'"><span class="btn-article-cta-txt">regarder les images</span></elseif>
+  <if condition="type === 'pod'"><span class="btn-article-cta-txt">le podcast</span></if>
+  <elseif condition="type === 'vid'"><span class="btn-article-cta-txt">la vidéo</span></elseif>
+  <elseif condition="type === 'img'"><span class="btn-article-cta-txt">les images</span></elseif>
   <else><span class="btn-article-cta-txt">lire l’article</span></else>
 </a>

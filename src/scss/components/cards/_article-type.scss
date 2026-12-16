@@ -8,9 +8,12 @@
 	padding-inline: var(--sp-8);
 	background-color: var(--c-brand-sec-B-600);
 	color: var(--c-brand-sec-A-1000);
+	white-space: nowrap;													//une seule ligne : ce qui dépasse est rogné, sans « … »
+	overflow: hidden;
 }
 
 .article-type-icon {
+	flex: none;
 	width: 1rem;															//16px (txt-icon : 12x14 dans Figma)
 	height: 1rem;
 }
