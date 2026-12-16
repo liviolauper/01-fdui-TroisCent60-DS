@@ -36,6 +36,12 @@ main > section {
 	color: var(--c-brand-sec-B-000);
 }
 
+@media (max-width: 1199.98px) {
+	.section-top:has(.section-icon) {
+		width: 100%;														//homepage mobile : filet sur toute la largeur
+	}
+}
+
 // --- homepage : pictogramme (section:icon) ---
 .section-icon {
 	order: -1;																//mobile : le pictogramme précède le titre

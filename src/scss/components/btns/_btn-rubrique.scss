@@ -15,5 +15,5 @@
 .btn-rubrique--partly-hidden {												//61x27, texte header-3xs-alt
 	min-width: 0;
 	padding: var(--sp-4) var(--sp-8);
-	background-color: var(--c-brand-sec-A-800, #D4D1C4);					//[!!!] --c-brand-sec-A-800 absente de _colors.scss
+	background-color: var(--c-brand-sec-A-800);
 }

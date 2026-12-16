@@ -51,6 +51,10 @@
 	color: var(--c-brand-sec-B-000);
 }
 
+.newsletter-sub-title {
+	text-align: center;
+}
+
 .newsletter-sub-form {
 	display: flex;
 	flex-direction: column;
@@ -80,6 +84,15 @@
 	border: 0;
 	outline: 0;
 	color: var(--c-brand-sec-B-250);
+	font-family: system-ui, sans-serif;										//Figma : SF Pro Medium (police système)
+	font-size: 1.0625rem;													//17px
+	font-weight: 500;
+	line-height: 1.25rem;
+}
+
+.newsletter-sub-input::placeholder {
+	color: inherit;
+	opacity: 1;																//Firefox l'éclaircit par défaut
 }
 
 // ---------- footer:mobile ----------
@@ -93,7 +106,16 @@
 .footer-mobile-faq {
 	display: flex;
 	flex-direction: column;
+	gap: var(--sp-16);														//entre titre et questions, FAQ ouverte seulement
 	padding: var(--sp-32) 0 var(--sp-64);
+}
+
+.footer-mobile-top:has(.faq-title-mobile[aria-expanded="true"]) {			//FAQ ouverte
+	background-color: var(--c-brand-sec-A-800);
+}
+
+.footer-mobile-faq:has(.faq-title-mobile[aria-expanded="true"]) {
+	padding-bottom: var(--sp-32);
 }
 
 .footer-mobile-mid {
@@ -104,7 +126,7 @@
 	display: flex;
 	justify-content: space-between;
 	align-items: flex-end;
-	gap: 5rem;
+	gap: var(--sp-16);														//minimum : space-between répartit le reste
 	padding: var(--sp-16);
 	background-color: var(--c-brand-prim-A);
 	border-top: var(--stroke-2) solid var(--c-brand-sec-B-000);
@@ -118,8 +140,10 @@
 
 .footer-mobile-left .footer-socials {
 	justify-content: space-between;
+	align-items: center;
 	gap: var(--sp-8);
 	width: 10rem;
+	height: 3.25rem;														//52px : réseaux centrés face aux deux liens
 }
 
 //Figma: footer mobile utilise logo-secondary desktop (162x80)

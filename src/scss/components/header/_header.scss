@@ -10,7 +10,8 @@
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
-	padding: 0.75rem var(--sp-8);											//12px haut/bas : hors échelle dans Figma
+	height: 4.5rem;															//72px, filet compris : contenu centré, logo (53px) plus haut que les boutons
+	padding-inline: var(--sp-8);
 	background-color: var(--c-brand-prim-A);
 	border-bottom: var(--stroke-2) solid var(--c-brand-sec-B-000);
 }
@@ -37,6 +38,7 @@
 
 @media (min-width: 1200px) {
 	.header-top {
+		height: auto;
 		padding: var(--sp-32) var(--sp-64);
 		border-bottom-width: var(--stroke-4);
 	}

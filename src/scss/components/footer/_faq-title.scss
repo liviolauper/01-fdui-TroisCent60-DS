@@ -28,14 +28,14 @@
 	padding: var(--sp-8) var(--sp-16);
 	background-color: var(--c-brand-sec-A-1000);
 	border: var(--stroke-2) solid var(--c-brand-sec-B-250);
-	box-shadow: var(--shadow-M);
+	box-shadow: 4px 3px 0 0 var(--c-brand-sec-B-250);						//ombre M, en gris foncé comme le contour
 	color: var(--c-brand-sec-B-250);
 	text-align: left;
 	cursor: pointer;
 }
 
 .faq-title-mobile[aria-expanded="true"] {
-	background-color: var(--c-brand-sec-A-800, #D4D1C4);					//[!!!] --c-brand-sec-A-800 absente de _colors.scss
+	background-color: var(--c-brand-sec-A-800);
 	border-color: var(--c-brand-sec-B-000);
 	border-bottom-width: 0;
 	box-shadow: none;

@@ -7,7 +7,7 @@
 	left: 0;
 	background-color: var(--c-brand-prim-B);
 	border: var(--stroke-2) solid var(--c-brand-sec-B-000);
-	box-shadow: var(--shadow-M);											//Figma : 4/3 en desktop ET mobile
+	box-shadow: var(--shadow-S);											//2/1.5 en mobile
 }
 
 .header.is-open .burger-menu {
@@ -55,6 +55,10 @@
 }
 
 @media (min-width: 1200px) {
+	.burger-menu {
+		box-shadow: var(--shadow-M);										//4/3 en desktop
+	}
+
 	.burger-menu-close-svg {
 		width: 1.5rem;
 		height: 1.5rem;

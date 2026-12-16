@@ -4,12 +4,14 @@
   --c-brand-prim-A: var(--orange-500);          //brand primary color-A                               
   --c-brand-prim-B: var(--violet-500);          //brand primary color-B                               
   --white-1000: #FFFDF5;                      //brand secondary color-A-1000 -> tint                 
+  --white-800: #D4D1C4;                       //brand secondary color-A-800 -> tint                 [NEW]
   --black-000: #000000;                       //brand secondary color-B-000 -> tint                  
   --black-250: #404040;                       //brand secondary color-B-250 -> tint                  
   --black-300: #4D4D4D;                       //brand secondary color-B-300 -> tint                 [NEW]
   --black-500: #808080;                       //brand secondary color-B-500 -> tint                  
   --black-600: #999999;                       //brand secondary color-B-600 -> tint                 [NEW]
   --c-brand-sec-A-1000: var(--white-1000);     //brand secondary color-A-1000                        
+  --c-brand-sec-A-800: var(--white-800);       //brand secondary color-A-800                        [NEW]
   --c-brand-sec-B-000: var(--black-000);       //brand secondary color-B-000                         
   --c-brand-sec-B-250: var(--black-250);       //brand secondary color-B-250                         
   --c-brand-sec-B-300: var(--black-300);       //brand secondary color-B-300                        [NEW]

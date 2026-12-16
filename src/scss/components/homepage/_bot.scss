@@ -1,6 +1,12 @@
 // BOT (Figma : components:homepage > bot ; homepage:desktop > section-2 > bot) : carrousel des articles-médias -> mobile par défaut, desktop dès 1200px
 // Mobile : cartes sur toute la largeur puis boutons précédent / suivant dessous ; desktop : boutons de part et d'autre des cartes
 
+@media (max-width: 1199.98px) {
+	main > section:has(.homepage-bot) {
+		padding-bottom: var(--sp-48);										//mobile : 48px sous le carrousel (64px pour les autres sections)
+	}
+}
+
 .homepage-bot {
 	display: grid;
 	grid-template-columns: 1fr 1fr;
