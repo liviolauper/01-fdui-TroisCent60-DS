@@ -1,6 +1,6 @@
 <!-- card-article-mini (Figma : cards > card-article-mini) : 288px de large, identique en desktop et mobile.
      Paramètres (locals) : href (page de l'article), rubrique (culture | sciences | sante | technologies | economie), type (txt | pod | vid | img),
-     datetime, date, author, title, tags (liste, sans #), intro. Optionnels : img (chemin de l'image), alt. -->
+     datetime, date, author, title, tags (liste, sans # ; les 2 premiers sont affichés), intro. Optionnels : img (chemin de l'image), alt. -->
 <!-- [!!!] image = PLACEHOLDER tant que img n'est pas donné (Figma : « card-placeholder 1 ») -->
 <article class="card card-article-mini">
   <div class="card-article-mini-top">
@@ -19,7 +19,7 @@
       <include src="components/cards/author.html">{ "name": "{{author}}", "href": "#" }</include>
       <h2 class="card-title header-2xs">{{title}}</h2>
       <ul class="card-tags">
-        <each loop="tag in tags"><li><include src="components/btns/btn-tag.html">{ "rubrique": "{{rubrique}}", "href": "#", "text": "{{tag}}" }</include></li></each>
+        <each loop="tag in tags.slice(0, 2)"><li><include src="components/btns/btn-tag.html">{ "rubrique": "{{rubrique}}", "href": "#", "text": "{{tag}}" }</include></li></each>
       </ul>
     </div>
     <p class="card-intro paragraph-xs-med">{{intro}}</p>

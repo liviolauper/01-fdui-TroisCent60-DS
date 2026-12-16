@@ -30,7 +30,7 @@
 	.mid-bot-bot {
 		flex-direction: row;
 		flex-wrap: wrap;
-		align-items: flex-start;
+		align-items: stretch;													//cartes mini de même hauteur, quel que soit leur contenu
 		gap: 0;																//[!!!] Figma : aucun espace entre les cartes mini
 	}
 

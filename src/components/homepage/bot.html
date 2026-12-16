@@ -2,35 +2,23 @@
      avec les boutons précédent / suivant (button-main + arrow-left / arrow-right). Pas de paramètres.
      Mobile : cartes puis boutons dessous ; desktop : boutons de part et d'autre des cartes. Les cartes défilent horizontalement (scroll-snap).
      [!!!] Sans JavaScript, les boutons sont des ancres vers la 1re et la dernière carte : le défilement carte par carte reste à écrire. -->
-<!-- [!!!] contenus = PLACEHOLDERS repris de Figma (même article répété) -->
+<!-- contenus : un fichier par article dans articles/html ; [!!!] Placeholder-1 à 3 = à compléter -->
 <div class="homepage-bot">
   <a class="btn-prim homepage-bot-prev" href="#article-media-1" aria-label="Article précédent">
     <icon src="assets/icons/arrow-left.svg" class="btn-prim-svg" aria-hidden="true"></icon>
   </a>
   <ul class="homepage-bot-cards">
     <li id="article-media-1">
-      <include src="components/cards/card-article-media.html">
-        { "size": "small", "href": "page-article.html", "rubrique": "sante", "type": "pod", "datetime": "2026-03-10", "date": "10.03.2026",
-          "author": "Nicolas Durand", "title": "Comment le sommeil influence notre productivité", "tags": ["santé", "sommeil"] }
-      </include>
+      <include src="articles/html/Placeholder-1.html">{ "card": "media" }</include>
     </li>
     <li id="article-media-2">
-      <include src="components/cards/card-article-media.html">
-        { "size": "big", "href": "page-article.html", "rubrique": "sante", "type": "vid", "datetime": "2026-03-10", "date": "10.03.2026",
-          "author": "Nicolas Durand", "title": "Comment le sommeil influence notre productivité", "tags": ["santé", "sommeil"] }
-      </include>
+      <include src="articles/html/Chicago.html">{ "card": "media", "size": "big" }</include>
     </li>
     <li id="article-media-3">
-      <include src="components/cards/card-article-media.html">
-        { "size": "small", "href": "page-article.html", "rubrique": "sante", "type": "img", "datetime": "2026-03-10", "date": "10.03.2026",
-          "author": "Nicolas Durand", "title": "Comment le sommeil influence notre productivité", "tags": ["santé", "sommeil"] }
-      </include>
+      <include src="articles/html/Placeholder-2.html">{ "card": "media" }</include>
     </li>
     <li id="article-media-4">
-      <include src="components/cards/card-article-media.html">
-        { "size": "small", "href": "page-article.html", "rubrique": "sante", "type": "pod", "datetime": "2026-03-10", "date": "10.03.2026",
-          "author": "Nicolas Durand", "title": "Comment le sommeil influence notre productivité", "tags": ["santé", "sommeil"] }
-      </include>
+      <include src="articles/html/Placeholder-3.html">{ "card": "media" }</include>
     </li>
   </ul>
   <a class="btn-prim homepage-bot-next" href="#article-media-4" aria-label="Article suivant">

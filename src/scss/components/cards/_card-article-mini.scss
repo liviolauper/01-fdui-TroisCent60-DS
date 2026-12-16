@@ -20,5 +20,6 @@
 }
 
 .card-article-mini .card-bot {
+	margin-top: auto;														//boutons alignés en bas de la carte
 	gap: var(--sp-8);														//[!!!] Figma : 10px (hors échelle)
 }

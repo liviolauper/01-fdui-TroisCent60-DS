@@ -1,0 +1,17 @@
+<!-- article « EuropaClipper ». Paramètres (locals) : card (base | mini | media), size (big | small : cartes media seulement). Valeurs possibles : voir components/cards/card-article-*.html -->
+<include src="components/cards/card-article-{{card}}.html">
+  {
+    "size": "{{this.size || 'small'}}",
+    "href": "page-article.html",
+    "rubrique": "sciences",
+    "type": "txt",
+    "datetime": "2025-10-20",
+    "date": "20.10.2025",
+    "author": "Lucas Moreau",
+    "title": "La mission Europa Clipper : à la recherche de vie extraterrestre dans les océans de Jupiter",
+    "tags": ["science", "espace", "astronomie", "vie-extraterrestre", "NASA"],
+    "intro": "Partie en octobre 2024, la sonde Europa Clipper atteindra Jupiter en avril 2030. Sa mission : déterminer si l’océan caché sous la glace d’Europe pourrait abriter la vie.",
+    "img": "articles/img/EuropaClipper-2.webp",
+    "alt": "Illustration de la sonde Europa Clipper survolant la surface glacée d’Europe, Jupiter à l’arrière-plan"
+  }
+</include>

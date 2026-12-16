@@ -1,0 +1,17 @@
+<!-- article « MarcheNature ». Paramètres (locals) : card (base | mini | media), size (big | small : cartes media seulement). Valeurs possibles : voir components/cards/card-article-*.html -->
+<include src="components/cards/card-article-{{card}}.html">
+  {
+    "size": "{{this.size || 'small'}}",
+    "href": "page-article.html",
+    "rubrique": "sante",
+    "type": "txt",
+    "datetime": "2025-09-22",
+    "date": "22.09.2025",
+    "author": "Élodie Favre",
+    "title": "Les bienfaits de la marche en pleine nature",
+    "tags": ["marche", "nature", "santé", "bien-être", "montagne"],
+    "intro": "Marcher régulièrement en plein air aide à réduire le stress, améliore l’humeur et entretient le cœur. Quelques conseils simples pour en faire une habitude, en forêt comme en montagne.",
+    "img": "articles/img/MarcheNature-2.webp",
+    "alt": "Deux personnes marchant dans une lande vallonnée, sous un ciel dégagé"
+  }
+</include>

@@ -1,6 +1,6 @@
 <!-- card-article-media (Figma : cards > card-article-media, variantes >278px / <278px × pod / vid / img).
      Paramètres (locals) : size (big : >278px | small : <278px), href (page de l'article), rubrique (culture | sciences | sante | technologies | economie),
-     type (pod | vid | img), datetime, date, author, title, tags (liste, sans #). Optionnels : img (chemin de l'image), alt. -->
+     type (pod | vid | img), datetime, date, author, title, tags (liste, sans # ; les 2 premiers sont affichés). Optionnels : img (chemin de l'image), alt. -->
 <!-- [!!!] image = PLACEHOLDER tant que img n'est pas donné (Figma : « card-placeholder 1 ») -->
 <article class="card card-article-media card-article-media--{{size}}">
   <div class="card-article-media-top">
@@ -19,7 +19,7 @@
     <include src="components/cards/author.html">{ "name": "{{author}}", "href": "#" }</include>
     <h2 class="card-title header-{{size === 'big' ? 'xs' : '2xs'}}">{{title}}</h2>
     <ul class="card-tags">
-      <each loop="tag in tags"><li><include src="components/btns/btn-tag.html">{ "rubrique": "{{rubrique}}", "href": "#", "text": "{{tag}}" }</include></li></each>
+      <each loop="tag in tags.slice(0, 2)"><li><include src="components/btns/btn-tag.html">{ "rubrique": "{{rubrique}}", "href": "#", "text": "{{tag}}" }</include></li></each>
     </ul>
   </div>
   <div class="card-bot">

@@ -1,0 +1,17 @@
+<!-- article « AlgorithmesQuotidien ». Paramètres (locals) : card (base | mini | media), size (big | small : cartes media seulement). Valeurs possibles : voir components/cards/card-article-*.html -->
+<include src="components/cards/card-article-{{card}}.html">
+  {
+    "size": "{{this.size || 'small'}}",
+    "href": "page-article.html",
+    "rubrique": "technologies",
+    "type": "txt",
+    "datetime": "2025-10-06",
+    "date": "06.10.2025",
+    "author": "Camille Rochat",
+    "title": "Comprendre l’impact des algorithmes sur notre quotidien",
+    "tags": ["algorithmes", "données", "numérique", "société", "vie privée"],
+    "intro": "Fil d’actualité, itinéraires, suggestions de films : les algorithmes orientent une grande partie de nos choix. Comment fonctionnent-ils, et comment garder la main ?",
+    "img": "articles/img/AlgorithmesQuotidien-1.webp",
+    "alt": "Homme de dos, les bras écartés, face à un mur de lumières bleues"
+  }
+</include>

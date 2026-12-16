@@ -1,0 +1,17 @@
+<!-- article « Chicago ». Paramètres (locals) : card (base | mini | media), size (big | small : cartes media seulement). Valeurs possibles : voir components/cards/card-article-*.html -->
+<include src="components/cards/card-article-{{card}}.html">
+  {
+    "size": "{{this.size || 'small'}}",
+    "href": "page-article.html",
+    "rubrique": "culture",
+    "type": "vid",
+    "datetime": "2025-12-04",
+    "date": "04.12.2025",
+    "author": "Sofia Keller",
+    "title": "Chicago, l’art à ciel ouvert",
+    "tags": ["art", "architecture", "chicago", "sculpture", "voyage"],
+    "intro": "Au Millennium Park, Cloud Gate, la sculpture miroir d’Anish Kapoor, reflète la ville et ses passants. Visite d’un Chicago où l’art se découvre dans la rue.",
+    "img": "articles/img/Chicago-1.avif",
+    "alt": "Sculpture miroir Cloud Gate entourée de passants, devant les gratte-ciel de Chicago"
+  }
+</include>

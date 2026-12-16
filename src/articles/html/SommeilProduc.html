@@ -1,0 +1,17 @@
+<!-- article « SommeilProduc ». Paramètres (locals) : card (base | mini | media), size (big | small : cartes media seulement). Valeurs possibles : voir components/cards/card-article-*.html -->
+<include src="components/cards/card-article-{{card}}.html">
+  {
+    "size": "{{this.size || 'small'}}",
+    "href": "page-article.html",
+    "rubrique": "sante",
+    "type": "txt",
+    "datetime": "2026-03-10",
+    "date": "10.03.2026",
+    "author": "Nicolas Durand",
+    "title": "Comment le sommeil influence notre productivité",
+    "tags": ["santé", "sommeil", "productivité", "bien-être", "neurosciences"],
+    "intro": "Dormir suffisamment ne se résume pas à éviter la fatigue : un sommeil de qualité améliore la concentration, la prise de décision et même la créativité. Découvrez comment optimiser vos nuits pour booster votre efficacité au quotidien.",
+    "img": "articles/img/SommeilProduc-1.webp",
+    "alt": "Homme barbu endormi sur le côté, la tête posée sur ses mains"
+  }
+</include>

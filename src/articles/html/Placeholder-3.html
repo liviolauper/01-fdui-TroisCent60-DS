@@ -1,0 +1,17 @@
+<!-- article « Placeholder-3 ». Paramètres (locals) : card (base | mini | media), size (big | small : cartes media seulement). Valeurs possibles : voir components/cards/card-article-*.html -->
+<include src="components/cards/card-article-{{card}}.html">
+  {
+    "size": "{{this.size || 'small'}}",
+    "href": "page-article.html",
+    "rubrique": "technologies",
+    "type": "pod",
+    "datetime": "2026-01-01",
+    "date": "01.01.2026",
+    "author": "Prénom Nom",
+    "title": "Titre de l’article à compléter",
+    "tags": ["tag 1", "tag 2"],
+    "intro": "Introduction de l’article à compléter.",
+    "img": "",
+    "alt": ""
+  }
+</include>
