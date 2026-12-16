@@ -39,3 +39,57 @@ document.addEventListener("click", (event) => {
   if (!button) return;
   setFaqOpen(button, button.getAttribute("aria-expanded") !== "true");
 });
+
+// Carrousel des articles-médias (.homepage-bot) : 2e carte centrée au chargement (Figma), puis une carte à la fois avec les boutons précédent / suivant
+// L'animation du défilement vient du CSS (scroll-behavior, _bot.scss)
+document.querySelectorAll(".homepage-bot").forEach((carousel) => {
+  const list = carousel.querySelector(".homepage-bot-cards");
+  const cards = [...list.children];
+  let current = 1;	// carte actuelle : 0 = 1re, 1 = 2e, etc.
+  let scrollTimer;
+
+  // défilement (en px) qui place une carte au centre, limité au début et à la fin de la liste
+  function getPosition(index) {
+    const cardBox = cards[index].getBoundingClientRect();
+    const listBox = list.getBoundingClientRect();
+    const offset = cardBox.left + cardBox.width / 2 - (listBox.left + listBox.width / 2);
+    const max = list.scrollWidth - list.clientWidth;
+    return Math.round(Math.max(0, Math.min(list.scrollLeft + offset, max)));
+  }
+
+  function goTo(index, behavior = "auto") {
+    current = index;
+    list.scrollTo({ left: getPosition(index), behavior });
+  }
+
+  // direction : -1 = précédent, 1 = suivant. Saute les cartes qui ne feraient pas bouger la liste (desktop : 2 positions seulement)
+  function step(direction) {
+    let index = current + direction;
+    while (cards[index] && getPosition(index) === getPosition(current)) index += direction;
+    if (cards[index]) goTo(index);	// sinon : déjà au bout
+  }
+
+  // après un défilement au doigt : la carte la plus proche du centre devient la carte actuelle
+  function updateCurrent() {
+    const distances = cards.map((card, index) => Math.abs(getPosition(index) - list.scrollLeft));
+    if (distances[current] > 1) current = distances.indexOf(Math.min(...distances));
+  }
+
+  list.addEventListener("scroll", () => {
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(updateCurrent, 150);	// 150 ms sans mouvement : défilement terminé
+  });
+
+  carousel.querySelector(".homepage-bot-prev").addEventListener("click", (event) => {
+    event.preventDefault();	// remplace l'ancre
+    step(-1);
+  });
+
+  carousel.querySelector(".homepage-bot-next").addEventListener("click", (event) => {
+    event.preventDefault();
+    step(1);
+  });
+
+  // au chargement, puis à chaque changement de largeur : la carte actuelle reste centrée
+  new ResizeObserver(() => goTo(current, "instant")).observe(list);
+});

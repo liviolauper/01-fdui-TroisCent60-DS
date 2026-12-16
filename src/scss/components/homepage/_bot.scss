@@ -1,5 +1,5 @@
 // BOT (Figma : components:homepage > bot ; homepage:desktop > section-2 > bot) : carrousel des articles-médias -> mobile par défaut, desktop dès 1200px
-// Mobile : cartes sur toute la largeur puis boutons précédent / suivant dessous ; desktop : boutons de part et d'autre des cartes
+// Mobile : carte centrée (2e au chargement, main.js), voisines visibles de chaque côté, boutons précédent / suivant dessous ; desktop : boutons de part et d'autre des cartes
 
 @media (max-width: 1199.98px) {
 	main > section:has(.homepage-bot) {
@@ -21,7 +21,7 @@
 	display: flex;
 	align-items: center;
 	min-width: 0;
-	padding: 0 var(--sp-8) var(--sp-8) 0;									//place de l'ombre des cartes (8/6px)
+	padding: 0 calc(50% - 7.65625rem) var(--sp-8);							//côtés : 1re et dernière cartes (245px) centrées aussi ; bas : place de l'ombre (6px)
 	overflow-x: auto;
 	scroll-snap-type: x mandatory;
 	list-style: none;
@@ -30,7 +30,13 @@
 .homepage-bot-cards > li {
 	display: flex;
 	flex: none;
-	scroll-snap-align: start;
+	scroll-snap-align: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.homepage-bot-cards {
+		scroll-behavior: smooth;
+	}
 }
 
 .homepage-bot-prev {
@@ -50,6 +56,10 @@
 		justify-content: center;
 		align-items: center;
 		gap: var(--sp-16);
+	}
+
+	.homepage-bot-cards {
+		padding-inline: 0 var(--sp-8);										//place de l'ombre des cartes (8px)
 	}
 
 	.homepage-bot-prev, .homepage-bot-next {
