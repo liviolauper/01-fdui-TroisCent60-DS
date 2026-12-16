@@ -59,6 +59,10 @@
 }
 
 @media (min-width: 1200px) {
+	.page-article-title .page-article-title-txt {
+		font-size: 2rem;													//32px : taille de header-s (mobile : header-xs)
+	}
+
 	.page-article-info {
 		display: none;
 	}

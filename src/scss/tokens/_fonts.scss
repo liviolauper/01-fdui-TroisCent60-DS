@@ -85,6 +85,11 @@
 	font-size: 1.25rem;
 }
 
+.paragraph-2xs-med {														//réponses de la FAQ en mobile (paragraph-xs-med en desktop)
+	font-family: var(--font-newsreader-medium);
+	font-size: 0.875rem;
+}
+
 .paragraph-xs-med {
 	font-family: var(--font-newsreader-medium);
 	font-size: 1rem;
@@ -106,12 +111,12 @@
 	line-height: 0.8;
 }
 
-.paragraph-xs-med {
+.paragraph-2xs-med, .paragraph-xs-med {
 	line-height: 1.75;
 }
 
 .header-4xs-alt, .header-4xs-semi, .header-3xs-alt, .header-3xs-alt-under, .header-3xs-plus-alt, .header-3xs-plus-alt-under,
 .header-xs-alt, .header-s-alt-thin, .header-m-alt, .header-m-alt-thin, .header-3xs, .header-2xs, .header-xs, .header-s,
-.header-2xs-semi, .paragraph-xs-med {
+.header-2xs-semi, .paragraph-2xs-med, .paragraph-xs-med {
 	letter-spacing: 3%;
 }

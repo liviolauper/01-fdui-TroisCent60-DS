@@ -55,6 +55,15 @@
 	.faq-question-line {
 		gap: var(--sp-8);
 	}
+
+	.faq-question .faq-question-txt {										//header-2xs-semi (mobile : header-3xs)
+		font-family: var(--font-archivo-semi);
+		font-size: 1.25rem;
+	}
+
+	.faq-question .faq-question-answer {
+		font-size: 1rem;													//16px : taille de paragraph-xs-med (mobile : paragraph-2xs-med)
+	}
 }
 
 .faq-question-chevron {														//icône chevron-open (Figma : 13x20 en mobile, 16x24 en desktop)

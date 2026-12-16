@@ -20,3 +20,6 @@ MODIFICATIONS EFFECTUÉES LORS DE L'IMPLÉMENTATION FD FACE À ÉTAT DE LA MAQUE
 - styles:names/   les noms des styles ont été adaptés afin d'être moins confus, pour prioriser l'usage de variables primitives tant qu'elles sont nécessaires
 
 - btn-prim/   min-width adaptée (de 56px à 60px) car Figma = possible de ne pas considérer épaisseur stroke pour largeur tot. du comp. et @mixin en SCSS amène des bugs + un surplus de complexité tous deux évitables en adaptant simplement valeur max-width.
+
+- section+footer/ margin-top passé de 32px à 48px pour laisser respirer davantage vue d'ensemble des interfaces
+=> --section-padding-top passés (mobile+desktop) de 32px et 64px à 16px et 32px pour compenser légèrement creu créé par margin-top(section) plus conséquente.

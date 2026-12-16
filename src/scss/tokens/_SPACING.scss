@@ -12,7 +12,7 @@
 
                                                         //SPACING semantic -> mode mobile-578 (défaut)
     --section-margin-inline: var(--sp-16);
-    --section-padding-top: var(--sp-32);
+    --section-padding-top: var(--sp-16);
     --section-padding-bottom: var(--sp-64);
     --section-gap: var(--sp-32);
     --gap-tags: var(--sp-4);
@@ -21,7 +21,7 @@
 @media (min-width: 1200px) {                            //SPACING semantic -> mode desktop-1200
     :root {
         --section-margin-inline: var(--sp-64);
-        --section-padding-top: var(--sp-64);
+        --section-padding-top: var(--sp-32);
         --section-padding-bottom: var(--sp-128);
     }
 }

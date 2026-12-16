@@ -4,3 +4,9 @@
 	padding-top: var(--sp-32);
 	color: var(--c-brand-sec-B-000);
 }
+
+@media (min-width: 1200px) {
+	.page-article-paras .para-title {
+		font-size: 1.5rem;													//24px : taille de header-xs (mobile : header-2xs)
+	}
+}
