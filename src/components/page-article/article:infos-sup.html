@@ -1,9 +1,9 @@
 <!-- article:infos-sup (Figma : components:page-article > article:infos-sup, variantes desktop:inactive / desktop:active / mobile:active) :
      tags, auteur·e de l'article et article du même genre.
-     Paramètres (locals) : rubrique (couleur des tags), tags (liste, sans #), author.
+     Paramètres (locals) : rubrique (couleur des tags), tags (liste, sans #), author. Optionnel : authorImg (chemin du portrait).
      Desktop : colonne de droite toujours visible. Mobile : panneau masqué, ouvert par un lien vers #infos-sup (bouton « info » de la page)
      et fermé par le bouton « quit » (sélecteur CSS :target, sans JavaScript). -->
-<!-- [!!!] image de l'auteur·e = PLACEHOLDER ; contenu de la carte : articles/html/BereniceSouveraine.html -->
+<!-- contenu de la carte : articles/html/BereniceSouveraine.html -->
 <aside class="infos-sup" id="infos-sup" aria-label="Informations sur l’article">
   <a class="btn-prim infos-sup-close" href="#article" aria-label="Fermer les informations">
     <icon src="assets/icons/quit.svg" class="btn-prim-svg" aria-hidden="true"></icon>
@@ -16,7 +16,9 @@
     <div class="card infos-sup-author">
       <p class="infos-sup-author-name header-xs-alt">{{author}}</p>
       <div class="card-img infos-sup-author-img">
-        <div class="halftone"></div>
+        <div class="halftone">
+          <if condition="this.authorImg"><img src="{{this.authorImg || ''}}" alt="Portrait de {{author}}"></if>
+        </div>
       </div>
     </div>
   </div>

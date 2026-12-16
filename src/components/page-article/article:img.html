@@ -1,6 +1,6 @@
 <!-- article:img (Figma : components:page-article > article:img) : image de l'article, filtre de couleur de la rubrique et bouton « more » (img:show-more).
      Paramètres (locals) : rubrique (culture | sciences | sante | technologies | economie). Optionnels : img (chemin de l'image), alt. -->
-<!-- [!!!] image = PLACEHOLDER tant que img n'est pas donné -->
+<!-- [!!!] sans img : trame de points seule, aucune image par défaut -->
 <figure class="card-img card-img--{{rubrique}} article-img">
   <div class="halftone">
     <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>

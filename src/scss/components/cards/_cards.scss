@@ -16,14 +16,13 @@
 .card-img {
 	position: relative;
 	overflow: hidden;
-	aspect-ratio: 3 / 2;						//[!!!] fond provisoire tant qu'aucune image n'est donnée (Figma : card-placeholder)
+	aspect-ratio: 3 / 2;
 }
 
 .halftone {
 	--halftone-size: 0.5rem;					//diamètre max. des points (et espacement de la trame) : 8px
 	position: absolute;
 	inset: 0;
-	background: url(../articles/img/SommeilProduc-1.webp) center / cover no-repeat;
 	filter: grayscale(1) contrast(10);
 }
 
