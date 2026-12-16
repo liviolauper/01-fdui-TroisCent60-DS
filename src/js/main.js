@@ -40,13 +40,19 @@ document.addEventListener("click", (event) => {
   setFaqOpen(button, button.getAttribute("aria-expanded") !== "true");
 });
 
-// Carrousel des articles-médias (.homepage-bot) : 2e carte centrée au chargement (Figma), puis une carte à la fois avec les boutons précédent / suivant
-// L'animation du défilement vient du CSS (scroll-behavior, _bot.scss)
+// Carrousel des articles-médias (.homepage-bot) : une carte à la fois avec les boutons précédent / suivant
+// La carte actuelle porte la classe .is-current (dans bot.html au chargement) : centrée ici, agrandie et animée par _bot.scss
 document.querySelectorAll(".homepage-bot").forEach((carousel) => {
   const list = carousel.querySelector(".homepage-bot-cards");
   const cards = [...list.children];
-  let current = 1;	// carte actuelle : 0 = 1re, 1 = 2e, etc.
+  let current = Math.max(0, cards.findIndex((card) => card.classList.contains("is-current")));	// 0 = 1re carte, 1 = 2e, etc.
+  let listWidth;
   let scrollTimer;
+
+  function setCurrent(index) {
+    current = index;
+    cards.forEach((card, cardIndex) => card.classList.toggle("is-current", cardIndex === index));
+  }
 
   // défilement (en px) qui place une carte au centre, limité au début et à la fin de la liste
   function getPosition(index) {
@@ -58,7 +64,7 @@ document.querySelectorAll(".homepage-bot").forEach((carousel) => {
   }
 
   function goTo(index, behavior = "auto") {
-    current = index;
+    setCurrent(index);
     list.scrollTo({ left: getPosition(index), behavior });
   }
 
@@ -72,7 +78,7 @@ document.querySelectorAll(".homepage-bot").forEach((carousel) => {
   // après un défilement au doigt : la carte la plus proche du centre devient la carte actuelle
   function updateCurrent() {
     const distances = cards.map((card, index) => Math.abs(getPosition(index) - list.scrollLeft));
-    if (distances[current] > 1) current = distances.indexOf(Math.min(...distances));
+    if (distances[current] > 1) setCurrent(distances.indexOf(Math.min(...distances)));
   }
 
   list.addEventListener("scroll", () => {
@@ -91,5 +97,9 @@ document.querySelectorAll(".homepage-bot").forEach((carousel) => {
   });
 
   // au chargement, puis à chaque changement de largeur : la carte actuelle reste centrée
-  new ResizeObserver(() => goTo(current, "instant")).observe(list);
+  new ResizeObserver(() => {
+    if (list.clientWidth === listWidth) return;	// seule la hauteur a changé (carte agrandie)
+    listWidth = list.clientWidth;
+    goTo(current, "instant");
+  }).observe(list);
 });

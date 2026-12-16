@@ -1,5 +1,6 @@
 // BOT (Figma : components:homepage > bot ; homepage:desktop > section-2 > bot) : carrousel des articles-médias -> mobile par défaut, desktop dès 1200px
 // Mobile : carte centrée (2e au chargement, main.js), voisines visibles de chaque côté, boutons précédent / suivant dessous ; desktop : boutons de part et d'autre des cartes
+// Carte centrée (.is-current, posée par main.js) : 278px, style « big » de card-article-media ; les autres : 245px, style « small »
 
 @media (max-width: 1199.98px) {
 	main > section:has(.homepage-bot) {
@@ -17,6 +18,7 @@
 }
 
 .homepage-bot-cards {
+	--card-growth: 1.03125rem;												//16.5px : (278 - 245) / 2, ce que la carte centrée gagne de chaque côté
 	grid-area: cards;
 	display: flex;
 	align-items: center;
@@ -29,13 +31,56 @@
 
 .homepage-bot-cards > li {
 	display: flex;
+	justify-content: center;
 	flex: none;
+	width: 15.3125rem;														//245px : emplacement fixe, la carte centrée en dépasse sans décaler le défilement
 	scroll-snap-align: center;
+}
+
+.homepage-bot-cards .card-article-media {
+	flex: none;
+}
+
+// --- carte centrée : grande, par-dessus ses voisines ---
+.homepage-bot-cards > .is-current {
+	position: relative;
+	z-index: 1;
+}
+
+.homepage-bot-cards > .is-current .card-article-media {
+	width: 17.375rem;														//278px
+}
+
+.homepage-bot-cards > .is-current .card-title {
+	font-size: 1.5rem;														//24px : taille de header-xs (autres cartes : header-2xs)
+}
+
+.homepage-bot-cards > .is-current .btn-article-cta {
+	font-size: 1.125rem;													//18px : taille de header-3xs-plus-alt (autres cartes : header-3xs-alt)
+}
+
+.homepage-bot-cards > .is-current .btn-article-cta-icon,
+.homepage-bot-cards > .is-current .btn-sec-article-icon-only-icon {
+	height: 1.5rem;															//24px (autres cartes : 20px)
+}
+
+// --- voisines : écartées pour rester bord à bord avec la carte centrée ---
+.homepage-bot-cards > :has(~ .is-current) .card-article-media {
+	translate: calc(-1 * var(--card-growth));
+}
+
+.homepage-bot-cards > .is-current ~ li .card-article-media {
+	translate: var(--card-growth);
 }
 
 @media (prefers-reduced-motion: no-preference) {
 	.homepage-bot-cards {
 		scroll-behavior: smooth;
+	}
+
+	.homepage-bot-cards :is(.card-article-media, .card-title, .btn-article-cta, .btn-article-cta-icon, .btn-sec-article-icon-only-icon) {
+		transition: 300ms ease-out;											//Figma : smart animate, 300 ms, ease out
+		transition-property: width, height, font-size, translate;
 	}
 }
 
@@ -59,7 +104,7 @@
 	}
 
 	.homepage-bot-cards {
-		padding-inline: 0 var(--sp-8);										//place de l'ombre des cartes (8px)
+		padding-inline: var(--card-growth) calc(var(--card-growth) + var(--sp-8));	//place des cartes écartées, et de l'ombre à droite (8px)
 	}
 
 	.homepage-bot-prev, .homepage-bot-next {

@@ -4,6 +4,10 @@
 
 .infos-sup {
 	display: none;
+
+	& .card-img {
+		background-image: url(../assets/img/author-pp-1.webp);
+	}
 }
 
 .infos-sup:target {

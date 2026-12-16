@@ -1,7 +1,8 @@
 <!-- bot (Figma : components:homepage > bot, variantes default:2nd-card-shown / 3rd-card-shown) : carrousel des articles-médias (card-article-media)
      avec les boutons précédent / suivant (button-main + arrow-left / arrow-right). Pas de paramètres.
      Mobile : cartes puis boutons dessous ; desktop : boutons de part et d'autre des cartes. Les cartes défilent horizontalement (scroll-snap).
-     main.js : 2e carte centrée au chargement, boutons carte par carte. Sans JavaScript, les boutons restent des ancres vers la 1re et la dernière carte. -->
+     Classe is-current = carte centrée au chargement, donc agrandie (_bot.scss) ; main.js la déplace ensuite, carte par carte, avec les boutons ou au doigt.
+     Sans JavaScript, les boutons restent des ancres vers la 1re et la dernière carte. -->
 <!-- contenus : un fichier par article dans articles/html ; [!!!] Placeholder-1 à 3 = à compléter -->
 <div class="homepage-bot">
   <a class="btn-prim homepage-bot-prev" href="#article-media-1" aria-label="Article précédent">
@@ -11,8 +12,8 @@
     <li id="article-media-1">
       <include src="articles/html/Placeholder-1.html">{ "card": "media" }</include>
     </li>
-    <li id="article-media-2">
-      <include src="articles/html/Chicago.html">{ "card": "media", "size": "big" }</include>
+    <li id="article-media-2" class="is-current">
+      <include src="articles/html/Chicago.html">{ "card": "media" }</include>
     </li>
     <li id="article-media-3">
       <include src="articles/html/Placeholder-2.html">{ "card": "media" }</include>
