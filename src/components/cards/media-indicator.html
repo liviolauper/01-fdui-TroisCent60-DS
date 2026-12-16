@@ -1,6 +1,7 @@
-<!-- media-indicator (Figma : cards > media-indicator, variantes pod / vid / img). Paramètres (locals) : type (pod | vid | img). -->
+<!-- media-indicator (Figma : cards > media-indicator, variantes pod / vid / img ; txt ajoutée, absente de Figma). Paramètres (locals) : type (pod | vid | img | txt). -->
 <span class="media-indicator" aria-hidden="true">
   <if condition="type === 'vid'"><icon src="assets/icons/vid.svg" class="media-indicator-icon"></icon></if>
   <elseif condition="type === 'img'"><icon src="assets/icons/img.svg" class="media-indicator-icon"></icon></elseif>
+  <elseif condition="type === 'txt'"><icon src="assets/icons/txt-icon.svg" class="media-indicator-icon"></icon></elseif>
   <else><icon src="assets/icons/volume.svg" class="media-indicator-icon"></icon></else>
 </span>

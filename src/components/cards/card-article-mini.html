@@ -1,12 +1,13 @@
 <!-- card-article-mini (Figma : cards > card-article-mini) : 288px de large, identique en desktop et mobile.
      Paramètres (locals) : href (page de l'article), rubrique (culture | sciences | sante | technologies | economie), type (txt | pod | vid | img),
-     datetime, date, author, title, tags (liste, sans # ; les 2 premiers sont affichés), intro. Optionnels : img (chemin de l'image), alt. -->
+     datetime, date, author, title, tags (liste, sans # ; les 2 premiers sont affichés), intro. Optionnels : img (chemin de l'image), alt,
+     imgPosition (cadrage horizontal de l'image : 0% = gauche, 100% = droite ; centrée par défaut). -->
 <!-- [!!!] image = PLACEHOLDER tant que img n'est pas donné (Figma : « card-placeholder 1 ») -->
 <article class="card card-article-mini">
   <div class="card-article-mini-top">
     <div class="card-img card-img--{{rubrique}} card-article-mini-img">
       <div class="halftone">
-        <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>
+        <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}" style="object-position: {{this.imgPosition || 'center'}}"></if>
       </div>
     </div>
     <div class="card-top">

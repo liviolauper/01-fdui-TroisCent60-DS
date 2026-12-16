@@ -3,23 +3,23 @@
      Mobile : cartes puis boutons dessous ; desktop : boutons de part et d'autre des cartes. Les cartes défilent horizontalement (scroll-snap).
      Classe is-current = carte centrée au chargement, donc agrandie (_bot.scss) ; main.js la déplace ensuite, carte par carte, avec les boutons ou au doigt.
      Sans JavaScript, les boutons restent des ancres vers la 1re et la dernière carte. -->
-<!-- contenus : un fichier par article dans articles/html ; [!!!] Placeholder-1 à 3 = à compléter -->
+<!-- contenus : un fichier par article dans articles/html -->
 <div class="homepage-bot">
   <a class="btn-prim homepage-bot-prev" href="#article-media-1" aria-label="Article précédent">
     <icon src="assets/icons/arrow-left.svg" class="btn-prim-svg" aria-hidden="true"></icon>
   </a>
   <ul class="homepage-bot-cards">
     <li id="article-media-1">
-      <include src="articles/html/Placeholder-1.html">{ "card": "media" }</include>
+      <include src="articles/html/KidultesJeu.html">{ "card": "media" }</include>
     </li>
     <li id="article-media-2" class="is-current">
-      <include src="articles/html/Chicago.html">{ "card": "media" }</include>
+      <include src="articles/html/SommeilProduc.html">{ "card": "media" }</include>
     </li>
     <li id="article-media-3">
-      <include src="articles/html/Placeholder-2.html">{ "card": "media" }</include>
+      <include src="articles/html/NoelTerre.html">{ "card": "media" }</include>
     </li>
     <li id="article-media-4">
-      <include src="articles/html/Placeholder-3.html">{ "card": "media" }</include>
+      <include src="articles/html/CoreeDystopie.html">{ "card": "media" }</include>
     </li>
   </ul>
   <a class="btn-prim homepage-bot-next" href="#article-media-4" aria-label="Article suivant">

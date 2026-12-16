@@ -1,12 +1,13 @@
 <!-- card-article-base (Figma : cards > card-article-base) : image à gauche et texte à droite en desktop, empilés en mobile.
      Paramètres (locals) : href (page de l'article), rubrique (culture | sciences | sante | technologies | economie : filtre de l'image et couleur des tags),
      type (txt | pod | vid | img), datetime (ex. 2026-03-10), date (ex. 10.03.2026), author, title, tags (liste, sans #), intro.
-     Optionnels : img (chemin de l'image), alt. -->
+     Optionnels : img (chemin de l'image), alt,
+     imgPosition (cadrage horizontal de l'image : 0% = gauche, 100% = droite ; centrée par défaut). -->
 <!-- [!!!] image = PLACEHOLDER tant que img n'est pas donné (Figma : « card-placeholder 1 ») -->
 <article class="card card-article-base">
   <div class="card-img card-img--{{rubrique}} card-article-base-img">
     <div class="halftone">
-      <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}"></if>
+      <if condition="this.img"><img src="{{this.img || ''}}" alt="{{this.alt || ''}}" style="object-position: {{this.imgPosition || 'center'}}"></if>
     </div>
   </div>
   <div class="card-article-base-right">
