@@ -27,3 +27,5 @@ MODIFICATIONS EFFECTUÉES LORS DE L'IMPLÉMENTATION FD FACE À ÉTAT DE LA MAQUE
 - cartes d'articles/ première partie du txt du CTA (action) retirée pour aérer le composant, plus aussi nécessaire car présence d'icônes explicites.
 
 - header+footer/ format mobile => border-bottom passé de 2px à 3px pour contraster davantage les contours du logo et des boutons (header) ainsi que pour marquer davantage fin/début de ces composants majeurs.
+
+- page-article/ changement d'opacité d'infos-sup (de 0% à 100%) activé par hover plutôt qu'au clic (Figma) => faciliter l'apparition accidentelle de ce composant car risque de jamais cliquer dessus pour user si lecture simple de l'article

@@ -71,6 +71,11 @@
 		overflow: visible;
 		background-color: transparent;
 		border-left: var(--stroke-2) solid var(--c-brand-sec-B-500);
+		opacity: 0.1;														//discret tant qu'il n'est ni survolé, ni atteint au clavier
+	}
+
+	.infos-sup:hover, .infos-sup:focus-within {
+		opacity: 1;
 	}
 
 	.infos-sup-close {
