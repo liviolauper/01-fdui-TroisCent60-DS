@@ -1,19 +1,3 @@
-usage de l'IA: 
-Pour ce projet, j'ai principalement utilisé Claude pour lire et commenter des sections de mon code (surtout en CSS) afin de délimiter automatiquement une certaine structure et pour m'aider à me repérer plus aisément dans mes fichiers (pour identifier les ensembles de lignes qui correspondent à certains sous-composants par exemple).
-
-Dans le but de profiter autant que possible de l'attention que j'ai portée à la structuration de mes interfaces et de mes composants sur Figma (en axant cette dernière par le prisme d'une implémentation FD aussi simple que possible), j'ai également utilisé Claude Code pour nommer automatiquement et placer en vrac dans les fichiers .html de mes composants (src/components/...) les éléments suivants:
-- les "aria-label", dans l'idée d'améliorer une certaine accessibilité pour un public démuni, par exemple, de la vue (?) -> je ne sais pas à quel point cette pratique et fréquente et/ou efficace (pensée: élément similaire à un "alt" dans une img mais pour du txt)
-- les placeholders de mes composants qui sont remplacés par les attributs "locals" dans les fichiers html principaux
-- les sous-composants qui s'inscrivent au sein de composants plus importants
-- les classes correspondantes à mes composant et sous-composants.
-Il m'a également servi à créer automatiquement les fichiers de styles "homonymes" de ces (sous-)composants au fur et à mesure de l'avancée de l'écriture html.
-
-De plus, il m'a également permis d'implémenter automatiquement certains effets CSS ou certaines fonctionnalités JS tels que:
-- l'effet de halftone construit sur du CSS
-- les fonctionnalités liées à l'ouverture correcte de mon burger-menu non-conventionnel
-- etc.
-
-
 MODIFICATIONS EFFECTUÉES LORS DE L'IMPLÉMENTATION FD FACE À ÉTAT DE LA MAQUETTE UID:
 - header/ titre "rubriques" ≠ italique -> seul élément en Archivo + Italique => incohérence
 
